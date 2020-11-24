@@ -1,7 +1,6 @@
 ## Part 1 - 17.11.20
 
-### Exploration
-#### Kunden & Nutzer
+### Kunden & Nutzer
 * Wie kann man das Produkt vervollständigen?  
   > Indem die Lücken aus den anderen Wettbewerber analysiert werden und diese in einem Produkt mit den Informationen der vorhandenen Lösungen zusammenführt.  
 * Wer sind die Nutzer?
