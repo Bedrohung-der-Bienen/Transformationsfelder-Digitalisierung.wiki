@@ -22,4 +22,7 @@ Folgende Personen werden im nächsten Schritt nach Ihrem interesse befragt:
 * Bundesminesterium für Ernährung und Landwirtschaften (1-2)  
 * Experten für Garten und Landschaft (1-2)  
 * Bienenexperten (2)  
---> 4-6 Interviews
+--> 4-6 Interviews  
+
+### Part 2 - 24.11.2020
+
