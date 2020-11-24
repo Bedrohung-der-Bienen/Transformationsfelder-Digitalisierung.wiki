@@ -5,7 +5,7 @@ Bienen werden durch viele Faktoren bedroht. Zum einen dadurch, dass die industri
 
 ## Gruppe
 Decider: Bouchra Allachi  
-Documentory: Ayse Erdur  
+Documentory: Ayse Erdur, Linnéa Doberstein  
 Scribbels: Merve Tanriverdi, Linnéa Doberstein  
 Facilitator: Babak Mehrabipour  
 
