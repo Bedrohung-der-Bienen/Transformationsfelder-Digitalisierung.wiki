@@ -14,4 +14,4 @@
 * Wie kann man die Kunden/Nutzer motivieren?
   > Ein Produkt zur Verfügung stellen, dass alle Informationen beinhaltet (alle Informationen der Wettbewerber) und vorhandene Lücken schließt. Geschenke anbieten z.B. Honig verschenken...
 
-... hier müssen noch die Restlichen Bereiche eingetragen werden
+ TODO: ... hier müssen noch die Restlichen Bereiche eingetragen werden
