@@ -19,7 +19,7 @@ Es wurden verschiedene Aspekte der Kommunikation und Organisation besprochen. Im
 * Recherche durchgeführt und Thema herausgearbeitet  
 
 #### Ausarbeitung
-* Es wurde die Struktur der ausarbeitung festgelegt
+* Es wurde die Struktur der Ausarbeitung festgelegt
 
 #### Interview Planung
 
