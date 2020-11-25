@@ -35,5 +35,5 @@ Folgende Personen werden im nächsten Schritt nach Ihrem interesse befragt:
   --> es werden 4-6 Interviews angestrebt  
 
 
-### Part 2 - 24.11.2020
+### Part 2 - 25.11.2020
 
