@@ -14,4 +14,35 @@
 * Wie kann man die Kunden/Nutzer motivieren?
   > Ein Produkt zur Verfügung stellen, dass alle Informationen beinhaltet (alle Informationen der Wettbewerber) und vorhandene Lücken schließt. Geschenke anbieten z.B. Honig verschenken...
 
+* Was sind die Stärken?
+
+  * Pflanzenlexikon
+  * Bebildetes Lexikon mit Bienenfreundlichen Blühpflanzen
+
+     -Filterfunktion nach Namen, bestimmten Merkmalen z.B. Gattung, Typ, Blütenfarbe, Standort, Blühzeit, Licht, Bienen-Aktraktivität<br>
+     -Was blüht gerade?
+
+  * Bienenwissen<br>
+   - Erkennen z.B. Hummel, Honigbiene...<br>
+   - Vertstehen (Mytan und Fakten rund um Bienen)<br>
+   - Zusammenarbeiten (Was leisten Bienen für uns?)<br>
+   - Mitmachen (Bienen füttern)<br>
+
+  * Bienenfutter (Karte zum Eintragen)
+  * Lexikon für Pflanzen (Garten oder Balkon)
+  * Spendeaktion
+  * Blühflächen Projekt
+
+  * Imker<br>
+   - Umgang mit Bienen (Bienenjahr, Verjüngung, Schwarmzeit, Spätsommerpflege, Vermehrung,     Honigernte)<br>
+   - Bienenvölker verwalten (Stockkartensystem, Futtergabe, Raummanagement, Varroabehandulung etc.)<br>
+   - Gesunheit der Bienen
+
+  * Bienenpatenschaft<br>
+   - Spendeurkunde<br>
+   - Verkauf von Honig, Nisthilfe etc.
+
+* Was sind die Schwächen?
+  > Es gibt unterschiedliche Anwendungen mit vielen Funktionen, die aber nicht in einer Anwendung vorhanden sind. Als Beispiel, der Bund hat die Bienen App aber zusätzlich eine Webseite Bienenfüttern und es gibt noch die Imker App vom Deutscher Imkerbund. Teilweise sind die Informationen identisch aber jede Anwendung hat noch unterschiedliche Informationen, die in einer Anwendung zusammengeführt werden könnte.
+
  TODO: ... hier müssen noch die Restlichen Bereiche eingetragen werden
