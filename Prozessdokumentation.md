@@ -15,5 +15,11 @@ Scribbels: [Merve Tanriverdi](https://github.com/mervetv), [Linnéa Doberstein](
 Facilitator: [Babak Mehrabipour](https://github.com/babakmehrabipour)  
 
 ## Module
-* [Design Sprint](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Design-Sprints)
+## Tage des Sprints
+
+* [Montag](Montag)
+* [Dienstag](Dienstag)
+* [Mittwoch](Mittwoch)
+* [Donnerstag](Donnerstag)
+* [Freitag](Freitag)
 * [Business Innovation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Business-Innovation)
