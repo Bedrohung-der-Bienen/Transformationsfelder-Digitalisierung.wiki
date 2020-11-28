@@ -22,4 +22,5 @@ Facilitator: [Babak Mehrabipour](https://github.com/babakmehrabipour)
 * [Mittwoch](Mittwoch)
 * [Donnerstag](Donnerstag)
 * [Freitag](Freitag)
+## Business Innovation
 * [Business Innovation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Business-Innovation)
