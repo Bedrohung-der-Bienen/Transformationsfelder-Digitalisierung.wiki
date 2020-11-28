@@ -14,7 +14,6 @@ Documentory: [Ayse Erdur](https://github.com/Ayse-Erdur)
 Scribbels: [Merve Tanriverdi](https://github.com/mervetv), [Linnéa Doberstein](https://github.com/Moosgloeckchen)  
 Facilitator: [Babak Mehrabipour](https://github.com/babakmehrabipour)  
 
-## Module
 ## Tage des Sprints
 
 * [Montag](Montag)
