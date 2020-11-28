@@ -7,10 +7,6 @@ Der Schutz und der Erhalt von Artenvielfalt und Biodiversität sind zentrale Zuk
 ## Problemraum
 Bienen werden durch viele Faktoren bedroht. Zum einen dadurch, dass die industrielle Landwirtschaft Pestizide einsetzt und zum anderen durch die Zerstörung wichtiger Lebensräume. Flächen werden versiegelt durch Straßen, Gewerbe und Wohnbebauung. Auch Monokulturen stellen eine Bedrohung dar, also große Felder, die nur eine Pflan-zensorte besitzen. Dabei sind Wildbienen mehr bedroht als Honigbienen. Diese haben einen geringeren Nachwuchs, weil keine Pollen und Nektar zu Verfügung stehen. Um genug Nahrung für einen einzigen Nachwuchs zu erhalten, muss eine Wildbienenweibchen 100 Blüten besuchen. Außerdem spielt der Klimawandel eine Bedeutung und verwirrt die Bienen. Milde Winter führen zu frühzeitigem Schlüpfen und dieses überleben nur wenige. Auch Schädlinge wie die Varroa-Milbe, welche sich vom Blut der Bienen ernähren, stellen eine Bedrohung dar. In der unteren Abbildung werden alle Probleme dargestellt.
 
-
-## Gruppe
-Projekt Bedrohung der Bienen - Medieninformatik Master, Technische Hochschule Köln    
- _Decider: [Bouchra Allachi](https://github.com/Bouchra-Allachi)_ , _Documentory: [Ayse Erdur](https://github.com/Ayse-Erdur)_ , Scribbels: [Merve Tanriverdi](https://github.com/mervetv), [Linnéa Doberstein](https://github.com/Moosgloeckchen)  , _Facilitator: [Babak Mehrabipour](https://github.com/babakmehrabipour)_  ·
  
 
 ## Tage des Sprints
