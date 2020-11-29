@@ -1,4 +1,4 @@
-## Part 1 - 17.11.20
+## Part 1 - 17.11.20 - Ideensammlung
 
 ### Kunden & Nutzer
 * Wie kann man das Produkt vervollständigen?  
