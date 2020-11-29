@@ -129,6 +129,5 @@
 * Pflanzenkatalog?﻿
     * Bienenfreundliche Pflanzen
 
-##Part 2 - 25.11.2020 
-
+## Part 2 - 25.11.2020 
 [Unser Geschäftsmodell](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/BI-Exploration---Gesch%C3%A4ftsmodell)
