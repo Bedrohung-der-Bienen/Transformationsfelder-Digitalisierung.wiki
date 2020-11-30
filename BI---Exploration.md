@@ -1,5 +1,5 @@
 ## Part 1 - 17.11.20 - Ideensammlung
-[Ideensammlung]()
+[Ideensammlung](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Ideensammlung)
 ### Kunden & Nutzer
 * Wie kann man das Produkt vervollständigen?  
   > Indem die Lücken aus den anderen Wettbewerber analysiert werden und diese in einem Produkt mit den Informationen der vorhandenen Lösungen zusammenführt.  
