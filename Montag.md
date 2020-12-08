@@ -50,8 +50,9 @@ Informationen zu den Interviewfragen aus dem Buch „Design Sprint“ herausgear
 7.	Überarbeitung der Sprint- Fragen
 #### Fragen für die Experteninterview (Imker, Bundesministerium, Gartenverein) gesammelt
 #### HMW- Fragen definiert 
-*	Beispiele:	Wie können wir Nutzer motivieren?
-                        Wie können wir die Nutzer dazu bringen, deren Garten/ Balkon bereitzustellen?
+*	Beispiele:	
+Wie können wir Nutzer motivieren?                        
+Wie können wir die Nutzer dazu bringen, deren Garten/ Balkon bereitzustellen?
 
 #### Bis zur nächsten Session
 Durchführung der Experteninterview
