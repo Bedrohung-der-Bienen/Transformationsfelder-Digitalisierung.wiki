@@ -25,7 +25,7 @@ Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die G
 
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
-Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan integriert und eine Heatmap erzeugt (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/## WKW-Fragen)).
+Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan integriert und eine Heatmap erzeugt (siehe [Wkw-Fragen](https://github.com/)).
 
 Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das...... Mit diesem Fokus konnte die nächsten Sprinttage weitergearbeitet und eine Lösungsidee entwickelt werden.
 
