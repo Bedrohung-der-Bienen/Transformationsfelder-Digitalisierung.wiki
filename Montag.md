@@ -46,51 +46,52 @@ Die Fragen wurden von dem Teammitgliedern erstellt. Danach wurden die Fragen gec
 
 * WKW-Fragen mit priorität 1:
 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
+  * Wie können wir uns von Konkurrenten abheben?
+  * Wie können wir prüfen, ob Privatflächen genug Nährstoffe haben?
+  * Wie können wir Personen von unserem System überzeugen?
+  * Wie können wir die Erwartungen von Nutzer erfüllen?
+  * Wie können wir dazu motivieren Pflanzen auszusäen
+  * Wie können wir dafür sorgen, dass die Menschen selber Bienenhotels aufstellen?
+  * Wie können wir die Menschen dazu bringen, grundsätlich Bienen freundlicher zu handeln?
+  * Wie können wir informationen sammeln?
+  * Wie können wir informationen gestalten?
+  * wie können wir passive Nutzer mit Handlungsempfehlungen versorgen?
+  * wie können wir passive Nutzer mit Information versorgen?
 
 * WKW-Fragen mit priorität 2:
 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
-  *
-  *
-  *
-  *
-  *
-  *
-  *
-  *
-  *
+  * Wie können wir Personen auf unser System aufmerksam machen?
+  * Wie können wir Eingriffe in die Natur von Menschen senken?
+  * Wie können wir dafür sorgen, dass die Bienen genügend Baumaterial zum Nisten finden
+  * Wie können wir Bienen-krankheiten vorbeugen?
+  * Wie können wir es schaffen, dass die Menschen mehr Bienenwissen erlangen?
+  * Wie können wir es schaffen, dass es mehr Nahrung für die Bienen gibt?
+  * Wie Können wir es schaffen, dass die Bienen mehr Lebensraum haben?
+  * Wie können wir dafür sorgen, das die Nutzer keine Schädlinge verwenden?
+  * Wie können wir es schaffen, dass Bienen nicht mehr Krank werden ?
+  * wie können wir den Nutzern Handlungsempfehlungen geben?
+  * wie können wir infos über futter aufbereiten?
+  * wie können wir informationen über Schädliche handlungen für Bienen darstellen?
+  * Wie können wir Nutzer dazu bringen qualitativ gute Saatgüter zu nutzen?
+  * wie können wir infos über aussat verhältnisse (boden, licht,.. ) aufbereiten ?
+  * wie können wir infos über Nistverhältnisse aufbereiten?
+  * Wie können wir dafür sorgen, dass die Menschen richtige Pflanzen säen?(Wetter,Lichtverhäältnisse, Jahreszeiten,etc.) ?
+  * Wie können wir, Menschen überzeugen Bienenfreundliche Pflanzen zu säen statt andere Pflanzen?
+  * Wie können wir das Wissen über Bienenfreundliches gärtnern übermitteln?
 
 * WKW-Fragen mit priorität 3:
 
-  * 
-  * 
-  * 
-  * 
-  * 
-  * 
+  * Wie können wir unsere Zielgruppe erreichen?
+  * Wie können wir weitere Interessen unserer Zielgruppe identifizieren?
+  * Wie können wir Bienenpflanzen identifizieren?
+  * Wie können wir die Erwartungen der Nutzer übertreffen?
+  * wie können wir den Menschen die Angst vor Bienen nehmen sodass weniger Bienen getötet werden ?
+  * Wie können wir Maßnahmen zum Schutz der Bienen unterstützen?
 
 * WKW-Fragen mit priorität 4:
 
-  * 
-  * 
+  * Wie können wir unsere Partner von einer Zusammenarbeit überzeugen?
+  * Wie können wir das System vorstellen?
 
 
 
