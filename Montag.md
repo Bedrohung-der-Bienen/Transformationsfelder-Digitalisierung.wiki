@@ -1,43 +1,138 @@
-## Day 1
 
-### Part 1 - 4.11.2020
+Gestartet wird bei dem Sprint mit dem Sprintmontag.Es wurden verschiedene Aspekte der Kommunikation und Organisation besprochen. Im folgenden sind die Ergebnisse aufgelistet:
 
-#### Rollen & Mitglieder: 
-Decider: Bouchra Allachi  
-Documentory: Ayse Erdur  
-Scribbels: Merve Tanriverdi, Linnéa Doberstein  
-Facilitator: Babak Mehrabipour
-
-#### Tools
-
-Es wurden verschiedene Aspekte der Kommunikation und Organisation besprochen. Im folgenden sind die Ergebnisse aufgelistet:
 * Kommunikation (Text und Voice): __Discord__
 * kollaboratives Arbeiten (Storyboarding, Mapping,...): __Miro__
 * Projektorganisation & Dokumentation: __Github Projects__
 
-#### Thema
-* Recherche durchgeführt und Thema herausgearbeitet  
+An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag WkW-Fragen und eine Heatmap erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
 
-#### Ausarbeitung
-* Es wurde die Struktur der Ausarbeitung festgelegt
+Anfangs wurde mittels des vorgegebenen Problemszenarios des Project-Owners versucht ein [Sprintziel](https://github.com/), [Sprintfragen](https://github.com/) und ein [Routenplan](https://github.com/) zu erstellen. Da jedoch zu wenig Informationen zum Nutzungskontext aus diesem Szenario hervorgingen und der Routenplan zu groß gefächert war, musste sich zuerst mehr mit dem Nutzungskontext auseinander gesetzt werden.
+Nachdem ein Brainstorming Licht in das Dunkel gebracht hat, konnte ein adäquates langfristiges Sprintziel mit Sprintfragen zum Nutzungsproblem erstellt werden. Das Sprintziel lautet wie folgt.
 
-#### Interview Planung
+**Unser Ziel ist es, eine Umwelt und (ein soziales Netzwerk zu schaffen), in dem Menschen und Bienen zusammenleben, sich gegenseitig positiv beeinflussen, und die Artenvielfalt der Bienen wieder ansteigt.**
 
-##### 1. Interviewfragebogen erstellen  
-  ... wird im nächsten Schritt erstellt
-##### 2. Auswahl der Interviewpartner  
+Die [Sprintfragen](https://github.com/) wurden mit den Fragestellungen aus _Knapp_ erstellt. Mit diesen Fragen konnte geklärt werden, welche Informationen im Verlauf des Projektes weiterhin benötigt werden. Zudem konnten Ursachen für Misserfolge im Voraus geklärt werden, sodass sie bei der Durchführung kein Problem mehr darstellen würden.
 
-Angestrebt werden Interviews mit sowohl _Experten_ als auch Interessenten.  
-Folgende Personen werden im nächsten Schritt nach Ihrem interesse befragt:
-  * Bundesminesterium für Ernährung und Landwirtschaften (1-2)  
-  * Experten für Garten und Landschaft (1-2)  
-  * Bienenexperten (2)  
-  --> es werden 4-6 Interviews angestrebt  
+Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
+
+| ![Version des Routenplans](https://www2.pic-upload.de/img/36830147/UserJourneyMapping.jpg) | 
+|:--:| 
+| *Routenplan* |
+
+Andere Schritt des Sprintmontags war das Formulieren der "_Wie können wir_"-Fragen mit Blick auf den Routenplan. 
+Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die Grundlage für die kreative Lösungsfindung des Teams geschaffen wird. Mit den Fragen werden Aufgaben an das Team erstellt, die zur Lösung des zuvor festgelegten Nutzungsproblems beitragen.[Wkw-Fragen](https://github.com/)) 
+
+Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
+
+Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan integriert und eine Heatmap erzeugt (siehe [Wkw-Fragen](https://github.com/)).
+
+Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das...... Mit diesem Fokus konnte die nächsten Sprinttage weitergearbeitet und eine Lösungsidee entwickelt werden.
+
+Die Experteninterviews wurden erst nach der Festlegung des Fokuspunkts durchgeführt, da die Terminpläne der Experten vorher sehr voll waren. Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals _ , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
+
+Zuvor wurden Fragen festgelegt, die den Experten während der Interviews gestellt werden sollten, damit die Interviews in eine Richtung gelenkt werden konnten (siehe [Fragen-Interview 1](https://github.com/), [Fragen-Interview 2](https://github.com/), [Fragen-Interview 3](https://github.com/)). Allerdings wurden die Interviews offen gehalten, um über dies weitere Informationen zu erfahren.
+
+Die wichtigsten Erkenntnisse aus den Interviews werden in Abschnitt [Ergebnisse](https://github.com/) beschrieben.
 
 
-### Part 2 - 25.11.2020
-#### Thema
-Einführung zu den Experteninterviews und den „How might we“ Fragen
+## Sprint-Fragen
+* Wie können wir es schaffen dass alle motiviert bleiben sich über Bienen zu informieren?
+* Wie können wir es schaffen, dass alle die Bienen mit ihren gegebenen Möglichkeiten (Garten, Terasse) unterstützen?
+* Wie können wir es schaffen das keiner mehr schädlich für Bienen gärtnert?
+
+## WKW-Fragen
+Die Fragen wurden von dem Teammitgliedern erstellt. Danach wurden die Fragen geclustert und priorisiert. 
+
+* WKW-Fragen mit priorität 1:
+
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+
+* WKW-Fragen mit priorität 2:
+
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+  *
+  *
+  *
+  *
+  *
+  *
+  *
+  *
+  *
+
+* WKW-Fragen mit priorität 3:
+
+  * 
+  * 
+  * 
+  * 
+  * 
+  * 
+
+* WKW-Fragen mit priorität 4:
+
+  * 
+  * 
+
+
+
+
+## 1. Experteninterview
+Es wurde ein Termin am 03.12.2020 mit BMEL vereinbart. Dafür wurden im Vorfeld schon Leitfaden mit Fragen angefertigt, die im Interview geklärt werden sollen:
+* Welche bedrohngen für Bienen gibt es aus Ihrem Wissen und Ihren Erfahrungen?
+* Welche Maßnahmen haben sie eingeleitet um dagegen zu wirken oder können Sie sich noch vorstellen voran zu treiben?
+* Welche Arten von Wildbienen gibt es in Deutschland bzw. können Sie mit ihren Maßnahmen unterstürzen?
+* Aus welchen Gründen haben Sie angefangen Ihre Bienen-App zu erstellen? Was war die Motivation dafür?
+* Woher beziehen Sie Ihre Informationen?
+* Dürfen wir die Informationen aus Ihrer App für unser Projekt nutzen? Bzw. mit Einschräkungen?
+*kennen Sie Konkurrenz Produkte?
+
+Abruf des Interviews: 
+
+## 2. Experteninterview
+
+Das zweite Experteninterview wurde am 21.11.2020 durchgeführt. Dabei wurde ein Experte von _Imkerverein Mülheim an der Ruhr e.V interviewt. Dabei wurde folgende Fragen gestellt:
+
+* 
+*
+
+## 3. Experteninterview
+
+Das dritte Experteninterview wurde am 05.12.2020 durchgeführt. Dabei wurde  Herr Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ interviewt. Dabei wurde folgende Fragen gestellt:
+
+* 
+*
+*
+*
+
+## Ergebnisse der Interviews
+Durch die Interviews konnten folgende Erkenntnisse gezogen werden:
+
+* 
+*
+*
+*
+
+
+
 #### Vorbereitung der Interviewfragen
 Informationen zu den Interviewfragen aus dem Buch „Design Sprint“ herausgearbeitet
 *	Leitfaden für die Experteninterviews erstellt
@@ -48,13 +143,7 @@ Informationen zu den Interviewfragen aus dem Buch „Design Sprint“ herausgear
 5.	wenn nötig Routenplan ändern
 6.	Ziele überarbeiten
 7.	Überarbeitung der Sprint- Fragen
-#### Fragen für die Experteninterview (Imker, Bundesministerium, Gartenverein) gesammelt
-#### HMW- Fragen definiert 
-*	Beispiele:	
-- Wie können wir Nutzer motivieren?                        
-- Wie können wir die Nutzer dazu bringen, deren Garten/ Balkon bereitzustellen?
 
-#### Bis zur nächsten Session
-- Durchführung der Experteninterview
-- HMW- Fragen erstellen
+
+
 
