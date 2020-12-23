@@ -16,7 +16,7 @@ Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder
 
 Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 
-----------> Hier kommt Routenmap
+----------> Hier kommt Routenplan
 
 
 
@@ -149,16 +149,6 @@ Durch die Interviews konnten folgende Erkenntnisse gezogen werden:
 
 
 
-#### Vorbereitung der Interviewfragen
-Informationen zu den Interviewfragen aus dem Buch „Design Sprint“ herausgearbeitet
-*	Leitfaden für die Experteninterviews erstellt
-1.	eine kurze Erklärung worum es geht
-2.	Ziel erläutern (Routenplan, Sprint-Fragen)
-3.	Experten bitten, was er/sie über die Aufgabe weiß
-4.	die Interviewfragen stellen
-5.	wenn nötig Routenplan ändern
-6.	Ziele überarbeiten
-7.	Überarbeitung der Sprint- Fragen
 
 
 
