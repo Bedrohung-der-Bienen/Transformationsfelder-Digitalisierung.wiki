@@ -138,11 +138,14 @@ Das dritte Experteninterview wurde am 05.12.2020 durchgeführt. Dabei wurde  Her
 ## Ergebnisse der Interviews
 Durch die Interviews konnten folgende Erkenntnisse gezogen werden:
 
-* 
-*
-*
-*
-*
+* die Imkerei trägt nicht zur Artenvielfalt bei, Honigbienen sind Monokulturen.
+* eine Aplikation, die Informationen für Imker und Interessierte bereitstellt ist zu komplex.
+* Man braucht genügend Nährstoffe im Boden.
+* Nährstoffe können im Labor überprüft werden.
+* Im Winter kann man keine Pflanzen säen.
+* Die Zahl der Menschen, die ihre Gärten schottern oder betonen, nimmt zu.
+* Wichtigste Bedrohung der Bienen ist die Eingriffe des Menschen in die Natur(die Landnutzung, Änderung in unseren Landnutzung in unserer Landschaftsnutzung)
+* Die Nutzung von Nisthilfen sind völlig unbestritten.
 
 
 
