@@ -7,7 +7,7 @@ Gestartet wird bei dem Sprint mit dem Sprintmontag.Es wurden verschiedene Aspekt
 
 An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag WkW-Fragen und eine Heatmap erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
 
-Anfangs wurde mittels des vorgegebenen Problemszenarios des Project-Owners versucht ein Sprintziel, [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#sprint-fragen) und ein [Routenplan](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#routenplan) zu erstellen. Da jedoch zu wenig Informationen zum Nutzungskontext aus diesem Szenario hervorgingen und der Routenplan zu groß gefächert war, musste sich zuerst mehr mit dem Nutzungskontext auseinander gesetzt werden.
+Anfangs wurde mittels des vorgegebenen Problemszenarios des Project-Owners versucht ein Sprintziel, [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#sprint-fragen) und ein Routenplan zu erstellen. Da jedoch zu wenig Informationen zum Nutzungskontext aus diesem Szenario hervorgingen und der Routenplan zu groß gefächert war, musste sich zuerst mehr mit dem Nutzungskontext auseinander gesetzt werden.
 Nachdem ein Brainstorming Licht in das Dunkel gebracht hat, konnte ein adäquates langfristiges Sprintziel mit Sprintfragen zum Nutzungsproblem erstellt werden. Das Sprintziel lautet wie folgt.
 
 **Unser Ziel ist es, eine Umwelt und (ein soziales Netzwerk zu schaffen), in dem Menschen und Bienen zusammenleben, sich gegenseitig positiv beeinflussen, und die Artenvielfalt der Bienen wieder ansteigt.**
@@ -33,7 +33,7 @@ Die Experteninterviews wurden erst nach der Festlegung des Fokuspunkts durchgef�
 
 Zuvor wurden Fragen festgelegt, die den Experten während der Interviews gestellt werden sollten, damit die Interviews in eine Richtung gelenkt werden konnten (siehe [Fragen-Interview 1](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#1-experteninterview), [Fragen-Interview 2](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#2-experteninterview), [Fragen-Interview 3](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#3-experteninterview)). Allerdings wurden die Interviews offen gehalten, um über dies weitere Informationen zu erfahren.
 
-Die wichtigsten Erkenntnisse aus den Interviews werden in Abschnitt [Ergebnisse](https://github.com/) beschrieben.
+Die wichtigsten Erkenntnisse aus den Interviews werden in Abschnitt [Ergebnisse](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#ergebnisse-der-interviews) beschrieben.
 
 
 ## Sprint-Fragen
