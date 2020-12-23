@@ -106,8 +106,6 @@ Es wurde ein Termin am 03.12.2020 mit BMEL vereinbart. Dafür wurden im Vorfeld 
 * Dürfen wir die Informationen aus Ihrer App für unser Projekt nutzen? Bzw. mit Einschräkungen?
 *kennen Sie Konkurrenz Produkte?
 
-Abruf des Interviews: 
-
 ## 2. Experteninterview
 
 Das zweite Experteninterview wurde am 21.11.2020 durchgeführt. Dabei wurde ein Experte von _Imkerverein Mülheim an der Ruhr e.V interviewt. Dabei wurde folgende Fragen gestellt:
