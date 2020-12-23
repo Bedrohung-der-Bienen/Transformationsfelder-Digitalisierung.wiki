@@ -2,7 +2,7 @@
 Gestartet wird bei dem Sprint mit dem Sprintmontag.Es wurden verschiedene Aspekte der Kommunikation und Organisation besprochen. Im folgenden sind die Ergebnisse aufgelistet:
 
 * Kommunikation (Text und Voice): __Discord__
-* kollaboratives Arbeiten (Storyboarding, Mapping,...): __Miro__
+* kollaboratives Arbeiten (Storyboarding, Mapping,...): [__Miro__](https://miro.com/app/board/o9J_kgtkRCU=/)
 * Projektorganisation & Dokumentation: [__Github Projects__](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/projects/1)
 
 An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag WkW-Fragen und eine Heatmap erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
