@@ -112,22 +112,32 @@ Abruf des Interviews:
 
 Das zweite Experteninterview wurde am 21.11.2020 durchgeführt. Dabei wurde ein Experte von _Imkerverein Mülheim an der Ruhr e.V interviewt. Dabei wurde folgende Fragen gestellt:
 
-* 
-*
+* Wieso haben Sie sich für die Imkerei als Hobby entschieden?
+* Was sind Ihre Aufgaben als Imker in Bezug auf die Artenvielfalt?
+* Woher beziehen Sie Ihre Informationen zur Haltung der Bienen?  Rückfrage: Welche Maßnahmen dagegen gibt es?
+* Wie können Krankheiten erkannt werden? Rückfrage: wie können diese behandelt werden?
+* Welche Bienenarten gibt es in Deutschland?
+* Halten Sie es für sinnvoll eine Verbindung zwischen dieser App und einer App für Interessierte herzustellen?
 
 ## 3. Experteninterview
 
 Das dritte Experteninterview wurde am 05.12.2020 durchgeführt. Dabei wurde  Herr Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ interviewt. Dabei wurde folgende Fragen gestellt:
 
-* 
-*
-*
-*
+* Wie/ Warum wurde das Projekt "Wildblumenwiesen" in Bezug auf Nachhaltigkeit ins Leben gerufen?
+* Was sind Ihre Tätigkeiten in diesem Projekt? Worauf muss geachtet werden?
+* Wie können die Aufgaben als Maßnahmen für die Artenvielfalt gesehen werden?
+* Wie lange dauert dieses Projekt bzw. ein Projekt dieser Art?
+* Beschäftigen Sie sich mit dem Thema Insekten und Bienen generell?
+* Würden Sie bezüglich des Themas "Bedrohung der Bienen" aktiv handeln? --> z.B. Pflanzen einpflanzen, Nisthilfen im Garten
+* Inwiefern ist es möglich einen Gartenverleih zu ermöglichen?
+* Wie kann man Interessenten kontaktieren?
+* Gibt es rechtliches zu betrachten? Wenn ja, was?
 
 ## Ergebnisse der Interviews
 Durch die Interviews konnten folgende Erkenntnisse gezogen werden:
 
 * 
+*
 *
 *
 *
