@@ -16,9 +16,7 @@ Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder
 
 Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 
-| ![Version des Routenplans](https://www2.pic-upload.de/img/36830147/UserJourneyMapping.jpg) | 
-|:--:| 
-| *Routenplan* |
+
 
 Andere Schritt des Sprintmontags war das Formulieren der "_Wie können wir_"-Fragen mit Blick auf den Routenplan. 
 Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die Grundlage für die kreative Lösungsfindung des Teams geschaffen wird. Mit den Fragen werden Aufgaben an das Team erstellt, die zur Lösung des zuvor festgelegten Nutzungsproblems beitragen.[Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)) 
@@ -26,6 +24,10 @@ Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die G
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
 Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan integriert und eine Map erzeugt (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)).
+
+| ![Version des Routenplans](https://www2.pic-upload.de/img/36830147/UserJourneyMapping.jpg) | 
+|:--:| 
+| *Routenplan* |
 
 Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das...... 
 
