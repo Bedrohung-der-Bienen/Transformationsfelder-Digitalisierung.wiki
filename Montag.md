@@ -5,7 +5,7 @@ Gestartet wird bei dem Sprint mit dem Sprintmontag.Es wurden verschiedene Aspekt
 * kollaboratives Arbeiten (Storyboarding, Mapping,...): [__Miro__](https://miro.com/app/board/o9J_kgtkRCU=/)
 * Projektorganisation & Dokumentation: [__Github Projects__](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/projects/1)
 
-An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag WkW-Fragen und eine Heatmap erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
+An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag WkW-Fragen erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
 
 Anfangs wurde mittels des vorgegebenen Problemszenarios des Project-Owners versucht ein Sprintziel, [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#sprint-fragen) und ein Routenplan zu erstellen. Da jedoch zu wenig Informationen zum Nutzungskontext aus diesem Szenario hervorgingen und der Routenplan zu groß gefächert war, musste sich zuerst mehr mit dem Nutzungskontext auseinander gesetzt werden.
 Nachdem ein Brainstorming Licht in das Dunkel gebracht hat, konnte ein adäquates langfristiges Sprintziel mit Sprintfragen zum Nutzungsproblem erstellt werden. Das Sprintziel lautet wie folgt.
@@ -25,9 +25,9 @@ Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die G
 
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
-Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan integriert und eine Heatmap erzeugt (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)).
+Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan integriert und eine Map erzeugt (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)).
 
-Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das...... Mit diesem Fokus konnte die nächsten Sprinttage weitergearbeitet und eine Lösungsidee entwickelt werden.
+Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das...... 
 
 Die Experteninterviews wurden erst nach der Festlegung des Fokuspunkts durchgeführt, da die Terminpläne der Experten vorher sehr voll waren. Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
 
