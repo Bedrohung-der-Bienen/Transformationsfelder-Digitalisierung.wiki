@@ -108,7 +108,7 @@ Es wurde ein Termin am 03.12.2020 mit BMEL vereinbart. Dafür wurden im Vorfeld 
 * Aus welchen Gründen haben Sie angefangen Ihre Bienen-App zu erstellen? Was war die Motivation dafür?
 * Woher beziehen Sie Ihre Informationen?
 * Dürfen wir die Informationen aus Ihrer App für unser Projekt nutzen? Bzw. mit Einschräkungen?
-*kennen Sie Konkurrenz Produkte?
+* kennen Sie Konkurrenz Produkte?
 
 ## 2. Experteninterview
 
