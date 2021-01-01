@@ -31,7 +31,7 @@ Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan inte
 |:--:| 
 | *Routenplan-Map* |
 
-Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das...... 
+Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das Bienenwissen.
 
 Die Experteninterviews wurden erst nach der Festlegung des Fokuspunkts durchgeführt, da die Terminpläne der Experten vorher sehr voll waren. Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
 
