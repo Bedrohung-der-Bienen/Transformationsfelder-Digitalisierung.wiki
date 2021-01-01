@@ -101,7 +101,7 @@ Die Fragen wurden von dem Teammitgliedern erstellt. Danach wurden die Fragen gec
 
 
 ## 1. Experteninterview
-Es wurde ein Termin am 03.12.2020 mit BMEL vereinbart. Dafür wurden im Vorfeld schon Leitfaden mit Fragen angefertigt, die im Interview geklärt werden sollen:
+Es wurde ein Termin am 03.12.2020 mit BMEL(_Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals_) vereinbart. Dafür wurden im Vorfeld schon Leitfaden mit Fragen angefertigt, die im Interview geklärt werden sollen:
 * Welche bedrohngen für Bienen gibt es aus Ihrem Wissen und Ihren Erfahrungen?
 * Welche Maßnahmen haben sie eingeleitet um dagegen zu wirken oder können Sie sich noch vorstellen voran zu treiben?
 * Welche Arten von Wildbienen gibt es in Deutschland bzw. können Sie mit ihren Maßnahmen unterstürzen?
@@ -112,7 +112,7 @@ Es wurde ein Termin am 03.12.2020 mit BMEL vereinbart. Dafür wurden im Vorfeld 
 
 ## 2. Experteninterview
 
-Das zweite Experteninterview wurde am 21.11.2020 durchgeführt. Dabei wurde ein Experte von _Imkerverein Mülheim an der Ruhr e.V interviewt. Dabei wurde folgende Fragen gestellt:
+Das zweite Experteninterview wurde am 21.11.2020 durchgeführt. Dabei wurde ein Experte von _Imkerverein Mülheim an der Ruhr e.V_ interviewt. Dabei wurde folgende Fragen gestellt:
 
 * Wieso haben Sie sich für die Imkerei als Hobby entschieden?
 * Was sind Ihre Aufgaben als Imker in Bezug auf die Artenvielfalt?
