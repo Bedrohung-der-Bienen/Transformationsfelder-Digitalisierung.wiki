@@ -33,7 +33,7 @@ Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan inte
 
 Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das Bienenwissen.
 
-Die Experteninterviews wurden erst nach der Festlegung des Fokuspunkts durchgeführt, da die Terminpläne der Experten vorher sehr voll waren. Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
+Die Experteninterviews wurden erst nach der Festlegung des Fokuspunkts durchgeführt, da die Terminpläne der Experten vorher sehr voll waren. Die Experten waren Martin Hannen von der Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
 
 Zuvor wurden Fragen festgelegt, die den Experten während der Interviews gestellt werden sollten, damit die Interviews in eine Richtung gelenkt werden konnten (siehe [Fragen-Interview 1](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#1-experteninterview), [Fragen-Interview 2](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#2-experteninterview), [Fragen-Interview 3](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#3-experteninterview)). Allerdings wurden die Interviews offen gehalten, um über dies weitere Informationen zu erfahren.
 
