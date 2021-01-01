@@ -17,7 +17,7 @@ Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder
 Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 | ![Version des Routenplans](https://www2.pic-upload.de/img/36834263/RoutenMap.jpg) | 
 |:--:| 
-| *Routenplan-Map* |
+| *Routenmap* |
 
 
 Andere Schritt des Sprintmontags war das Formulieren der "_Wie können wir_"-Fragen mit Blick auf den Routenplan. 
@@ -29,7 +29,7 @@ Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan inte
 
 | ![Version des Routenplans](https://www2.pic-upload.de/img/36830147/UserJourneyMapping.jpg) | 
 |:--:| 
-| *Routenplan-Map* |
+| *RoutenMap mit WKW-Fragen* |
 
 Das Ergebnis des Sprintmontags war die Festlegung des Fokuspunktes auf das Bienenwissen.
 
