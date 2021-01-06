@@ -27,7 +27,7 @@ Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden,
 
 Danach wurden die Wkw-Fragen mit den meisten Klebepunkten in den Routenplan integriert und eine Map erzeugt (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)).
 
-| ![Version des Routenplans](https://www2.pic-upload.de/img/36830147/UserJourneyMapping.jpg) | 
+| ![Version des Routenplans](https://www2.pic-upload.de/img/36836680/Routenmap-wkw.jpg) | 
 |:--:| 
 | *RoutenMap mit WKW-Fragen* |
 
