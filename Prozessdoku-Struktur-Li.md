@@ -20,6 +20,8 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 
 ## Domänen Recherche (Version 1)
 
+![ALT TEXT](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
+
 ## Problemfelder
 
 ## Wettbewerber Recherche
