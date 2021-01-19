@@ -1,5 +1,15 @@
+# Montag - Sprint Tag 1
 
-Gestartet wird bei dem Sprint mit dem Sprintmontag.Es wurden verschiedene Aspekte der Kommunikation und Organisation besprochen. Im folgenden sind die Ergebnisse aufgelistet:
+## Ziele
+* Tooling Entscheidungen
+* Experteninterviews und HMW-Fragen
+* Long-Term-Goal und Sprintfragen 
+* User Journey Map
+* Lightningdemos
+* 4-Part-Sketching
+
+## Tooling
+Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommunikation und Organisation besprochen. Im folgenden sind die Ergebnisse aufgelistet:
 
 * Kommunikation (Text und Voice): __Discord__
 * kollaboratives Arbeiten (Storyboarding, Mapping,...): [__Miro__](https://miro.com/app/board/o9J_kgtkRCU=/)
