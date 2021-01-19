@@ -20,10 +20,10 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
 
 ## Problemfelder
-![ALT TEXT](./images/prolembereiche_version_1?raw=true "")
+![ALT TEXT](./images/problembereiche_version_1.png?raw=true "")
 
 ## Wettbewerber Recherche
-![ALT TEXT](./images/images\Inkedwettbewerber_research.jpg?raw=true "")
+![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
 
 ### Warum funktionieren deren Konzepte nicht
 
@@ -60,13 +60,13 @@ Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die G
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
 
-![ALT TEXT](./images/images/hmw1.PNG?raw=true "")
+![ALT TEXT](./images/hmw1.PNG?raw=true "")
 
 ## Iteration
 
 ### Domänen Recherche (Version 2)
 
-![ALT TEXT](./images/images/domain_research_2.PNG?raw=true "")
+![ALT TEXT](./images/domain_research_2.PNG?raw=true "")
 
 ### Problemfelder
 
@@ -77,11 +77,11 @@ Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden,
 ### HMW - Fragen (Version 2)
 
 
-![ALT TEXT](./images/images/hmw2.PNG?raw=true "")
+![ALT TEXT](./images/hmw2.PNG?raw=true "")
 
 ## Long Term Goal
 
-![ALT TEXT](./images/images/longTermGoal.PNG?raw=true "")
+![ALT TEXT](./images/longTermGoal.PNG?raw=true "")
 
 ## Sprint Fragen
 
@@ -95,7 +95,7 @@ Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 
  Wkw-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)).
 
-![ALT TEXT](./images/images/images\userJourneyMap.PNG.PNG?raw=true "")
+![ALT TEXT](./images/userJourneyMap.PNG.PNG?raw=true "")
 
 ## Lightning Demos
 
