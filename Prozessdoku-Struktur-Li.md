@@ -1,5 +1,3 @@
-# TESTEST
-
 # Montag - Sprint Tag 1
 An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag WkW-Fragen erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
 
