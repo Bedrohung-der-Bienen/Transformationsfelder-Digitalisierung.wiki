@@ -19,13 +19,21 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 ## Domänen Recherche (Version 1)
 ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
 
+-text schreiben-
+
 ## Problemfelder
 ![ALT TEXT](./images/problembereiche_version_1.png?raw=true "")
+
+-text schreiben-
 
 ## Wettbewerber Recherche
 ![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
 
+-text schreiben-
+
 ### Warum funktionieren deren Konzepte nicht
+
+-text schreiben-
 
 ## Experteninterviews
 
@@ -62,7 +70,6 @@ Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die G
 
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
-
 ![ALT TEXT](./images/hmw1.PNG?raw=true "")
 
 ## Iteration
@@ -90,16 +97,25 @@ Bei dieser Domänenrecherche sind wir sehr tief in die Materie eingestiegen und 
 
 ### Problemfelder
 
+-text schreiben-
+
 ### Fragestellungen
+
+-text schreiben-
 
 ### Lösungsansätze
 
+-text schreiben-
+
 ### HMW - Fragen (Version 2)
 
+-text schreiben-
 
 ![ALT TEXT](./images/hmw2.PNG?raw=true "")
 
 ## Long Term Goal
+
+-text schreiben-
 
 ![ALT TEXT](./images/longTermGoal.PNG?raw=true "")
 
@@ -110,17 +126,22 @@ Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder
 ![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
 
 ## User Journey Map
+
+-text schreiben-
+
 Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 
-
- HMW-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert.
+HMW-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert.
 
 ![ALT TEXT](./images/userJourneyMap.PNG?raw=true "")
 
 ## Lightning Demos
 
+-text schreiben-
+
 ## 4 Part Scetching
 
+-text schreiben-
 
 ## nächster Sprinttag
 zum [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Dienstag)
