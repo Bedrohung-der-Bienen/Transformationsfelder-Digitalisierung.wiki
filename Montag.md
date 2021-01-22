@@ -66,7 +66,7 @@ Mit den Ergebnissen der Interviews haben wir uns gegen die Einarbeitung der Imke
 
 ## HMW - Fragen (Version 1)
 Andere Schritt des Sprintmontags war das Formulieren der "_How Might We_"-Fragen mit Blick auf den Routenplan. 
-Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die Grundlage für die kreative Lösungsfindung des Teams geschaffen wird. Mit den Fragen werden Aufgaben an das Team erstellt, die zur Lösung des zuvor festgelegten Nutzungsproblems beitragen.[Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)) 
+Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die Grundlage für die kreative Lösungsfindung des Teams geschaffen wird. Mit den Fragen werden Aufgaben an das Team erstellt, die zur Lösung des zuvor festgelegten Nutzungsproblems beitragen. 
 
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
