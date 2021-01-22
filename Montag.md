@@ -153,7 +153,7 @@ Die wurden mit den Fragestellungen aus _Knapp_ erstellt. Mit diesen Fragen konnt
 ![ALT TEXT](./images/sprintFragen.jpg?raw=true "")
 
 ## User Journey Map
-Mit der _User Journey Map (zu dt. Routenplan) wurden die präskriptiven Aufgaben eines Benutzers modelliert. 
+Mit der _User Journey Map_ (zu dt. Routenplan) wurden die präskriptiven Aufgaben eines Benutzers modelliert. 
 
 Wir haben eine _User Journey Map_ erstellt, mit dem Sprint-Ziel, die Benutzer dazu zu bringen, Lebensraum für Wildbienen zur Verfügung zu stellen. Dabei sind wir vom  Bieneninteressierten ausgegangen, der auf unser System aufmerksam wird und sich Bienen wissen aneignen möchte. Er möchte ihnen Lebensraum bereitstellen. Dabei bietet sich ihm die Möglichkeit entweder Wissen zu Nistmöglichkeiten aneigenen und diese zur Verfügung stellen oder er bekommt die notwendigen Informationen um sich Pflanzenwissen anzueignen und diese auszusäen um Nahrung zur Verfügung zu stellen. Mit beiden Varianten hat der Nutzer das Ziel erreicht den Wildbienen Lebensraum zur Verfügung zu stellen.
 
