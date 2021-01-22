@@ -31,28 +31,28 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 
 Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals_  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
 
-Zuvor wurden Fragen festgelegt, die den Experten während der Interviews gestellt werden sollten, damit die Interviews in eine Richtung gelenkt werden konnten (siehe [Fragen-Interview 1](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#1-experteninterview), [Fragen-Interview 2](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#2-experteninterview), [Fragen-Interview 3](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#3-experteninterview)). Allerdings wurden die Interviews offen gehalten, um über dies weitere Informationen zu erfahren.
+Zuvor wurden Fragen festgelegt, die den Experten während der Interviews gestellt werden sollten, damit die Interviews in eine Richtung gelenkt werden konnten. Allerdings wurden die Interviews offen gehalten, um über dies weitere Informationen zu erfahren.
 
 Zu den Iterviews: [Interviews](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/tree/main/2_Artefakte/2_Interviews)
 
-Die wichtigsten Erkenntnisse aus den Interviews werden in Abschnitt [Ergebnisse](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag#ergebnisse-der-interviews) beschrieben.
-
-.. Links zu den Interviews im Code
-
+Die wichtigsten Erkenntnisse aus den Interviews werden im folgenden aufgelistet.
 
 ### Ergebnisse der Interviews
 Durch die Interviews konnten folgende Erkenntnisse gezogen werden:
 
+#### Imkerei
 * die Imkerei trägt nicht zur Artenvielfalt bei, Honigbienen sind Monokulturen.
 * eine Aplikation, die Informationen für Imker und Interessierte bereitstellt ist zu komplex.
+
+#### GaLA
 * Man braucht genügend Nährstoffe im Boden.
 * Nährstoffe können im Labor überprüft werden.
 * Im Winter kann man keine Pflanzen säen.
+
+#### BMEL
 * Die Zahl der Menschen, die ihre Gärten schottern oder betonen, nimmt zu.
 * Wichtigste Bedrohung der Bienen ist die Eingriffe des Menschen in die Natur(die Landnutzung, Änderung in unseren Landnutzung in unserer Landschaftsnutzung)
 * Die Nutzung von Nisthilfen sind völlig unbestritten.
-
-
 
 ## HMW - Fragen (Version 1)
 
@@ -95,7 +95,7 @@ Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder
 Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 
 
- Wkw-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)).
+ HMW-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert.
 
 ![ALT TEXT](./images/userJourneyMap.PNG.PNG?raw=true "")
 
