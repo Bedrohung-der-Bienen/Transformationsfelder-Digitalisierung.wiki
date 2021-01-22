@@ -50,11 +50,11 @@ Durch die Interviews konnten folgende Erkenntnisse gezogen werden:
 * Wichtigste Bedrohung der Bienen ist die Eingriffe des Menschen in die Natur(die Landnutzung, Änderung in unseren Landnutzung in unserer Landschaftsnutzung)
 * Die Nutzung von Nisthilfen sind völlig unbestritten.
 
-
+Mit den Ergebnissen der Interviews haben wir uns gegen die Einarbeitung der Imkerei entschieden, da diese zum einen nicht zur Artenvielfalt beiträgt und ein System welches sowohl Informationen für Interessierte der Bienen Artenvielfalt als auch Informationen für Imker zu komplex würde und keinen mehrwert besäße. 
 
 ## HMW - Fragen (Version 1)
 
-Andere Schritt des Sprintmontags war das Formulieren der "_Wie können wir_"-Fragen mit Blick auf den Routenplan. 
+Andere Schritt des Sprintmontags war das Formulieren der "_How Might We_"-Fragen mit Blick auf den Routenplan. 
 Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die Grundlage für die kreative Lösungsfindung des Teams geschaffen wird. Mit den Fragen werden Aufgaben an das Team erstellt, die zur Lösung des zuvor festgelegten Nutzungsproblems beitragen.[Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)) 
 
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
@@ -63,6 +63,10 @@ Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden,
 ![ALT TEXT](./images/hmw1.PNG?raw=true "")
 
 ## Iteration
+In einem Gespräch mit unserem _Project Owner_ haben wir erfahren, das sich unser vorhehen zu stringend und wenig kreativ gestaltet hat. Wir haben zu Zielgerichtet gearbeitet. 
+An dieser Stelle haben wir unsere Lösung der __Kontaktbörse__ hinterfragt. Wir haben Problematiken der Kontaktbörse gesammelt. Dabei 
+
+ und haben uns an diesem Punkt entschieden noch einmal einen Schritt zurück zu gehen.
 
 ### Domänen Recherche (Version 2)
 
@@ -87,7 +91,7 @@ Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden,
 
 Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#sprint-fragen) wurden mit den Fragestellungen aus _Knapp_ erstellt. Mit diesen Fragen konnte geklärt werden, welche Informationen im Verlauf des Projektes weiterhin benötigt werden. Zudem konnten Ursachen für Misserfolge im Voraus geklärt werden, sodass sie bei der Durchführung kein Problem mehr darstellen würden.
 
-![ALT TEXT](./images/images/images\Inkedwettbewerber_research.jpg?raw=true "")
+![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
 
 ## User Journey Map
 Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
@@ -95,7 +99,7 @@ Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 
  Wkw-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert (siehe [Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)).
 
-![ALT TEXT](./images/userJourneyMap.PNG.PNG?raw=true "")
+![ALT TEXT](./images/userJourneyMap.PNG?raw=true "")
 
 ## Lightning Demos
 
