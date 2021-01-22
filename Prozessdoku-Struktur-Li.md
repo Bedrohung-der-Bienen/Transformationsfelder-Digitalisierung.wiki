@@ -19,13 +19,21 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 ## Domänen Recherche (Version 1)
 ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
 
+-text schreiben-
+
 ## Problemfelder
 ![ALT TEXT](./images/problembereiche_version_1.png?raw=true "")
+
+-text schreiben-
 
 ## Wettbewerber Recherche
 ![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
 
+-text schreiben-
+
 ### Warum funktionieren deren Konzepte nicht
+
+-text schreiben-
 
 ## Experteninterviews
 
@@ -90,18 +98,27 @@ Bei dieser Domänenrecherche sind wir sehr tief in die Materie eingestiegen und 
 
 ### Problemfelder
 
+-text schreiben-
+
 ### Fragestellungen
+
+-text schreiben-
 
 ### Lösungsansätze
 
+-text schreiben-
+
 ### HMW - Fragen (Version 2)
 
-
 ![ALT TEXT](./images/hmw2.PNG?raw=true "")
+
+-text schreiben-
 
 ## Long Term Goal
 
 ![ALT TEXT](./images/longTermGoal.PNG?raw=true "")
+
+-text schreiben-
 
 ## Sprint Fragen
 
@@ -109,18 +126,24 @@ Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder
 
 ![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
 
+-text schreiben-
+
 ## User Journey Map
 Mit der Routenmap wurden die präskriptiven Aufgaben eines Benutzers modelliert.
 
+-text schreiben-
 
- HMW-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert.
+HMW-Fragen mit den meisten Klebepunkten wurden in den Routenplan integriert.
 
 ![ALT TEXT](./images/userJourneyMap.PNG?raw=true "")
 
 ## Lightning Demos
 
+-text schreiben-
+
 ## 4 Part Scetching
 
+-text schreiben-
 
 ## nächster Sprinttag
 zum [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Dienstag)
