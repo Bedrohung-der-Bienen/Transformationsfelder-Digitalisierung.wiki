@@ -167,10 +167,10 @@ Dies ist eine Übung, um Inspirationen zu sammeln von Produkten, die bereits auf
 ## 4 Part Sketching
 
 Anschließend folgte eine der wichtigsten Übungen an diesem Montag - das _4 Part Sketching_. Wie der Name besagt besteht diese Übung aus 4 Aufgaben. Jedes Teammitglied führt diese einzeln durch:
-*[1] Notizen - alle bisherigen Informationen sammeln und ins Gedächtnis rufen
-*[2] Ideen - Ideen sammeln und skizzieren
-*[3] _Crazy Eights_ - (schnell) eine Idee in 8 verschiedenen Varianten skizzieren (abwandelbar auf mehrere Ideen oder nur 4 skizzen) [_Crazy Eights_ einsehen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/tree/main/2_Artefakte/5_Crazy8ts)
-*[4] _3 Step Concept_ - Ein drei Schrittiges Konzept entwickeln und skizzieren, welches selbsterklärend ist und die eigene Konzeptidee vorstellt [_3 Step Concepts_ einsehen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/tree/main/2_Artefakte/6_3StepSketches)
+1. Notizen - alle bisherigen Informationen sammeln und ins Gedächtnis rufen
+2. Ideen - Ideen sammeln und skizzieren
+3. _Crazy Eights_ - (schnell) eine Idee in 8 verschiedenen Varianten skizzieren (abwandelbar auf mehrere Ideen oder nur 4 skizzen) [_Crazy Eights_ einsehen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/tree/main/2_Artefakte/5_Crazy8ts)
+4. _3 Step Concept_ - Ein drei Schrittiges Konzept entwickeln und skizzieren, welches selbsterklärend ist und die eigene Konzeptidee vorstellt [_3 Step Concepts_ einsehen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/tree/main/2_Artefakte/6_3StepSketches)
 
 ## Nächster Sprinttag
 Am Sprint [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Dienstag) entscheidet sich die Gruppe für ein Konzept und entwickelt ein Storyboard. Für den zweiten Tag des Sprints sind folgende Artefakte wichtig:
