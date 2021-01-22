@@ -54,10 +54,9 @@ Durch die Interviews konnten folgende Erkenntnisse gezogen werden:
 * Wichtigste Bedrohung der Bienen ist die Eingriffe des Menschen in die Natur(die Landnutzung, Änderung in unseren Landnutzung in unserer Landschaftsnutzung)
 * Die Nutzung von Nisthilfen sind völlig unbestritten.
 
-Mit den Ergebnissen der Interviews haben wir uns gegen die Einarbeitung der Imkerei entschieden, da diese zum einen nicht zur Artenvielfalt beiträgt und ein System welches sowohl Informationen für Interessierte der Bienen Artenvielfalt als auch Informationen für Imker zu komplex würde und keinen mehrwert besäße. 
+Mit den Ergebnissen der Interviews haben wir uns gegen die Einarbeitung der Imkerei entschieden, da diese zum einen nicht zur Artenvielfalt beiträgt und ein System welches sowohl Informationen für Interessierte der Bienen Artenvielfalt als auch Informationen für Imker zu komplex würde und keinen mehrwert besäße. Aus dem Interview mit dem Ansprechpartner vom Bundesministeriums für Ernährung und Landwirtschaft haben wir erfahren, das es wichtig ist, die Menschen darüber zu informieren, welche Handlungen für Bienen schädlich sind und das die Aufstellung von Nisthilfen sinnvoll ist.
 
 ## HMW - Fragen (Version 1)
-
 Andere Schritt des Sprintmontags war das Formulieren der "_How Might We_"-Fragen mit Blick auf den Routenplan. 
 Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die Grundlage für die kreative Lösungsfindung des Teams geschaffen wird. Mit den Fragen werden Aufgaben an das Team erstellt, die zur Lösung des zuvor festgelegten Nutzungsproblems beitragen.[Wkw-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#wkw-fragen)) 
 
@@ -68,13 +67,26 @@ Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden,
 
 ## Iteration
 In einem Gespräch mit unserem _Project Owner_ haben wir erfahren, das sich unser vorhehen zu stringend und wenig kreativ gestaltet hat. Wir haben zu Zielgerichtet gearbeitet. 
-An dieser Stelle haben wir unsere Lösung der __Kontaktbörse__ hinterfragt. Wir haben Problematiken der Kontaktbörse gesammelt. Dabei 
+An dieser Stelle haben wir unsere Lösung der __Kontaktbörse__ hinterfragt und dabei die gesammelten Informationen aus den geführten Interviews herangezoge. Dazu müssen verschiedene wichtige Problematiken hervorgehoben werden:
+ 
+* Grundstück wird bereitgestellt, aber die Erde bietet keine Nährstoffe
+* Wetterbedingungen: Bienen halten Winterschlaf, kann das System im Winter genutzt werden?
+* Pflanzen werden ausgesäht, werden aber nicht gepflegt
+* Lokalisation: es müssen viele Nutzer beitreten damit das System einen Nutzen hat
+* Nutzer müssen Fremde Menschen in ihr Haus lassen
 
- und haben uns an diesem Punkt entschieden noch einmal einen Schritt zurück zu gehen.
+Aus den soeben hervorgehobenen Grünen haben uns an diesem Punkt entschieden noch einmal einen Schritt zurück zu gehen und in den Iterativen Prozess einzutauchen.
+Als ersten Schritt haben wir eine erneute Domänen Recherche durchgeführt.
 
 ### Domänen Recherche (Version 2)
-
 ![ALT TEXT](./images/domain_research_2.PNG?raw=true "")
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352410076987&cot=14)_
+
+Bei dieser Domänenrecherche sind wir sehr tief in die Materie eingestiegen und konnten viele Informationen sammeln. Die Oberpunkte dieser Domänenrecherche sind:
+* die verschiedenen Arten von Bienen 
+* der Lebensraum inklusive Nahrung, Nistplätzen und Baumaterialien, welche die Wildbienen zum Nisten benötigen
+* bestehende Bedrohungen der Bienen
+* Maßnahmen zum Schutz der Bienen
 
 ### Problemfelder
 
