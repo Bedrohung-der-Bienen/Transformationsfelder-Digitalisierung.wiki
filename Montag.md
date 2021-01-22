@@ -123,7 +123,7 @@ Bei dieser Domänenrecherche sind wir sehr tief in die Materie eingestiegen und 
 
 Die [Sprintfragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#sprint-fragen) wurden mit den Fragestellungen aus _Knapp_ erstellt. Mit diesen Fragen konnte geklärt werden, welche Informationen im Verlauf des Projektes weiterhin benötigt werden. Zudem konnten Ursachen für Misserfolge im Voraus geklärt werden, sodass sie bei der Durchführung kein Problem mehr darstellen würden.
 
-![ALT TEXT](./images/InkedsprintFragen.jpg?raw=true "")
+![ALT TEXT](./images/sprintFragen.jpg?raw=true "")
 
 ## User Journey Map
 
