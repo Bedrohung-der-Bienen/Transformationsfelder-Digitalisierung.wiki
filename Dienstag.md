@@ -8,6 +8,7 @@ Nachdem Erstellung der Lösungsidee haben wir auch eine User Test Flow Matrix en
 | ![User Test Flow Matrix](https://www2.pic-upload.de/img/36844377/UserTestFlow.jpg) | 
 |:--:| 
 | *User Test Flow Matrix* |
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14)_
 
 Nachdem dieser Entscheidungsprozess abgeschlossen war, wurden die festgelegten Elemente um ein Storyboard erstellt. Das Storyboard zeigt, dass aus allen Lösungsskizzen ausgewählt wurden, um den prozess und dessen Analyse durchführen zu können und zu beschreiben. Das Storyboard wurde auf Basis der Sprintziele, wkw-Fragen, Blitzdemo, "verrückten 8"-Methode und Lösungsskizzen entwickelt.
 
