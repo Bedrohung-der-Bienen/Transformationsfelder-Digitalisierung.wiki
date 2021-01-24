@@ -15,4 +15,5 @@ Nachdem dieser Entscheidungsprozess abgeschlossen war, wurden die festgelegten E
 | ![Storyboard](https://www2.pic-upload.de/img/36844378/Storyboard.jpg) | 
 |:--:| 
 | *Storyboard* |
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818157&cot=14)_
 
