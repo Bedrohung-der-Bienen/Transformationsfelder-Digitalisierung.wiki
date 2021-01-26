@@ -6,7 +6,7 @@
 [Unser Geschäftsmodell](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/BI-Exploration---Gesch%C3%A4ftsmodell) 
 
 ## Part 3 - 02.12.2020 - Hypothesen und Experimente
-[Hypothesen und Experimente]() 
+[Hypothesen und Experimente](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Hypothesen-und-Experimente) 
 
 ## Part 4 - 09.12.2020 - Validierung mit Prototypen
 [Validierung mit Prototypen]()
