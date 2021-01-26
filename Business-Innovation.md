@@ -12,4 +12,4 @@
 [Validierung mit Prototypen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Validierung-mit-Prototypen)
 
 ## Part 5 - 06.01.2021 - Pitching & Storytelling
-[Pitching & Storytelling]()
+[Pitching & Storytelling](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Pitching-&-Storytelling)
