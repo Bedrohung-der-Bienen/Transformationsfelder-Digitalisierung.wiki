@@ -9,7 +9,7 @@
 [Hypothesen und Experimente](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Hypothesen-und-Experimente) 
 
 ## Part 4 - 09.12.2020 - Validierung mit Prototypen
-[Validierung mit Prototypen]()
+[Validierung mit Prototypen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Validierung-mit-Prototypen)
 
 ## Part 5 - 06.01.2021 - Pitching & Storytelling
 [Pitching & Storytelling]()
