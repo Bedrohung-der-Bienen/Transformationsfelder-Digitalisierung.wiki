@@ -19,3 +19,5 @@ Nachdem dieser Entscheidungsprozess abgeschlossen war, wurden die festgelegten E
 | *Storyboard* |
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818157&cot=14)_
 
+## Nächster Sprinttag
+Am Sprint [Mittwoch](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Mittwoch) wird der Prototyp gebaut.
