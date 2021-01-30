@@ -34,16 +34,31 @@ Hierbei standen die zwei größten Probleme der Domänenrecherche im Vordergrund
 * Lebensraum
 * Nachrungsmittel
 
+Für die beiden Probleme konnten diese Lösungsansätze gefunden werden:
+* Gartenverleihe
+* Bienenwissen
+* Bienenfreundliche Pflanzen
+* Spende
+* Imkerei
+* Chat
+* Gastfunktion 
 
 
 ## Wettbewerber Recherche
 ![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
 
--text schreiben-
+Es wurden vorhandene digitale Lösungen recherchiert. Dabei gab es unterschiedliche Lösungen, die Bedrohung der Bienen entgegenzuwirken:
+* Imker-App von der Deutscher Imkerbund e.V.
+* Bienen-App von BMEL
+* Spendewebseiten
+* Bienenpatenschaften
+* Blühflächenprojekte
 
 ### Warum funktionieren deren Konzepte nicht
 
--text schreiben-
+Es gibt unterschiedliche Anwendungen mit vielen Funktionen, die aber nicht in einer Anwendung vorhanden sind. Als Beispiel, der Bund hat die Bienen App aber zusätzlich eine Webseite Bienenfüttern und es gibt noch die Imker App vom deutschen Imkerbund. Teilweise sind die Informationen identisch, aber jede Anwendung hat noch unterschiedliche Informationen, die in einer Anwendung zusammengeführt werden könnte.
+Für den Benutzer sind die Anwendungen unübersichtlich. Da Infos fehlen und die Benutzer selbst keinen Beitrag leisten können. Einige dieser Anwendungen z. B. Die Bienen-App bieten viele Informationen, aber keine passiven Handlungen, die den Benutzer alarmiert, etwas selbstständig zu erledigen. Zudem gibt es keine Kommunikation in den anderen Anwendungen.
+
 
 ## Experteninterviews
 
