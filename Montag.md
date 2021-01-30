@@ -19,12 +19,22 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 ## Domänen Recherche (Version 1)
 ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
 
--text schreiben-
+Bei dieser Domänenrecherche sind wir auf die Probleme eingegangen, weshalb die Bienen vom Aussterben bedroht sind. Die Oberpunkte dieser Domänenrecherche sind:
+* Nahrungsmangel
+* Zerstörung des Lebensraums
+* Schädlinge
+* Klimawandel
+* Chemische-synthetische Soffe
 
 ## Problemfelder
 ![ALT TEXT](./images/problembereiche_version_1.png?raw=true "")
 
--text schreiben-
+Aus der oberen Domänenrecherche resultieren Lösungsansätze, um für diese genannten Probleme Maßnahmen zu finden. 
+Hierbei standen die zwei größten Probleme der Domänenrecherche im Vordergrund:
+* Lebensraum
+* Nachrungsmittel
+
+
 
 ## Wettbewerber Recherche
 ![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
@@ -177,6 +187,8 @@ Am Sprint [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfeld
 * [Sprint Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#sprint-fragen)
 * User [Journey Map](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#user-journey-map) inklusive Zielbereich
 * Das [_3 Step Concept_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#4-part-sketching) eines jeden Mitglieds
+
+
 
 
 
