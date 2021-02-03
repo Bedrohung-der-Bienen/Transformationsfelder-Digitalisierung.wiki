@@ -44,3 +44,6 @@ In der Beschreibung ist ein ausführlicher Text, inklusive Anleitung zum säen, 
 
 ## Nutzertests
 Die Nutzertest sind ebenfalls parallel zur Entwicklung des Prototypen entstanden. Dabei wurden der allgemeine Aufbau und die inhaltlichen Fragen bzw. Aufgaben ermittelt. Wobei die Aufgaben zusammen mit allen Mitgliedern entwickelt wurde. Zunächst einmal wurde überlegt, wie die Probanden begrüßt werden sollen. Außerdem wurden auch Fragen bezüglich des Kontexts entwickelt wie z. B. Was machst du Beruflich? Besitzt du einen Garten oder Balkon?. Dies soll bezwecken, dass die Probanden sich wohl fühlen und sich entspannen können. Zusätzlich folgen nach dem Interview allgemeinere Fragen bezüglich des Systems, um positive und negative Aspekte identifizieren zu können. Die Fragen sind auf dem [Miro-Board](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14) wiederzufinden. 
+
+## Nächster Sprinttag
+Am Sprint [Donnerstag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Donnerstag) werden die Nutzertest durchgeführt.
