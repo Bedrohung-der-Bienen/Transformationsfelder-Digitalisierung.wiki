@@ -1,8 +1,9 @@
+# Prototyp
 Der Sprintmittwoch ist für das Erstellen des Prototypen notwendig gewesen. Zusätzlich wurden die Fragen bezüglich der Nutzertests entworfen, um das letztendlich am Donnerstag für die Interviews nutzen zu können. 
 Die Aufgaben wurden innerhalb der Gruppe aufgeteilt, damit mehr Flexibilität geschaffen wird. Drei Mitglieder haben Recherchen durchgeführt und Informationen über die einzelnen Pflanzen rausgeschrieben. Informationen wie Bilder, aber auch Inhaltliche. Diese wurden dann im Miro-Board hochgeladen. Die zwei anderen Mitglieder haben parallel dazu, den Prototypen in Figma aufgebaut. Zunächst einmal wurden ToolKits gesucht, um die Desktop-Ansicht praktisch und reibungslos designen zu können. Jedoch standen keine kostenlose Versionen zur Verfügung. Daher musste dies durch die verfügbaren Tools von Figma gemacht werden. Die Icons wurden durch das "Material Design Icons" Plugin entnommen. 
-Die recherchierten Informationen wurden als letztes ins Prototypen eingebaut und verwendet. Dies ging relativ schnell, da diese durch das Board gut zugänglich waren. 
+Die recherchierten Informationen wurden als letztes ins Prototypen eingebaut und verwendet. Dies ging relativ schnell, da diese durch das Board gut zugänglich waren. Nach den Erstellten Screens konnte das Protoyping gemacht werden dh. das Navigieren durch das System wurde teilweise ermöglicht.
 
-Die wichtigsten Hauptseiten sind folgende: Startseite, Pflanzenkatalog und Pflanzenansicht. Wie in der Abbildung zu sehen ist, gibt es eine globale Navigation die folgende Seiten aufzeigt: Startseite, Pflanzenkatalog, Ausaatkalender und Login. Auf jeder dieser Seiten ist jeweils das Logo und der Slogan zu sehen. Auf der Startseite kann man zunächst ein Zitat sehen, welches unser Ziel beschreibt. Darunter wird eine Pflanze angezeigt (in diesem Fall Thymian), die abhängig vom Wetter durch das System empfohlen wird. Ganz unten auf der Seite sind alle rechtlichen Informationen unserer Webseite einzusehen. 
+Die wichtigsten Hauptseiten sind folgende: Startseite, Pflanzenkatalog und Pflanzenansicht. Wie in der Abbildung zu sehen ist, gibt es eine globale Navigation die folgende Seiten aufzeigt: Startseite, Pflanzenkatalog, Aussaatkalender und Login. Auf jeder dieser Seiten ist jeweils das Logo und der Slogan zu sehen. Zu beachten ist, dass der Aussaatkalender nicht darstellt wurde, weil der Fokus nicht darauf angesetzt war. Auf der Startseite kann man zunächst ein Zitat sehen, welches unser Ziel beschreibt. Darunter wird eine Pflanze angezeigt (in diesem Fall Thymian), die abhängig vom Wetter durch das System empfohlen wird. Ganz unten auf der Seite sind alle rechtlichen Informationen unserer Webseite einzusehen. 
 | <img width="400" alt="Startseite" src="https://user-images.githubusercontent.com/32902599/106771623-75c8d180-663f-11eb-9724-e6ec80b094be.png">| 
 |:--:| 
 | *Startseite* |
@@ -20,3 +21,25 @@ Auch kann die Pflanze favorisiert werden, die einem gefällt. Jedoch ist die nur
 | <img width="300" alt="hinweis" src="https://user-images.githubusercontent.com/32902599/106773764-b9243f80-6641-11eb-9ce8-460e2b5f770a.png"> | 
 |:--:| 
 | *Hinweis* |
+
+Ist der Login erfolgreich, ändert sich die Navigationsleiste. Dort kann zusätzlich eine Liste mit "Favoriten" eingesehen werden. 
+
+| <img width="400" alt="navbarangemeldet" src="https://user-images.githubusercontent.com/32902599/106774713-b413c000-6642-11eb-96a6-484397a29a0b.png"> | 
+|:--:| 
+| *Navigationsleiste bei angemeldetem User* |
+
+Wenn nun eine Pflanze geöffnet wird, um sich mehr Information anzueignen, sieht es wie folgt aus:
+
+| <img width="400" alt="Pflanzenansicht" src="https://user-images.githubusercontent.com/32902599/106775296-461bc880-6643-11eb-8544-a0b6981e5ac9.png">| 
+|:--:| 
+| *Pflanzenansicht* |
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14)_
+
+Hier gibt es ebenfalls eine "kleine" Navigation mit folgenden Komponenten: Beschreibung, Steckbrief und Kommentare.
+In der Beschreibung ist ein ausführlicher Text, inklusive Anleitung zum säen, beschrieben. Auch sind mehrere Bilder in einer Slideshow erkennbar. Der Benutzer kann also zwischen mehreren Bildern wechseln. Zu dem kann er auch hier die Pflanze favorisieren. Die Kommentare wurden nicht realisiert, da auch der Fokus nicht hierauf lag. Dies könnte im späteren Verlauf noch ergänz werden. Im Steckbrief sind die Informationen nochmals kompakt und prägnant dargestellt. 
+
+| <img width="400" alt="steckbrief" src="https://user-images.githubusercontent.com/32902599/106775971-ea9e0a80-6643-11eb-8927-b13472dcc009.png">| 
+|:--:| 
+| *Steckbrief* |
+
+# Nutzertests
