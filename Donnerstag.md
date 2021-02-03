@@ -1,3 +1,6 @@
+Die grundlegende Aufgabe des Probanden sah dabei wie folgt aus (siehe [Aufgabe der Benutzer](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Donnerstag#aufgabe-der-benutzer))
+
+
 
 # Prozess und Artefakte
 
