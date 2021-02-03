@@ -15,24 +15,16 @@ Das User Testing sollte hauptsächlich Erkenntnisse über Nahrung zur verfügung
 4. Ich würde Sie bitten, die Pflanzen einmal zu favorisieren.
 5. Zeigen Sie mir all Ihre favorisierten Pflanzen an.
 
-## Fragen nach dem Test
 
-Wurde bereits vor dem Test andere Anwendungen benutzt, dann sollten folgende Fragen gestellt werden:
-
-1. Wie finden Sie diese Webseite im Vergleich zu dem, dass Sie derzeit benutzen?
-2. Wenn Sie diese beide Produkte Vergleichen, worin sehen Sie die jeweiligen Vor- und Nachteile?
-3. Welche Teile von jeder Anwendung würden Sie in einem einzigen kombinieren, um eine neue,      bessere Version herzustellen?
-4. Welche Anwendung sagt Ihnen mehr zu? Warum?
-
-
-
-## Allgemeine Fragen:
+## Allgemeine Fragen nach dem Test:
 1. Was hat Ihnen an diese Webseite gefallen? Was hat Ihnen nicht gefallen?
 2. Wie würden Sie diese Webseite einem Freund beschreiben?
 3. Wenn Sie drei Zauberwünsche frei hätten, um diese Webseite zu verbessern, wie würden sie lauten?
 4. Was denken sie ist das Ziel dieser Webseite und denken Sie das dieses erreicht wird?
 5. Motiviert die Webseite bienenfreundliche Pflanzen zu säen?
 6. Haben Sie Ideen was man noch zur motivationssteigerung einbauen könnte?
+
+Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/2_Artefakte/9_Nutzertests/Nutzungstest_Leitfaden.pdf)
 
 
 ## Ergebnisse
