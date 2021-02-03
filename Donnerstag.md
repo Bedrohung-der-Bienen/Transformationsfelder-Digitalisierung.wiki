@@ -1,6 +1,8 @@
+An diesem Tag des Sprints wird der Prototyp an realen Benutzern getestet. Ziel ist es Erkenntnisse zu gewinnen, die zur Optimierung der Gestaltungslösung führen. Der Benutzer erhält von einem Moderator eine Aufgabe. Diese wird vom Benutzer bewältigt, wobei der Benutzer aufgefordert wird, seine Gedanken mitzuteilen. Der Moderator ist dazu angehalten, die Aussagen kritisch zu hinterfragen und Nachfragen zu stellen. Beobachtet wird dies vom Rest des Teams, die sich, im Optimalfall gleichzeitig, Notizen zum User Testing machen.
+
 Die grundlegende Aufgabe des Probanden sah dabei wie folgt aus (siehe [Aufgabe der Benutzer](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Donnerstag#aufgabe-der-benutzer))
 
-
+Das User Testing sollte hauptsächlich Erkenntnisse über Nahrung zur verfügung stellen für die Bienen zu schaffen. 
 
 # Prozess und Artefakte
 
