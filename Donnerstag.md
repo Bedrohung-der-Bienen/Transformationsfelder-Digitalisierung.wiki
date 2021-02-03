@@ -41,7 +41,19 @@ Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohun
 .....
 ### Proband 4
 **Erkenntnisse:**
-......
+* übersichtliche Startseite
+* Thymian wurde nicht als aktuelle Pflanze erkannt, sondern als Haupt bienenfreundliche Pflanze
+* Aufgaben konnten alle ohne Probleme gelöst werden
+* sieht Favorisierungs möglichkeit sofort
+* versteht die Hinweis Icons sofort
+* Informationen zur Pflanze sind gut ausreichend und nicht zu viel dargestellt
+* im Bereich Kommentare kann man sich über die Pflanze mit anderen Nutzern austauschen
+* Gefallen: übersichtlich dargestellt, Pupup Fenster war gut
+* wäre bereit sich anzumelden
+* Verbesserungsvorschläge: Links zu anderen Seiten vielleicht, zu allgemeinen Infos die nicht nur auf Pflanzen bezogen sind, das ganze vielleicht ein bisschen Netzwerkartig aufbauen
+* wäre dadurch motiviert bienenfreundliche Pflanzen zu säen wenn sie einen Balkon hätte
+* Motivation könnte noch gesteigert werden durch: Bilder, Ansprechender gestaltet, Links
+
 ### Proband 5
 **Erkenntnisse:**
 ......
