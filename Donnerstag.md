@@ -24,7 +24,7 @@ Das User Testing sollte hauptsächlich Erkenntnisse über Nahrung zur verfügung
 5. Motiviert die Webseite bienenfreundliche Pflanzen zu säen?
 6. Haben Sie Ideen was man noch zur motivationssteigerung einbauen könnte?
 
-Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/2_Artefakte/9_Nutzertests/Nutzungstest_Leitfaden.pdf)
+Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/2_Artefakte/9_Nutzertests/Nutzungstest_Leitfaden.pdf).
 
 
 ## Ergebnisse
