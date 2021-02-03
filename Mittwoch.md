@@ -1,4 +1,4 @@
-# Prototyp
+## Prototyp
 Der Sprintmittwoch ist für das Erstellen des Prototypen notwendig gewesen. Zusätzlich wurden die Fragen bezüglich der Nutzertests entworfen, um das letztendlich am Donnerstag für die Interviews nutzen zu können. 
 Die Aufgaben wurden innerhalb der Gruppe aufgeteilt, damit mehr Flexibilität geschaffen wird. Drei Mitglieder haben Recherchen durchgeführt und Informationen über die einzelnen Pflanzen rausgeschrieben. Informationen wie Bilder, aber auch Inhaltliche. Diese wurden dann im Miro-Board hochgeladen. Die zwei anderen Mitglieder haben parallel dazu, den Prototypen in Figma aufgebaut. Zunächst einmal wurden ToolKits gesucht, um die Desktop-Ansicht praktisch und reibungslos designen zu können. Jedoch standen keine kostenlose Versionen zur Verfügung. Daher musste dies durch die verfügbaren Tools von Figma gemacht werden. Die Icons wurden durch das "Material Design Icons" Plugin entnommen. 
 Die recherchierten Informationen wurden als letztes ins Prototypen eingebaut und verwendet. Dies ging relativ schnell, da diese durch das Board gut zugänglich waren. Nach den Erstellten Screens konnte das Protoyping gemacht werden dh. das Navigieren durch das System wurde teilweise ermöglicht.
@@ -42,4 +42,5 @@ In der Beschreibung ist ein ausführlicher Text, inklusive Anleitung zum säen, 
 |:--:| 
 | *Steckbrief* |
 
-# Nutzertests
+## Nutzertests
+Die Nutzertest sind ebenfalls parallel zur Entwicklung des Prototypen entstanden. Dabei wurden der allgemeine Aufbau und die inhaltlichen Fragen bzw. Aufgaben ermittelt. Wobei die Aufgaben zusammen mit allen Mitgliedern entwickelt wurde. Zunächst einmal wurde überlegt, wie die Probanden begrüßt werden sollen. Außerdem wurden auch Fragen bezüglich des Kontexts entwickelt wie z. B. Was machst du Beruflich? Besitzt du einen Garten oder Balkon?. Dies soll bezwecken, dass die Probanden sich wohl fühlen und sich entspannen können. Zusätzlich folgen nach dem Interview allgemeinere Fragen bezüglich des Systems, um positive und negative Aspekte identifizieren zu können. Die Fragen sind auf dem [Miro-Board](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14) wiederzufinden. 
