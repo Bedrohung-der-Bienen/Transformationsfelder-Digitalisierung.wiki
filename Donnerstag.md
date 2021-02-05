@@ -56,4 +56,13 @@ Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohun
 
 ### Proband 5
 **Erkenntnisse:**
-......
+* Startseite wurde übersichtlich dargestellt
+* Das ist klar, dass es um nahrungsquelle von wildbienen geht
+* Thymian informationen ( Beschreibung, Steckbrief usw) kann man bekommen
+* Favorisierungs sind einfach zu erkennen
+* Er wäre bereit sich anzumelden
+* Verbesserungsvorschläge: mehr Grüne farbe anzuwenden, weil es sich um pflanzen handelt
+* Eine webseite, unkompliziert und mit genug informationen 
+* Es gibt nichts was ihm nicht gefallen hat
+* wäre dadurch motiviert bienenfreundliche Pflanzen zu säen, wenn er Zeit hätte
+
