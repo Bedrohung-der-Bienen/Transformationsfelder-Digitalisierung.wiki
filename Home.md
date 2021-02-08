@@ -1,8 +1,8 @@
 
 
-[![VisionKonzept](https://img.icons8.com/ios/225/000000/concept.png)](https://github.com/kgaarz/Trabit/wiki/Projekt-Vision-&-Konzept)  | [![Entwicklung](https://img.icons8.com/ios/225/000000/source-code-filled.png)]()  | [![Evaluation](https://img.icons8.com/ios/225/000000/test-passed.png)]()  |
+[![VisionKonzept](https://img.icons8.com/ios/225/000000/concept.png)]()  | [![Entwicklung](https://img.icons8.com/ios/225/000000/source-code-filled.png)]()  | [![Evaluation](https://img.icons8.com/ios/225/000000/test-passed.png)]()  |
 |:----:|:----:|:----:|
-| [**Projekt - Vision & Konzept**]() | [**Projekt - Entwicklung**]() | [**Projekt - Evaluation**](https://github.com/kgaarz/Trabit/wiki/Projekt-Evaluation) |
+| [**Projekt - Vision & Konzept**]() | [**Projekt - Entwicklung**]() | [**Projekt - Evaluation**]() |
 <p><br /></p>
 
 Willkommen im Wiki: __Transformationsfelder - Digitalisierung__
