@@ -31,21 +31,33 @@ Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohun
 
 ### Proband 1
 **Erkenntnisse:**
-.....
- 
+* übersichtliche Startseite
+* Thymian wurde als aktuelle Pflanze (Wetterbedingt) erkannt
+* Aufgaben konnten alle gelöst werden
+* Sieht die Favorisierung erst durch die Bezeichnung, Benutzer dachte erst es ist eine Bewertung
+* Hinweis Icons werden verstanden außer Kalender Icon (Verwirrung Aussaat oder Blühzeit) 
+* Die Beschreibung der Pflanzen ist gut strukturiert und die Informationen helfen beim einsäen
+* Steckbrief ist sehr gut, da Auflistung der wichtigsten Informationen vorhanden sind
+* Bei den Kommentaren können Benutzer sich austauschen und Bilder einfügen.
+* Was gefallen hat:
+  - Gut Strukturiert
+  - Übersichtlich
+  - Einfach und schön
+  - Design schön
+* Was nicht gefallen hat:
+  - Menüleiste zu groß
+  - Kalender führt zu Verwirrung
+  - Stern ist zu weit rechts
+  - man kann nicht direkt zum Pflanzenkatalog zurück
+  - man verliert leicht die Übersicht, wo man grade ist
+* Verbesserungsvorschläge:
+  - Mehr Bilder 
+  - Zusammenhang zu den Bienen fehlt
+  - Favoriten Icon ändern und eventuell Bewertung hinzufügen
+  
 ### Proband 2
 **Erkenntnisse:**
-* Die Anwendung ist übersichtlich
-* Die Aufgaben wurden problemlos erledigt
-* Kommentare und Tipps in der Kommentarfunktion
-* Gute Idee mit der Favorisierung
-* Keine unnötigen Informationen
-* Nicht vollgepackt mit Informationen
-* Kurze Informationen (mit den Icons) verständlich
-* Für die Favorisierung einer Pflanze geschieht die Anmeldung ohne Probleme
-* Verbesserung: Zusammenhang zwischen Bienen und Pflanzen fehlt
-* Wäre bereit die Anwendung zu nutzen, da alle nötigen Informationen über die Pflanzen vorhanden sind
-
+.....
 ### Proband 3
 **Erkenntnisse:**
 .....
