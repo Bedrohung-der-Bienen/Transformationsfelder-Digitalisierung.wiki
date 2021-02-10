@@ -103,7 +103,7 @@ Aus den Ergebnissen der Testpersonen konnten folgende Punkte festgehalten werden
 ## neuer Prototyp
 Basierend auf der Auswertung haben wir unseren Prototypen angepasst. Der neue Prototyp ist [hier](https://www.figma.com/proto/dTTvBxuPPHai6Kur16Yyt9/feedbee?node-id=6%3A7&scaling=scale-down) zu durchlaufen.
 
-## Nutzer Test (2.)
+### Nutzer Test (2.)
 Der Nutzerleitfaden des ersten Tests wurde für den Test des überarbeiteten Prototypen erneut verwendet. Die Dokumentation des Nutzungstests befindet sich ___hier___ Es folden die Ergebnisse dieses Tests.
 
-## Ergebnisse Proband 6
+### Ergebnisse Proband 6
