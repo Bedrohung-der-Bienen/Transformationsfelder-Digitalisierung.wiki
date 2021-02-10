@@ -17,12 +17,9 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 * Projektorganisation & Dokumentation: [__Github Projects__](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/projects/1)
 
 ## Domänen Recherche (Version 1)
-![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
-
 | ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)") | 
 |:--:| 
-_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14)_
-
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457351136098691&cot=14)_
 
 Bei dieser Domänenrecherche sind wir auf die Probleme eingegangen, weshalb die Bienen vom Aussterben bedroht sind. Die Oberpunkte dieser Domänenrecherche sind:
 * Nahrungsmangel
@@ -32,7 +29,7 @@ Bei dieser Domänenrecherche sind wir auf die Probleme eingegangen, weshalb die 
 * Chemische-synthetische Soffe
 
 ## Problemfelder
-![ALT TEXT](./images/problembereiche_version_1.png?raw=true "")
+| ![ALT TEXT](./images/problembereiche_version_1.png?raw=true "") | 
 
 Aus der oberen Domänenrecherche resultieren Lösungsansätze, um für diese genannten Probleme Maßnahmen zu finden. 
 Hierbei standen die zwei größten Probleme der Domänenrecherche im Vordergrund:
@@ -50,7 +47,9 @@ Für die beiden Probleme konnten diese Lösungsansätze gefunden werden:
 
 
 ## Wettbewerber Recherche
-![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
+| ![Wettbewerber Research](./images/Inkedwettbewerber_research.jpg?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457351620209317&cot=14)_
 
 Es wurden vorhandene digitale Lösungen recherchiert. Dabei gab es unterschiedliche Lösungen, die Bedrohung der Bienen entgegenzuwirken:
 * Imker-App von der Deutscher Imkerbund e.V.
@@ -100,7 +99,9 @@ Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die G
 
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
-![ALT TEXT](./images/hmw1.PNG?raw=true "")
+| ![How Might We (Version 1)](./images/hmw1.PNG?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352440037600&cot=14)_
 
 ## Iteration
 In einem Gespräch mit unserem _Project Owner_ haben wir erfahren, das sich unser vorhehen zu stringend und wenig kreativ gestaltet hat. Wir haben zu Zielgerichtet gearbeitet. 
@@ -118,6 +119,10 @@ Als ersten Schritt haben wir eine erneute Domänen Recherche durchgeführt.
 ### Domänen Recherche (Version 2)
 ![ALT TEXT](./images/domain_research_2.PNG?raw=true "")
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352410076987&cot=14)_
+
+| ![How Might We (Version 1)](./images/hmw1.PNG?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352440037600&cot=14)_
 
 Bei dieser Domänenrecherche sind wir tiefer in die Materie eingestiegen und konnten viele Informationen sammeln. Die Oberpunkte dieser Domänenrecherche sind:
 * die verschiedenen Arten von Bienen 
