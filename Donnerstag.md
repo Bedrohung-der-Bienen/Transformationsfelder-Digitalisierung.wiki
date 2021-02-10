@@ -6,7 +6,7 @@ Das User Testing sollte hauptsächlich Erkenntnisse über Nahrung zur verfügung
 
 # Prozess und Artefakte
 
-## User Testing
+## Nutzer Tests
 
 ### Aufgabe der Benutzer
 1. Können Sie mir zeigen, wo Sie verschiedene Pflanzen finden können?
@@ -88,3 +88,22 @@ Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohun
 * Es gibt nichts was ihm nicht gefallen hat
 * wäre dadurch motiviert bienenfreundliche Pflanzen zu säen, wenn er Zeit hätte
 
+## Auswertung
+Aus den Ergebnissen der Testpersonen konnten folgende Punkte festgehalten werden, die den Testpersonen als Verbesserungswünsche erwähnt haben:
+* Zusammenhang zu Bienen herstellen
+* Menüleiste verkleinern
+* Design ansprechender gestalten (mehr Farben, Bilder)
+* Bilder von Orten, an denen die Pflanzen plaziert werden können einbringen
+* Links zu weiterem Wissen einführen
+* Bewertungen von anderen Benutzern einbauen (Sterne Bewertung)
+* Pfeil zurück einbauen (von Pflanze zu Pflanzenkatalog)
+* Wenn die Anmeldung durch Pflanzen favorisierung durchgeführt wurde, sollte die Pflanze danach sofort favorisiert sein.
+* Stern als Icon anpassen 
+
+## neuer Prototyp
+Basierend auf der Auswertung haben wir unseren Prototypen angepasst. Der neue Prototyp ist [hier](https://www.figma.com/proto/dTTvBxuPPHai6Kur16Yyt9/feedbee?node-id=6%3A7&scaling=scale-down) zu durchlaufen.
+
+## Nutzer Test (2.)
+Der Nutzerleitfaden des ersten Tests wurde für den Test des überarbeiteten Prototypen erneut verwendet. Die Dokumentation des Nutzungstests befindet sich ___hier___ Es folden die Ergebnisse dieses Tests.
+
+## Ergebnisse Proband 6
