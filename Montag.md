@@ -19,6 +19,7 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 ## Domänen Recherche (Version 1)
 ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
 
+
 Bei dieser Domänenrecherche sind wir auf die Probleme eingegangen, weshalb die Bienen vom Aussterben bedroht sind. Die Oberpunkte dieser Domänenrecherche sind:
 * Nahrungsmangel
 * Zerstörung des Lebensraums
