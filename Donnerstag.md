@@ -35,7 +35,17 @@ Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohun
  
 ### Proband 2
 **Erkenntnisse:**
-.....
+* Die Anwendung ist übersichtlich
+* Die Aufgaben wurden problemlos erledigt
+* Kommentare und Tipps in der Kommentarfunktion
+* Gute Idee mit der Favorisierung
+* Keine unnötigen Informationen
+* Nicht vollgepackt mit Informationen
+* Kurze Informationen (mit den Icons) verständlich
+* Für die Favorisierung einer Pflanze geschieht die Anmeldung ohne Probleme
+* Verbesserung: Zusammenhang zwischen Bienen und Pflanzen fehlt
+* Wäre bereit die Anwendung zu nutzen, da alle nötigen Informationen über die Pflanzen vorhanden sind
+
 ### Proband 3
 **Erkenntnisse:**
 .....
