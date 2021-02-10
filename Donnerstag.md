@@ -38,7 +38,7 @@ Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohun
 * Hinweis Icons werden verstanden außer Kalender Icon (Verwirrung Aussaat oder Blühzeit) 
 * Die Beschreibung der Pflanzen ist gut strukturiert und die Informationen helfen beim einsäen
 * Steckbrief ist sehr gut, da Auflistung der wichtigsten Informationen vorhanden sind
-* Bei den Kommentaren können Benutzer sich austauschen und Bilder einfügen.
+* Bei den Kommentaren können Benutzer sich austauschen und Bilder einfügen
 * Was gefallen hat:
   - Gut Strukturiert
   - Übersichtlich
