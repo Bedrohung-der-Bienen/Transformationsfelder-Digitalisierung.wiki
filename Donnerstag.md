@@ -60,7 +60,15 @@ Für den vollständigen Leitfaden schauen Sie [hier](https://github.com/Bedrohun
 .....
 ### Proband 3
 **Erkenntnisse:**
-.....
+* findet Logo und Slogan schön
+* findet Webseite simpel, da man das von anderen Seiten auch so kennt
+* auch informativ und einfach zu steuern
+* Alles Übersichtlich, auch die einzelnen Icons auf den Pflanzen gut
+* alle Infos sind da & übersichtlich
+* Zusammenhang fehlt bisschen: Was hat das Ganze mit Bienen zu tun?
+* mehr Farbe vielleicht
+* alle Aufgaben wurden ohne Probleme durchgeführt
+
 ### Proband 4
 **Erkenntnisse:**
 * übersichtliche Startseite
