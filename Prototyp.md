@@ -3,3 +3,7 @@ Der Prototyp kann unter folgendem Link durchlaufen werden: [Prototyp in Figma](h
 ![Prototyp](./images/prototype/feedbee_1.jpg?raw=true "Finaler Prototyp")
 
 
+| ![](./images/domain_research_1.PNG?raw=true "Startseite") | 
+|:--:| 
+_Startseite_
+
