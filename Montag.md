@@ -218,7 +218,7 @@ Anschließend folgte eine der wichtigsten Übungen an diesem Montag - das _4 Par
 Am Sprint [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Dienstag) entscheidet sich die Gruppe für ein Konzept und entwickelt ein Storyboard. Für den zweiten Tag des Sprints sind folgende Artefakte wichtig:
 * [Sprint Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#sprint-fragen)
 * User [Journey Map](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#user-journey-map) inklusive Zielbereich
-* Das [_3 Step Concept_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#4-part-sketching) eines jeden Mitglieds
+* Das [_3 Step Concept_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/tree/main/2_Artefakte/6_3StepSketches) eines jeden Mitglieds
 
 
 
