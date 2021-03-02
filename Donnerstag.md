@@ -117,5 +117,5 @@ Der Nutzerleitfaden des ersten Tests wurde für den Test des überarbeiteten Pro
 ### Ergebnisse Proband 6
 ...
 
-## Backlog
-zum [Backlog](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Backlog) der Entwicklung
+## Konzept
+zum finalen [Konzept](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Konzept)
