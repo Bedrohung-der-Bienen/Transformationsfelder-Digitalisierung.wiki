@@ -6,9 +6,11 @@ _Startseite_
 
 _Bienenwissen_
 |:--:|
-| {:refdef: style="width: 10px; height: 10px"}
+| 
+{:refdef: style="width: 10px; height: 10px"}
 ![](./images/prototype/feedbee_2.jpg?raw=true "Bienenwissen")
-{: refdef} | 
+{: refdef} 
+| 
 
 _Pflanzenkatalog_
 |:--:|
