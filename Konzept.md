@@ -1,1 +1,15 @@
 [https://lenawingen.de/konzept-schreiben/](https://lenawingen.de/konzept-schreiben/)
+
+Notizen:
+
+Vision: (kommt hier wieder raus)
+- Aufgabe 
+- Problem
+- Wie möchten wir das erreichen
+- prozess (erste ideen und neuer ansatz --> wieso der wechsel)
+
+Konzept:
+- Zielgruppe
+- Ziel - was möchten wir damit erreichen und wie erreichen wir das
+- Nutzer tests & ergebnisse
+- wie lösen wir das in vision beschriebene Problem mit unserem Konzept
