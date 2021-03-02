@@ -22,6 +22,7 @@ Bienen werden durch viele Faktoren bedroht. Zum einen dadurch, dass die industri
 * [Dienstag](Dienstag)
 * [Mittwoch](Mittwoch)
 * [Donnerstag](Donnerstag)
-* [Freitag](Freitag)
+
 ## Business Innovation
+
 * [Business Innovation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Business-Innovation)

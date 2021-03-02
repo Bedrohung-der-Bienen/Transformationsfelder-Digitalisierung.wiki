@@ -17,23 +17,52 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 * Projektorganisation & Dokumentation: [__Github Projects__](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/projects/1)
 
 ## Domänen Recherche (Version 1)
-![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)")
+| ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457351136098691&cot=14)_
 
--text schreiben-
+Bei dieser Domänenrecherche sind wir auf die Probleme eingegangen, weshalb die Bienen vom Aussterben bedroht sind. Die Oberpunkte dieser Domänenrecherche sind:
+* Nahrungsmangel
+* Zerstörung des Lebensraums
+* Schädlinge
+* Klimawandel
+* Chemische-synthetische Soffe
 
 ## Problemfelder
 ![ALT TEXT](./images/problembereiche_version_1.png?raw=true "")
 
--text schreiben-
+Aus der oberen Domänenrecherche resultieren Lösungsansätze, um für diese genannten Probleme Maßnahmen zu finden. 
+Hierbei standen die zwei größten Probleme der Domänenrecherche im Vordergrund:
+* Lebensraum
+* Nachrungsmittel
+
+Für die beiden Probleme konnten diese Lösungsansätze gefunden werden:
+* Gartenverleihe
+* Bienenwissen
+* Bienenfreundliche Pflanzen
+* Spende
+* Imkerei
+* Chat
+* Gastfunktion 
+
 
 ## Wettbewerber Recherche
-![ALT TEXT](./images/Inkedwettbewerber_research.jpg?raw=true "")
+| ![Wettbewerber Research](./images/Inkedwettbewerber_research.jpg?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457351620209317&cot=14)_
 
--text schreiben-
+Es wurden vorhandene digitale Lösungen recherchiert. Dabei gab es unterschiedliche Lösungen, die Bedrohung der Bienen entgegenzuwirken:
+* Imker-App von der Deutscher Imkerbund e.V.
+* Bienen-App von BMEL
+* Spendewebseiten
+* Bienenpatenschaften
+* Blühflächenprojekte
 
 ### Warum funktionieren deren Konzepte nicht
 
--text schreiben-
+Es gibt unterschiedliche Anwendungen mit vielen Funktionen, die aber nicht in einer Anwendung vorhanden sind. Als Beispiel, der Bund hat die Bienen App aber zusätzlich eine Webseite Bienenfüttern und es gibt noch die Imker App vom deutschen Imkerbund. Teilweise sind die Informationen identisch, aber jede Anwendung hat noch unterschiedliche Informationen, die in einer Anwendung zusammengeführt werden könnte.
+Für den Benutzer sind die Anwendungen unübersichtlich. Da Infos fehlen und die Benutzer selbst keinen Beitrag leisten können. Einige dieser Anwendungen z. B. Die Bienen-App bieten viele Informationen, aber keine passiven Handlungen, die den Benutzer alarmiert, etwas selbstständig zu erledigen. Zudem gibt es keine Kommunikation in den anderen Anwendungen.
+
 
 ## Experteninterviews
 
@@ -70,7 +99,9 @@ Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die G
 
 Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
-![ALT TEXT](./images/hmw1.PNG?raw=true "")
+| ![How Might We (Version 1)](./images/hmw1.PNG?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352440037600&cot=14)_
 
 ## Iteration
 In einem Gespräch mit unserem _Project Owner_ haben wir erfahren, das sich unser vorhehen zu stringend und wenig kreativ gestaltet hat. Wir haben zu Zielgerichtet gearbeitet. 
@@ -86,7 +117,8 @@ Aus den soeben hervorgehobenen Grünen haben uns an diesem Punkt entschieden noc
 Als ersten Schritt haben wir eine erneute Domänen Recherche durchgeführt.
 
 ### Domänen Recherche (Version 2)
-![ALT TEXT](./images/domain_research_2.PNG?raw=true "")
+| ![Domänen Recherche (Version 2)](./images/domain_research_2.PNG?raw=true "") | 
+|:--:| 
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352410076987&cot=14)_
 
 Bei dieser Domänenrecherche sind wir tiefer in die Materie eingestiegen und konnten viele Informationen sammeln. Die Oberpunkte dieser Domänenrecherche sind:
@@ -140,17 +172,23 @@ Nachdem diese Fragestellungen ermittelt wurden, konnten darauf basierend Lösung
 
 In einem früheren Schritt hatten wir bereits _How Might We_ Fragen aufgestellt. Diese bezogen sich aber besonders fokussiert auf die schon zu spezifische Idee der Kontaktbörse. Nachdem wir uns nun in einem Iterativen Zyklus befinden, haben wir eine neue Version von _How Might We_ Fragen aufgestellt:
 
-![ALT TEXT](./images/hmw2.PNG?raw=true "")
+| ![How Might We (Version 2)](./images/hmw2.PNG?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352686199312&cot=14)_
 
 ## Long Term Goal
 Zur spezifikation unseres Ziels, dass wir mit diesem Projekt erreichen möchten haben wir ein _Long Term Goal_ ausdefiniert. Dafür hat jedes Teammitglied ein eigenes _Long Term Goal_ formuliert. Daraufhin konnte jedes Mitglied für ein Ziel abstimmen. Die Meinung des _Deciders_ hat an dieser Stelle mehr Gewichtung gefunden. Auf Grund der Tatsache, das wir uns in unserer Abstimmung nicht einig wurden und zwei Ziele favorisierten, haben wir diese beiden Ziele kombinierrt und ein finales formuliert (siehe folgende Abbildung).
 
-![ALT TEXT](./images/longTermGoal.PNG?raw=true "")
+| ![Long Term Goal](./images/longTermGoal.PNG?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352837113173&cot=14)_
 
 ## Sprint Fragen
 Die wurden mit den Fragestellungen aus _Knapp_ erstellt. Mit diesen Fragen konnte geklärt werden, welche Informationen im Verlauf des Projektes weiterhin benötigt werden. Zudem konnten Ursachen für Misserfolge im Voraus geklärt werden, sodass sie bei der Durchführung kein Problem mehr darstellen würden.
 
-![ALT TEXT](./images/sprintFragen.jpg?raw=true "")
+| ![Sprint Fragen](./images/sprintFragen.jpg?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352837748787&cot=14)_
 
 ## User Journey Map
 Mit der _User Journey Map_ (zu dt. Routenplan) wurden die präskriptiven Aufgaben eines Benutzers modelliert. 
@@ -159,7 +197,9 @@ Wir haben eine _User Journey Map_ erstellt, mit dem Sprint-Ziel, die Benutzer da
 
 Nun haben wir unsere vorpriorisierten _How Might We_ Fragen herangezogen. Die hoch priorisierten Fragen haben wir erneut priosisiert (anhand von Punkten) und anschließend auf underer _User Journey Map_ plaziert. Bei diesem Schritt konnten wir die gleiche Anzahl an Fragen auf den beiden Pfaden Nistmöglichkeiten und Nahrung zur Verfügungstellen feststellen. Durch unsere erneute Priorisierung konnten wir jedoch sehen, dass für uns die Bereitstellung von Nahrung am wichtigsten erscheint. Im folgenden kann dieser Schritt eingesehen werden:
 
-![ALT TEXT](./images/userJourneyMap.PNG?raw=true "")
+| ![UserJourneyMap](./images/userJourneyMap.PNG?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352831120204&cot=14)_
 
 ## Lightning Demos
 Dies ist eine Übung, um Inspirationen zu sammeln von Produkten, die bereits auf dem Markt sind. Diese Inspiration können als Idee für unsere Konzepte in den nächsten Phasen unseres Design Sprints verwendet werden. _Lighning Demos_ können in 2 Schritte unterteilt werden. Zum einen in die __Recherche__. Dabei recherchieren alle Teammitglieder  bereits existierende Produkte. Im zweiten Teil werden die Ergebnisse präsentiert. Die Ergebnisse können auf unserem Miro Board eingesehen werden: [Board](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818163&cot=14).
@@ -177,6 +217,8 @@ Am Sprint [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfeld
 * [Sprint Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#sprint-fragen)
 * User [Journey Map](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#user-journey-map) inklusive Zielbereich
 * Das [_3 Step Concept_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#4-part-sketching) eines jeden Mitglieds
+
+
 
 
 
