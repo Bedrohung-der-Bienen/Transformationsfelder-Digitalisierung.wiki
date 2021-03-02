@@ -6,8 +6,8 @@ _Startseite_
 
 _Bienenwissen_
 |:--:|
-| {:refdef: style="width: 10px; height: 10px"}!
-[](./images/prototype/feedbee_2.jpg?raw=true "Bienenwissen")
+| {:refdef: style="width: 10px; height: 10px"}
+![](./images/prototype/feedbee_2.jpg?raw=true "Bienenwissen")
 {: refdef} | 
 
 _Pflanzenkatalog_
