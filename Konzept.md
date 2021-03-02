@@ -1,4 +1,1 @@
-* Sprint Fragen
-* User Journey Map
-* Storyboard
-* Prototype
+[Infos zur Struktur](https://lenawingen.de/konzept-schreiben/)
