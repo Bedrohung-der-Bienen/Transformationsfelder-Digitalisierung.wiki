@@ -1,1 +1,1 @@
-[Infos zur Struktur](https://lenawingen.de/konzept-schreiben/)
+[https://lenawingen.de/konzept-schreiben/](https://lenawingen.de/konzept-schreiben/)
