@@ -2,7 +2,7 @@
 
 Notizen für die Doku:
 
-Vision: (kommt hier wieder raus)
+Vision: (kommt hier wieder raus, vll noch ein 'Vision' abschnitt einfügen im git)
 - Aufgabe 
 - Problem
 - Wie möchten wir das erreichen
