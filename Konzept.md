@@ -14,3 +14,4 @@ Konzept:
 - Nutzer tests & ergebnisse
 - wie lösen wir das in vision beschriebene Problem mit unserem Konzept
 - wie Grenzen wir uns damit von anderen ab
+- ...
