@@ -6,7 +6,7 @@ _Startseite_
 
 _Bienenwissen_
 |:--:|
-| ![](./images/prototype/feedbee_2.jpg?raw=true&s=200 "Bienenwissen") | 
+| ![](./images/prototype/feedbee_2.jpg?raw=true&s=200px "Bienenwissen") | 
 
 _Pflanzenkatalog_
 |:--:|
