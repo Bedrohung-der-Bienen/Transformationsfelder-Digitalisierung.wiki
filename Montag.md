@@ -8,6 +8,8 @@ An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zu
 * User Journey Map
 * Lightningdemos
 * 4-Part-Sketching
+* Prototyp
+* Nutzertests
 
 ## Tooling
 Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommunikation und Organisation besprochen. Im folgenden sind die Ergebnisse aufgelistet:
