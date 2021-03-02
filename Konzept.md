@@ -1,6 +1,6 @@
 [https://lenawingen.de/konzept-schreiben/](https://lenawingen.de/konzept-schreiben/)
 
-Notizen:
+Notizen für die Doku:
 
 Vision: (kommt hier wieder raus)
 - Aufgabe 
