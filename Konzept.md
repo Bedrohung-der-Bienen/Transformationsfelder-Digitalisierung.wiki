@@ -13,3 +13,4 @@ Konzept:
 - Ziel - was möchten wir damit erreichen und wie erreichen wir das
 - Nutzer tests & ergebnisse
 - wie lösen wir das in vision beschriebene Problem mit unserem Konzept
+- ...
