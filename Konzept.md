@@ -7,9 +7,12 @@ Vision: (kommt hier wieder raus)
 - Problem
 - Wie möchten wir das erreichen
 - prozess (erste ideen und neuer ansatz --> wieso der wechsel)
+- Long Term Goal einbringen
+- Sprint Fragen einbringen
+- User Journey Map einbringen
 
 Konzept:
-- Zielgruppe
+- Zielgruppe 
 - Ziel - was möchten wir damit erreichen und wie erreichen wir das
 - Nutzer tests & ergebnisse
 - wie lösen wir das in vision beschriebene Problem mit unserem Konzept
