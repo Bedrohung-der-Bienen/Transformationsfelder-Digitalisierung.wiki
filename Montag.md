@@ -1,5 +1,5 @@
 # Montag - Sprint Tag 1
-An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag WkW-Fragen erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
+An diesem Tag soll das Nutzungsproblem untersucht und genau definiert werden. Zudem arbeitet sich das Team an diesem Tag in den Nutzungskontext ein. Dazu wird ein langfristiges Sprintziel und darauf basierte Sprintfragen erstellt. Danach folgt ein Routenplan, der die ablaufenden Aktivitäten des Nutzungskontexts aufzeigt. Um weitere Informationen über diesen Nutzungskontext zu sammeln, werden Experteninterviews mit Personen aus dieser Branche geführt. Mit diesen Aussagen kann eine Iteration des Routenplans durchgeführt werden. Darüber hinaus werden an diesem Tag HMW-Fragen erstellt, damit kann der Fokus der Problemlösung genauer eingegrenzt werden. Der Ablauf der beschriebenen Prozessschritte wird im Folgenden genauer erklärt.
 
 ## Ziele
 * Tooling Entscheidungen
@@ -18,8 +18,8 @@ Zu Beginn des ersten Design Sprint Tages wurden verschiedene Aspekte der Kommuni
 * kollaboratives Arbeiten (Storyboarding, Mapping,...): [__Miro__](https://miro.com/app/board/o9J_kgtkRCU=/)
 * Projektorganisation & Dokumentation: [__Github Projects__](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/projects/1)
 
-## Domänen Recherche (Version 1)
-| ![Domänen Recherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänen Recherche (Version 1)") | 
+## Domänenrecherche (Version 1)
+| ![Domänenrecherche (Version 1)](./images/domain_research_1.PNG?raw=true "Domänenrecherche (Version 1)") | 
 |:--:| 
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457351136098691&cot=14)_
 
@@ -65,7 +65,6 @@ Es wurden vorhandene digitale Lösungen recherchiert. Dabei gab es unterschiedli
 Es gibt unterschiedliche Anwendungen mit vielen Funktionen, die aber nicht in einer Anwendung vorhanden sind. Als Beispiel, der Bund hat die Bienen App aber zusätzlich eine Webseite Bienenfüttern und es gibt noch die Imker App vom deutschen Imkerbund. Teilweise sind die Informationen identisch, aber jede Anwendung hat noch unterschiedliche Informationen, die in einer Anwendung zusammengeführt werden könnte.
 Für den Benutzer sind die Anwendungen unübersichtlich. Da Infos fehlen und die Benutzer selbst keinen Beitrag leisten können. Einige dieser Anwendungen z. B. Die Bienen-App bieten viele Informationen, aber keine passiven Handlungen, die den Benutzer alarmiert, etwas selbstständig zu erledigen. Zudem gibt es keine Kommunikation in den anderen Anwendungen.
 
-
 ## Experteninterviews
 
 Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals_  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
@@ -99,7 +98,7 @@ Mit den Ergebnissen der Interviews haben wir uns gegen die Einarbeitung der Imke
 Andere Schritt des Sprintmontags war das Formulieren der "_How Might We_"-Fragen mit Blick auf den Routenplan. 
 Dieser Prozess ist ein essentieller Bestandteil des Designsprints, da hier die Grundlage für die kreative Lösungsfindung des Teams geschaffen wird. Mit den Fragen werden Aufgaben an das Team erstellt, die zur Lösung des zuvor festgelegten Nutzungsproblems beitragen. 
 
-Daraufhin wurden die Wkw-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
+Daraufhin wurden die HMW-Fragen priorisiert. Dabei ging es darum herauszufinden, welche Fragen für die einzelnen Teammitglieder wichtig sind und gerne bearbeitet würden werden. Jedes Mitglied hat dafür, anders als nach Knapp, zwei Klebepunkte bekommen, um damit seine Favoriten zu markieren.
 
 | ![How Might We (Version 1)](./images/hmw1.PNG?raw=true "") | 
 |:--:| 
@@ -116,10 +115,10 @@ An dieser Stelle haben wir unsere Lösung der __Kontaktbörse__ hinterfragt und 
 * Nutzer müssen Fremde Menschen in ihr Haus lassen
 
 Aus den soeben hervorgehobenen Grünen haben uns an diesem Punkt entschieden noch einmal einen Schritt zurück zu gehen und in den Iterativen Prozess einzutauchen.
-Als ersten Schritt haben wir eine erneute Domänen Recherche durchgeführt.
+Als ersten Schritt haben wir eine erneute Domänenrecherche durchgeführt.
 
-### Domänen Recherche (Version 2)
-| ![Domänen Recherche (Version 2)](./images/domain_research_2.PNG?raw=true "") | 
+### Domänenrecherche (Version 2)
+| ![Domänenrecherche (Version 2)](./images/domain_research_2.PNG?raw=true "") | 
 |:--:| 
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352410076987&cot=14)_
 
@@ -130,7 +129,7 @@ Bei dieser Domänenrecherche sind wir tiefer in die Materie eingestiegen und kon
 * Maßnahmen zum Schutz der Bienen
 
 ### Problemfelder
-Auf Basis dieser zweiten Domänen Recherche und erneutem heranziehen der Interview Ergebnisse konnten weitere Problemfelder ermittelt werden. Im folgenden werden die neuen Problemfelder aufgelistet:
+Auf Basis dieser zweiten Domänenrecherche und erneutem heranziehen der Interview Ergebnisse konnten weitere Problemfelder ermittelt werden. Im folgenden werden die neuen Problemfelder aufgelistet:
 * Standort - (bienenfreundliche) Pflanzen benötigen bestimmte Lichtverhältnisse
 * Bodenbeschaffenheit - (bienenfreundliche) Pflanzen benötigen bestimmte Mineralien in der Erde
 * Wetterbedingungen - (bienenfreundliche) Pflanzen benötigen bestimmte Wetterbedingungen
@@ -185,10 +184,10 @@ Zur spezifikation unseres Ziels, dass wir mit diesem Projekt erreichen möchten 
 |:--:| 
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352837113173&cot=14)_
 
-## Sprint Fragen
+## Sprint-Fragen
 Die wurden mit den Fragestellungen aus _Knapp_ erstellt. Mit diesen Fragen konnte geklärt werden, welche Informationen im Verlauf des Projektes weiterhin benötigt werden. Zudem konnten Ursachen für Misserfolge im Voraus geklärt werden, sodass sie bei der Durchführung kein Problem mehr darstellen würden.
 
-| ![Sprint Fragen](./images/sprintFragen.jpg?raw=true "") | 
+| ![Sprint-Fragen](./images/sprintFragen.jpg?raw=true "") | 
 |:--:| 
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352837748787&cot=14)_
 
@@ -199,7 +198,7 @@ Wir haben eine _User Journey Map_ erstellt, mit dem Sprint-Ziel, die Benutzer da
 
 Nun haben wir unsere vorpriorisierten _How Might We_ Fragen herangezogen. Die hoch priorisierten Fragen haben wir erneut priosisiert (anhand von Punkten) und anschließend auf underer _User Journey Map_ plaziert. Bei diesem Schritt konnten wir die gleiche Anzahl an Fragen auf den beiden Pfaden Nistmöglichkeiten und Nahrung zur Verfügungstellen feststellen. Durch unsere erneute Priorisierung konnten wir jedoch sehen, dass für uns die Bereitstellung von Nahrung am wichtigsten erscheint. Im folgenden kann dieser Schritt eingesehen werden:
 
-| ![UserJourneyMap](./images/userJourneyMap.PNG?raw=true "") | 
+| ![User Journey Map](./images/userJourneyMap.PNG?raw=true "") | 
 |:--:| 
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352831120204&cot=14)_
 
@@ -216,7 +215,7 @@ Anschließend folgte eine der wichtigsten Übungen an diesem Montag - das _4 Par
 
 ## Nächster Sprinttag
 Am Sprint [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Dienstag) entscheidet sich die Gruppe für ein Konzept und entwickelt ein Storyboard. Für den zweiten Tag des Sprints sind folgende Artefakte wichtig:
-* [Sprint Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#sprint-fragen)
+* [Sprint-Fragen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#sprint-fragen)
 * User [Journey Map](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag/#user-journey-map) inklusive Zielbereich
 * Das [_3 Step Concept_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/tree/main/2_Artefakte/6_3StepSketches) eines jeden Mitglieds
 
