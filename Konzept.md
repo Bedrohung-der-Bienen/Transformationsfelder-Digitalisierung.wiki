@@ -18,7 +18,7 @@ Konzept:
 - Zielgruppe 
 - Ziel - was möchten wir damit erreichen und wie erreichen wir das
 - Prototyp beschreiben
-- Nutzer tests & ergebnisse
+- Nutzer tests & Ergebnisse
 - wie lösen wir das in vision beschriebene Problem mit unserem Konzept
 - wie Grenzen wir uns damit von anderen ab
 - ...
