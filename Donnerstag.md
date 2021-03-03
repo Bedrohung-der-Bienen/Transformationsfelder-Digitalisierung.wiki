@@ -4,8 +4,6 @@ Die grundlegende Aufgabe des Probanden und Fragen sah dabei wie folgt aus (siehe
 
 Das User Testing sollte hauptsächlich Erkenntnisse über Nahrung zur verfügung stellen für die Bienen zu schaffen. 
 
-# Prozess und Artefakte
-
 ## Nutzer Tests
 
 ### Aufgabe der Benutzer
