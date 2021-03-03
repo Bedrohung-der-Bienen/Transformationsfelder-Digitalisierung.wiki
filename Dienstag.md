@@ -12,7 +12,7 @@ Nach der Erstellung der finalen Lösungsidee wurde eine _User Test Flow_-Matrix 
 | *User Test Flow Matrix* |
 _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14)_
 
-Nachdem dieser Entscheidungsprozess abgeschlossen war, wurden die festgelegten Elemente in ein Storyboard übertragen. Das Storyboard zeigt, die Inhalte der finalen Lösungsskizze aufbereitet in einem _User Flow_, um den Prozess aufzuzeigen. Damit kann am nähcsten Tag der Prototyp erstellt werden und dieser anschließend getestet werden. Das Storyboard wurde auf Basis der Sprintziele, HMW-Fragen, Blitzdemo, _Crazy Eights_-Methode und Lösungsskizzen entwickelt.
+Nachdem dieser Entscheidungsprozess abgeschlossen war, wurden die festgelegten Elemente in ein Storyboard übertragen. Das Storyboard zeigt, die Inhalte der finalen Lösungsskizze aufbereitet in einem _User Flow_, um den Prozess aufzuzeigen. Damit kann am nähcsten Tag der Prototyp erstellt werden und dieser anschließend getestet werden. Das Storyboard wurde auf Basis der Sprintziele, HMW-Fragen, _Lightningdemo_, _Crazy Eights_-Methode und Lösungsskizzen entwickelt.
 
 | ![Storyboard](https://www2.pic-upload.de/img/36844378/Storyboard.jpg) | 
 |:--:| 
