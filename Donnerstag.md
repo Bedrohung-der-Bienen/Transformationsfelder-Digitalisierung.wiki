@@ -14,7 +14,7 @@ Das User Testing sollte hauptsächlich Erkenntnisse über Nahrung zur verfügung
 5. Zeigen Sie mir all Ihre favorisierten Pflanzen an.
 
 
-## Allgemeine Fragen nach dem Test:
+### Allgemeine Fragen nach dem Test:
 1. Was hat Ihnen an diese Webseite gefallen? Was hat Ihnen nicht gefallen?
 2. Wie würden Sie diese Webseite einem Freund beschreiben?
 3. Wenn Sie drei Zauberwünsche frei hätten, um diese Webseite zu verbessern, wie würden sie lauten?
