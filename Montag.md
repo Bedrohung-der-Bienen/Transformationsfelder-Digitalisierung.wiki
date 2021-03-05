@@ -28,7 +28,25 @@ Bei dieser Domänenrecherche sind wir auf die Probleme eingegangen, weshalb die 
 * Klimawandel
 * Chemische-synthetische Soffe
 
-## Problemfelder
+## Wettbewerber Recherche
+| ![Wettbewerber Research](./images/Inkedwettbewerber_research.jpg?raw=true "") | 
+|:--:| 
+_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457351620209317&cot=14)_
+
+Es wurden vorhandene digitale Lösungen recherchiert. Dabei gab es unterschiedliche Lösungen, die Bedrohung der Bienen entgegenzuwirken:
+* Imker-App von der Deutscher Imkerbund e.V.
+* Bienen-App von BMEL
+* Spendewebseiten
+* Bienenpatenschaften
+* Blühflächenprojekte
+
+### Warum funktionieren deren Konzepte nicht
+
+Es gibt unterschiedliche Anwendungen mit vielen Funktionen, die aber nicht in einer Anwendung vorhanden sind. Als Beispiel, der Bund hat die Bienen App aber zusätzlich eine Webseite Bienenfüttern, außerdem gibt es gibt die Imker App vom deutschen Imkerbund. Teilweise sind die Informationen identisch, aber jede Anwendung hat noch unterschiedliche Informationen, die in einer Anwendung zusammengeführt werden könnte.
+Für den Benutzer sind die Anwendungen unübersichtlich. Da Infos fehlen und die Benutzer selbst keinen Beitrag leisten können. Zudem gibt es keine Kommunikation in diesen Anwendungen.
+
+
+## Lösungsansätze
 ![ALT TEXT](./images/problembereiche_version_1.png?raw=true "")
 
 Aus der oberen Domänenrecherche resultieren Lösungsansätze, um für diese genannten Probleme Maßnahmen zu finden. 
@@ -45,23 +63,6 @@ Für die beiden Probleme konnten diese Lösungsansätze gefunden werden:
 * Chat
 * Gastfunktion 
 
-
-## Wettbewerber Recherche
-| ![Wettbewerber Research](./images/Inkedwettbewerber_research.jpg?raw=true "") | 
-|:--:| 
-_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457351620209317&cot=14)_
-
-Es wurden vorhandene digitale Lösungen recherchiert. Dabei gab es unterschiedliche Lösungen, die Bedrohung der Bienen entgegenzuwirken:
-* Imker-App von der Deutscher Imkerbund e.V.
-* Bienen-App von BMEL
-* Spendewebseiten
-* Bienenpatenschaften
-* Blühflächenprojekte
-
-### Warum funktionieren deren Konzepte nicht
-
-Es gibt unterschiedliche Anwendungen mit vielen Funktionen, die aber nicht in einer Anwendung vorhanden sind. Als Beispiel, der Bund hat die Bienen App aber zusätzlich eine Webseite Bienenfüttern und es gibt noch die Imker App vom deutschen Imkerbund. Teilweise sind die Informationen identisch, aber jede Anwendung hat noch unterschiedliche Informationen, die in einer Anwendung zusammengeführt werden könnte.
-Für den Benutzer sind die Anwendungen unübersichtlich. Da Infos fehlen und die Benutzer selbst keinen Beitrag leisten können. Einige dieser Anwendungen z. B. Die Bienen-App bieten viele Informationen, aber keine passiven Handlungen, die den Benutzer alarmiert, etwas selbstständig zu erledigen. Zudem gibt es keine Kommunikation in den anderen Anwendungen.
 
 ## Experteninterviews
 
