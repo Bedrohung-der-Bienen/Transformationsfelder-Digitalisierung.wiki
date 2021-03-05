@@ -35,7 +35,7 @@ _Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_
 
 Es wurden vorhandene digitale Lösungen recherchiert. Dabei gab es unterschiedliche Lösungen, die Bedrohung der Bienen entgegenzuwirken:
 * Imker-App von der Deutscher Imkerbund e.V.
-* Bienen-App von BMEL
+* Bienen-App vom BMEL (Bundesministerium für Ernährung und Landwirtschaft)
 * Spendewebseiten
 * Bienenpatenschaften
 * Blühflächenprojekte
