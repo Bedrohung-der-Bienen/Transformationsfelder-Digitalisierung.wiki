@@ -66,7 +66,7 @@ Für die beiden Probleme konnten diese Lösungsansätze gefunden werden:
 
 ## Experteninterviews
 
-Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals_  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und ein Experte von _Imkerverein Mülheim an der Ruhr e.V_.
+Die Experten waren Martin Hannen von der _Ministerium für Umwelt und Landwirtschaft, Natur und Verbraucherschutz des Landes Nordrhein-Westfalenals_  , Mehmet Tanriverdi von _Vonovia GmbH im Bereich Garten und Landschaftsbau_ und zwei Experten des _Imkerverein Mülheim an der Ruhr e.V_.
 
 Zuvor wurden Fragen festgelegt, die den Experten während der Interviews gestellt werden sollten, damit die Interviews in eine Richtung gelenkt werden konnten. Allerdings wurden die Interviews offen gehalten, um über dies weitere Informationen zu erfahren.
 
