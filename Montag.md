@@ -113,7 +113,7 @@ An dieser Stelle haben wir unsere Lösung der __Kontaktbörse__ hinterfragt und 
 * Lokalisation: es müssen viele Nutzer beitreten damit das System einen Nutzen hat
 * Nutzer müssen Fremde Menschen in ihr Haus lassen
 
-Aus den soeben hervorgehobenen Grünen haben uns an diesem Punkt entschieden noch einmal einen Schritt zurück zu gehen und in den Iterativen Prozess einzutauchen.
+Aus den soeben hervorgehobenen Gründen haben uns an diesem Punkt entschieden noch einmal einen Schritt zurück zu gehen und in den Iterativen Prozess einzutauchen.
 Als ersten Schritt haben wir eine erneute Domänenrecherche durchgeführt.
 
 ### Domänenrecherche (Version 2)
