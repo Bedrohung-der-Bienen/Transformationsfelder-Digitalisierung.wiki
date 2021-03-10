@@ -8,14 +8,14 @@ Die wichtigsten Hauptseiten sind folgende: Startseite, Pflanzenkatalog und Pflan
 | <img width="400" alt="Startseite" src="https://user-images.githubusercontent.com/32902599/106771623-75c8d180-663f-11eb-9724-e6ec80b094be.png">| 
 |:--:| 
 | *Startseite* |
-_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14)_
+
 
 Nach der Startseite kann zum Katalog gewechselt werden, wo eine Übersicht aller Pflanzen angezeigt werden. In diesem Beispiel ist der Filter "Sommer" ausgewählt. Dadurch erscheinen nur die Pflanzen, die im Sommer eingesät werden sollten. Dort kann auch der Filter "Favoriten" ausgewählt werden. Auf den einzelnen Pflanzen ist eine kleine Beschreibung kurz und kompakt beschrieben, damit die Benutzer nicht unbedingt die jeweilige Pflanze öffnen müssen und erst dort die Informationen einsehen können. Auch sind kleine Bilder zu sehen, um es anschaulich zu machen. Die Navigation wird an der Stelle orange markiert, wo der Benutzer sich gerade befindet. Dadurch ist gewährleistet, dass er/sie stets weiß, auf welcher Seite man ist und wohin als nächstes navigiert werden kann. 
 
 | <img width="400" alt="katalog" src="https://user-images.githubusercontent.com/32902599/106772619-7f066e00-6640-11eb-94d1-8bf04c59f673.png"> | 
 |:--:| 
 | *Pflanzenkatalog* |
-_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14)_
+
 
 Auch kann die Pflanze favorisiert werden, die einem gefällt. Jedoch ist die nur möglich wenn man sich angemeldet hat. Wenn der Benutzer sich nun anmelden will, erscheint dadurch ein Pop-up Fenster mit einem Hinweis.
 
@@ -34,7 +34,7 @@ Wenn nun eine Pflanze geöffnet wird, um sich mehr Information anzueignen, sieht
 | <img width="400" alt="Pflanzenansicht" src="https://user-images.githubusercontent.com/32902599/106775296-461bc880-6643-11eb-8544-a0b6981e5ac9.png">| 
 |:--:| 
 | *Pflanzenansicht* |
-_Für eine bessere Auflösung klicken Sie [hier](https://miro.com/app/board/o9J_kgtkRCU=/?moveToWidget=3074457352829818158&cot=14)_
+
 
 Hier gibt es ebenfalls eine "kleine" Navigation mit folgenden Komponenten: Beschreibung, Steckbrief und Kommentare.
 In der Beschreibung ist ein ausführlicher Text, inklusive Anleitung zum säen, beschrieben. Auch sind mehrere Bilder in einer Slideshow erkennbar. Der Benutzer kann also zwischen mehreren Bildern wechseln. Zu dem kann er auch hier die Pflanze favorisieren. Die Kommentare wurden nicht realisiert, da auch der Fokus nicht hierauf lag. Dies könnte im späteren Verlauf noch ergänz werden. Im Steckbrief sind die Informationen nochmals kompakt und prägnant dargestellt. 
