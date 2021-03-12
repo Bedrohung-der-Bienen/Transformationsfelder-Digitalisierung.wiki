@@ -138,7 +138,7 @@ Auf Basis dieser zweiten Domänenrecherche und erneutem heranziehen der Intervie
 * Raum - mangelnder Gartenraum um Pflanzen anzusäen
 
 ### Fragestellungen
-Aus diesen angeführten Problemstellungen konnten wir neue Fragestellungen formulieren. Zum einen beziehen sich diese Fragen auf die Bieneninteressierten, also die potentiellen Nutzer des Systems, zum anderen Fragestellungen hinsichtlich des Systems selbst.
+Aus diesen angeführten Problemstellungen konnten wir neue Fragestellungen formulieren. Zum einen beziehen sich diese Fragen auf die Bieneninteressierten, also die potentiellen Nutzer des Systems, zum anderen auf Fragestellungen hinsichtlich des Systems selbst.
 
 #### Fragen der Bieneninteressierten
 * Welche Pflanzenarten nutzen den Bienen?
