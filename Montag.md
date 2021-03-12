@@ -165,7 +165,7 @@ Nachdem diese Fragestellungen ermittelt wurden, konnten darauf basierend Lösung
     * Nutzern Hinweise geben über aktuelle Pflanzbedingungen, ohne das diese das System Aktiv starten müssen
 * Blog erstellen mit verschiedenen Artikeln und Themen
 * Hinweise geben, wann Bienenhotels aufgestellt werden können
-* Informationen in Videoformd darstellen
+* Informationen in Videoform darstellen
 * Informationen spielerisch verteilen
 
 ### HMW - Fragen (Version 2)
