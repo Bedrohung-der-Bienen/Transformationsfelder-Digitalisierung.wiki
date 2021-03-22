@@ -123,7 +123,14 @@ Basierend auf der Auswertung haben wir unseren Prototypen angepasst. Der neue Pr
 Der Nutzerleitfaden des ersten Tests wurde für den Test des überarbeiteten Prototypen erneut verwendet. Die Dokumentation des Nutzungstests befindet sich ___hier___ Es folden die Ergebnisse dieses Tests.
 
 ### Ergebnisse Proband 6
-...
+* Alle Aufgaben wurden eigenständig durchgeführt
+* Sehr schön gestaltet
+* Es gibt keine Verbesserungsvorschläge
+* Alle Informationen vorhanden, um Bienen helfen zu können
+* Hat durch Bienenwissen gemerkt, dass die Bienen bedroht sind
+* Würde durch die Webanwendung nun mehr was für die Bienen tun
+* Findet die Anwendung harmonisch
+
 
 ## weiteres
 zum [Backlog](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Backlog)  
