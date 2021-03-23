@@ -117,12 +117,10 @@ Aus den Ergebnissen der Testpersonen konnten folgende Punkte festgehalten werden
 * Stern als Icon anpassen 
 
 ## neuer Prototyp
-Basierend auf der Auswertung haben wir unseren Prototypen angepasst. Der neue Prototyp ist [hier](https://www.figma.com/proto/dTTvBxuPPHai6Kur16Yyt9/feedbee?node-id=6%3A7&scaling=scale-down) zu durchlaufen.
+Basierend auf der Auswertung haben wir unseren Prototypen angepasst. Der neue Prototyp ist [hier](https://www.figma.com/proto/dTTvBxuPPHai6Kur16Yyt9/feedbee?node-id=6%3A7&scaling=scale-down) zu durchlaufen. Mit diesem wurde ein weiterer Nutzertest durchgeführt. Der Nutzerleitfaden des ersten Tests wurde für den Test des überarbeiteten Prototypen erneut verwendet. Die Dokumentation des Nutzungstests befindet sich [hier](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/2_Artefakte/9_Nutzertests/Nutzungstest_Dokumentation_Nutzer_6.pdf). Es folden die Ergebnisse dieses Tests.
 
-### Nutzer Test (2.)
-Der Nutzerleitfaden des ersten Tests wurde für den Test des überarbeiteten Prototypen erneut verwendet. Die Dokumentation des Nutzungstests befindet sich ___hier___ Es folden die Ergebnisse dieses Tests.
-
-### Ergebnisse Proband 6
+### Proband 6
+**Erkenntnisse:**
 * Alle Aufgaben wurden eigenständig durchgeführt
 * Sehr schön gestaltet
 * Es gibt keine Verbesserungsvorschläge
@@ -130,7 +128,6 @@ Der Nutzerleitfaden des ersten Tests wurde für den Test des überarbeiteten Pro
 * Hat durch Bienenwissen gemerkt, dass die Bienen bedroht sind
 * Würde durch die Webanwendung nun mehr was für die Bienen tun
 * Findet die Anwendung harmonisch
-
 
 ## weiteres
 zum [Backlog](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Backlog)  
