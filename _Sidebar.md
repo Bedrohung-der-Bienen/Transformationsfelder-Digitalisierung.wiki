@@ -1,6 +1,6 @@
 * [Startseite](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki)
 * [Projekt 1](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Projekt-Vision-&-Konzept)
-  * [Prozessdokumntation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Prozessdokumentation)
+  * [Prozessdokumentation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Prozessdokumentation)
     * Design Sprint
       * [Montag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag)
       * [Dienstag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Dienstag)
