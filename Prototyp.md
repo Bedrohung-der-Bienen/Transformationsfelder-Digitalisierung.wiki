@@ -1,6 +1,6 @@
 Der Prototyp kann unter folgendem Link durchlaufen werden: [Prototyp in Figma](https://www.figma.com/proto/dTTvBxuPPHai6Kur16Yyt9/feedbee?node-id=6%3A7&scaling=scale-down).
 
-Außerdem befindet sich [hier](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/2_Artefakte/8_Prototype/feedbeeprototyp.mp4) ein Video, welches den Prototypen vorstellt.
+Außerdem befindet sich [hier](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/2_Artefakte/8_Prototype/feedbeeprototyp.mp4) ein Video, in welchem der Prototyp vorgestellt wird.
 
 _Startseite_
 |:--:|
