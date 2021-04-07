@@ -1,6 +1,2 @@
-* Vision
-* Konzept 
-* Prototyp durchlauf (mit Video backup)
-
-(ähnlich wie die Vision & Konzept Doku aufbauen)
-
+Die Abschlusspräsentation kann hier angesehen werden:  
+[Abschlusspräsentation](https://1drv.ms/p/s!AuYLGdWAt5WIiHXGtfclB3KeXn-i?e=JJoGCq)
