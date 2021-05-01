@@ -28,4 +28,4 @@ Die funktionalen Anforderungen aus dem [Konzept](https://github.com/Bedrohung-de
 * Das System muss die Sicherheit der Daten beachten.
 * Das System muss eine schnelle Reaktionszeit haben.
 * Das System wird eine angemessene Gestaltung bzw. Design besitzen.
-*
+
