@@ -16,3 +16,16 @@ Die funktionalen Anforderungen aus dem [Konzept](https://github.com/Bedrohung-de
 * Das System muss die Möglichkeit bieten, die Daten im Profil ändern zu können.
 * Das System muss fähig sein, auf der Startseite Vorschläge passend zum Zeitpunkt zu machen.
 * Das System muss die Möglichkeit bieten, zwischen dein einzelnen Bildern zu wechseln.
+
+## Organisatorische Anforderungen
+
+* Das System muss für alle Endgeräte nutzbar sein.
+* Das System muss für den Benutzer zu einem bestimmten Zeitpunkt auf dem Browser aufrufbar sein.
+
+## Qualitative Anforderungen
+
+* Das System soll eine hohe Gebrauchstauglichkeit für Benutzer bieten.
+* Das System muss die Sicherheit der Daten beachten.
+* Das System muss eine schnelle Reaktionszeit haben.
+* Das System wird eine angemessene Gestaltung bzw. Design besitzen.
+*
