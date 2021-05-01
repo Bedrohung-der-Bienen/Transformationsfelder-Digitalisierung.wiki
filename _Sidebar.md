@@ -1,5 +1,5 @@
 * ## [Startseite](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki)
-* ## [Projekt 1](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Projekt-Vision-&-Konzept)
+* ## [Projekt Vision & Konzept](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Projekt-Vision-&-Konzept)
   * [Prozessdokumentation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Prozessdokumentation)
     * Design Sprint
       * [Montag](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Montag)
@@ -11,7 +11,7 @@
   * [Prototyp](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Prototyp)
   * [Backlog](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Backlog)
   * [Abschlusspräsentation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Abschlusspr%C3%A4sentation)
-* ## [Projekt 2](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Projekt---Entwicklung)
+* ## [Projekt Entwicklung](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Projekt---Entwicklung)
   * [Architektur](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Architektur)
   * [Anforderungen](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Anforderungen)
   * [Implementierungsziele](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Implementierungsziele)
