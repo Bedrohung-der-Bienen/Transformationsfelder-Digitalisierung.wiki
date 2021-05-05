@@ -1,4 +1,4 @@
-Die Anforderungen (Funktionale, Organisatorische und Qualitative Anforderungen) aus dem [Konzept](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/5_Dokumentation/Rettung_der_Bienen.pdf) mussten nach der Fokus iteriert werden. Im Folgenden werden die hochpriritären funktionalen Anforderungen für den Fokus _Nahrung bereitstellen_ präsentiert.
+Die Anforderungen (Funktionale, Organisatorische und Qualitative Anforderungen) aus dem [Konzept](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/5_Dokumentation/Rettung_der_Bienen.pdf) mussten nach der Fokus iteriert werden. Im Folgenden werden die hochpriritären Anforderungen für den Fokus _Nahrung bereitstellen_ präsentiert.
 
 ## Funktionale Anforderungen
 
