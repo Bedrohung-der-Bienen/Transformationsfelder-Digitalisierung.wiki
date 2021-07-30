@@ -6,5 +6,5 @@ Für die Datenbank müssen einige Daten in der Datei php.ini geändert werden:
 upload_max_filesize=100M <br>
 post_max_size=100M
 
-my.ini
+my.ini:
 max_allowed_packet=100M
