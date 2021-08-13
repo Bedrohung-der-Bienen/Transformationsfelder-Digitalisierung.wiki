@@ -14,3 +14,7 @@ Es wurde darauf geachtet, dass im Frontend die Usability Heuristiken für Intera
 Aus diesem Grund werden den Nutzer innerhalb der unterschiedlichen Prozesse Error- bzw. Succes-Meldungen mit dem entsprechenden Feedback angezeigt. Diese Error- und Success- Meldungen wurden außerdem einheitlich gestalten.</br>
 
 **Beispiele:** </br>
+
+In der gesamten App wird darauf geachtet, dass Wörter, Phrasen und Begriffe aus dem Sprachgebrauch der Nutzer verwendet werden.</br>
+
+**Beispiel:**</br>
