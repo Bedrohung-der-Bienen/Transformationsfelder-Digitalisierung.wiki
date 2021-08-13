@@ -4,3 +4,13 @@ Das User-Interface der Anwendung muss schnell und einfach zu verstehen sein, dam
 Um eine intuitiven Bedienung und ein ansprechendes Design der Anwendung umzusetzen, wurde u.a. das Material Design von Bootstrap (https://getbootstrap.com/) zur Orientierung herangezogen. Besonders in der Gestaltung und Ausrichtung der einzelnen Elemente wie Buttons, Icons, Überschriften, usw. wurden daraus wichtige Informationen entnommen, die für ein übersichtliches Layout wichtig sind und von Nutzern bereits "erlernt" wurden. Wiederkehrende Elemente wie z.B. Überschriften, verschiedene Buttons (Weiter, Senden, Zurück, Schließen, usw.) oder die Navigationsleiste sind in einem einheitlichen Design gestaltet und werden immer an der selben Position platziert, damit der Nutzer sich einfacher orientieren und seine Bedürfnisse schnell verfolgen kann, ohne darin behindert zu werden. Die verwendeten Icons wurden so ausgewählt, dass sie zum Einen leicht verständlich und intuitiv, zum Anderen aber auch visuell anschaulich sind. Die verwendeten Farben in der Anwendung sind eher gedeckt gehalten und wurden als ästhetisch ansprechend empfunden, da sie eine ruhige Ausstrahlung haben und das Design dadurch nicht zu aufdringlich, sondern schlicht, einfach und trotzdem stilvoll wirkt. </br>
 
 Außerdem wird mit möglichst kurzen und prägnanten Überschriften und Texten gearbeitet, sodass der Nutzer alle relevanten Informationen auf einen Überblick schnell erhält und sich besser zurechtfindet.
+
+Es wurde darauf geachtet, dass im Frontend die Usability Heuristiken für Interaction Design von Jacob Nielsen berücksichtigt werden.</br>
+
+> "The system should always keep users informed about what is going on, through appropriate feedback within reasonable time." (https://bit.ly/1OmnAgZ) 
+
+> "Error messages should be expressed in plain language (no codes), precisely indicate the problem, and constructively suggest a solution." (https://bit.ly/1OmnAgZ) 
+
+Aus diesem Grund werden den Nutzer innerhalb der unterschiedlichen Prozesse Error- bzw. Succes-Meldungen mit dem entsprechenden Feedback angezeigt. Diese Error- und Success- Meldungen wurden außerdem einheitlich gestalten.</br>
+
+**Beispiele:** </br>
