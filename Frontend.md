@@ -25,3 +25,5 @@ In der gesamten App wird darauf geachtet, dass Wörter, Phrasen und Begriffe aus
 
 In dieser Live-Demo wird der Client dargestellt und wie der Benutzer mit diesem interagieren kann.
 
+<img width="219" alt="Startseite" src=""> </br>
+
