@@ -28,3 +28,6 @@ können.
 
 <img width="1000" alt="Startseite" src="https://www2.pic-upload.de/img/36969614/1.png"> </br>
 
+
+<img width="1000" alt="Bienenwissen" src="https://www2.pic-upload.de/img/36969656/Projektl-III.jpg"> </br>
+
