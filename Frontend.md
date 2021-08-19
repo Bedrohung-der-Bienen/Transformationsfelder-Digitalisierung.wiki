@@ -28,7 +28,7 @@ können.
 
 <img width="1000" alt="Startseite" src="https://www2.pic-upload.de/img/36969614/1.png"> </br>
 
-Hier wurde eine weiteres Element ”Bienenwissen“ hinzugefügt. Dort sind umfangreiche und bedeutende Informationen uber Bienen vorhanden. Folgende Themen sind aufzufinden:
+Hier wurde eine weiteres Element ”Bienenwissen“ hinzugefügt. Dort sind umfangreiche und bedeutende Informationen über Bienen vorhanden. Folgende Themen sind aufzufinden:
 
 *
 *
