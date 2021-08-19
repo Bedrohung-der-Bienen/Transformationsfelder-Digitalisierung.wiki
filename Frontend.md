@@ -23,7 +23,8 @@ In der gesamten App wird darauf geachtet, dass Wörter, Phrasen und Begriffe aus
 
 ## Nachstellung einer Live-Demonstration der Anwendung in Form von Screenshots
 
-In dieser Live-Demo wird der Client dargestellt und wie der Benutzer mit diesem interagieren kann.
+In dieser Live-Demo wird der Client dargestellt und wie der Benutzer mit diesem interagieren kann. Zunächst wurde die Navigationsbar dargestellt. Zu dem wurden mehrere Bilder von Wildbienen nebeneinander hinzugefugt, um das Auge mehr anzusprechen. Dabei wurde das Ziel der Webseite, daruber platziert. Darunter ist ein Vorschlag für das Aussäen einer Pflanze (in diesem Fall der Thymian) zu sehen. Dieses wurde mit zwei Bildern ausgestaltet, die einen Hyperlink zu der Pflanze beinhalten. Die Texte neben den Bildern wurden verkurzt, damit es zu keiner Flut von Informationen kommt und diese tatsächlich durchgelesen werden
+können.
 
 <img width="1000" alt="Startseite" src="https://www2.pic-upload.de/img/36969614/1.png"> </br>
 
