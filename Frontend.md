@@ -22,3 +22,6 @@ In der gesamten App wird darauf geachtet, dass Wörter, Phrasen und Begriffe aus
 
 
 ## Nachstellung einer Live-Demonstration der Anwendung in Form von Screenshots
+
+In dieser Live-Demo wird der Client dargestellt und wie der Benutzer mit diesem interagieren kann.
+
