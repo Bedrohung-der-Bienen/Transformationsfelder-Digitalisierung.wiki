@@ -18,3 +18,7 @@ Aus diesem Grund werden den Nutzer innerhalb der unterschiedlichen Prozesse Erro
 In der gesamten App wird darauf geachtet, dass Wörter, Phrasen und Begriffe aus dem Sprachgebrauch der Nutzer verwendet werden.</br>
 
 **Beispiel:**</br>
+
+
+
+## Nachstellung einer Live-Demonstration der Applikation in Form von Screenshots
