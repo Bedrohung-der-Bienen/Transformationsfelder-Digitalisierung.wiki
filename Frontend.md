@@ -21,4 +21,4 @@ In der gesamten App wird darauf geachtet, dass Wörter, Phrasen und Begriffe aus
 
 
 
-## Nachstellung einer Live-Demonstration der Applikation in Form von Screenshots
+## Nachstellung einer Live-Demonstration der Anwendung in Form von Screenshots
