@@ -19,6 +19,7 @@ In der gesamten Anwendung wird darauf geachtet, dass Wörter, Phrasen und Begrif
 
 **Beispiel:**</br>
 
+<img width="269" alt="" src="">&nbsp;&nbsp;&nbsp;&nbsp;<img width="251" alt="" src=""></br></br>
 
 
 ## Nachstellung einer Live-Demonstration der Anwendung in Form von Screenshots
