@@ -19,7 +19,7 @@ In der gesamten Anwendung wird darauf geachtet, dass Wörter, Phrasen und Begrif
 
 **Beispiel:**</br>
 
-<img width="269" alt="" src="https://www2.pic-upload.de/img/36971682/1.png">&nbsp;&nbsp;&nbsp;&nbsp;<img width="251" alt="" src="https://www2.pic-upload.de/img/36971683/2.png"></br></br>
+<img width="500" alt="" src="https://www2.pic-upload.de/img/36971682/1.png">&nbsp;&nbsp;&nbsp;&nbsp;<img width="500" alt="" src="https://www2.pic-upload.de/img/36971683/2.png"></br></br>
 
 
 ## Nachstellung einer Live-Demonstration der Anwendung in Form von Screenshots
