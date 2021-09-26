@@ -24,21 +24,22 @@ Die Anwendung handelt es sich um eine Responsive Website, basierend auf der Bild
 <img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Responsive.jpg"></br></br>
 
 
-## Nachstellung einer Live-Demonstration der Anwendung in Form von Screenshots
+## Organisation
+## Projektplan
+## Sitemap
+## Startseite
 
-In dieser Live-Demo wird der Client dargestellt und wie der Benutzer mit diesem interagieren kann. Zunächst wurde die Navigationsbar dargestellt. Zu dem wurden mehrere Bilder von Wildbienen nebeneinander hinzugefugt, um das Auge mehr anzusprechen. Dabei wurde das Ziel der Webseite, daruber platziert. Darunter ist ein Vorschlag für das Aussäen einer Pflanze (in diesem Fall der Thymian) zu sehen. Dieses wurde mit zwei Bildern ausgestaltet, die einen Hyperlink zu der Pflanze beinhalten. Die Texte neben den Bildern wurden verkurzt, damit es zu keiner Flut von Informationen kommt und diese tatsächlich durchgelesen werden
-können.
+Zunächst wurde die Navigationsbar dargestellt. Die Navigationsbar wurde mit Hilfe vordefinierter Klassen in Bootstrap-Dokumenten komplett und voll responsive für alle Geräte erstellt. Links das Logo und rechts die Seitentitel wurden platziert.  mit Bewegung des Maus über den Seitentitel, ändert sich die Farbe des Seitentitels in Orange, um unsere Platzierung auf der Seite besser erkennen zu können, sowie die in der Menüleiste verwendeten Icons zeigen gut ihre Übereinstimmung mit den Seitentiteln.
 
-<img width="1000" alt="Startseite" src="https://www2.pic-upload.de/img/36969614/1.png"> </br>
+Zu dem wurden mehrere Bilder von Wildbienen nebeneinander mit einer Carousel (Das Karussell ist eine Diashow zum Durchlaufen einer Reihe von Inhalten, die mit CSS-3D-Transformationen und etwas JavaScript erstellt wurde. Es funktioniert mit einer Reihe von Bildern, Text oder benutzerdefiniertem Markup. Es umfasst auch Unterstützung für vorherige/nächste Steuerelemente und Anzeigen) hinzugefügt, um das Auge mehr anzusprechen. Dabei wurde das Ziel der Webseite, darüber platziert.
 
-Hier wurde eine weiteres Element ”Bienenwissen“ hinzugefügt. Dort sind umfangreiche und bedeutende Informationen über Bienen vorhanden. Folgende Themen sind aufzufinden:
+Darunter ist ein Vorschlag für das Aussäen einer Pflanze (in diesem Fall der Thymian) zu sehen. Dieses wurde mit zwei Bildern ausgestaltet, die einen Hyperlink zu der Pflanze beinhalten. Die Texte neben den Bildern wurden verkürzt, damit es zu keiner Flut von Informationen kommt und diese tatsächlich durchgelesen werden können.
 
-*
-*
-*
-*
-*
-*
+Der Footer der Seite wurde auch in Farbe und Stil komplett in Übereinstimmung mit der Navigationsbar mit dem Logo am unteren Rand der Seite platziert.
 
-<img width="1000" alt="Bienenwissen" src="https://www2.pic-upload.de/img/36969656/Projektl-III.jpg"> </br>
+<img width="1000" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Startseite.jpg"> </br>
+
+## Bienenwissen
+
+
 
