@@ -43,11 +43,11 @@ Der Footer der Seite wurde auch in Farbe und Stil komplett in Übereinstimmung m
 
 Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden alle Themen mit verschiedenen Bildern unterstützt. Außerdem sind Links zu externen Seiten hinzugefügt worden, um mehr Wissen aneignen zu können oder dieses zu vertiefen. Dort sind umfangreiche und bedeutende Informationen über Bienen vorhanden. Folgende Themen sind aufzufinden:
 
-* __Schutz der Bienen__. Wie ersichtlich ist, wurde hier die Bedeutung des Erhalts der Biodiversität und die Rolle der Wildbienen für die Artenvielfalt und Biodiversität betont. Für weitere Informationen wurde auch einen Link zur Website des Bundesministerium für Ernährung und Landwirschaft platziert, über die diesbezüglich weitere Informationen eingeholt werden kann.
+* __Schutz der Bienen.__ Wie ersichtlich ist, wurde hier die Bedeutung des Erhalts der Biodiversität und die Rolle der Wildbienen für die Artenvielfalt und Biodiversität betont. Für weitere Informationen wurde auch einen Link zur Website des Bundesministerium für Ernährung und Landwirschaft platziert, über die diesbezüglich weitere Informationen eingeholt werden kann.
 
 <img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/bienenwissen.PNG"> </br>
     
-* __Bedrohung__. Hier ist eine kurze Beschreibung der Faktoren, die Bienen bedrohen.  Unter dieser Beschreibung befindet sich auch ein Link zu dieser Erklärung.
+* __Bedrohung.__ Hier ist eine kurze Beschreibung der Faktoren, die Bienen bedrohen.  Unter dieser Beschreibung befindet sich auch ein Link zu dieser Erklärung.
 
 <img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Bedrohung.jpg"> </br>
 
@@ -55,11 +55,11 @@ Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden al
 
 <img width="700" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Hilf%20mit.png"> </br>
 
-* __Faszination Wildbienen__. Hier sind fesselnde Informationen über Wildbienen, welches u. a. über die Lebensweisen der Bienen erklärt.   
+* __Faszination Wildbienen.__ Hier sind fesselnde Informationen über Wildbienen, welches u. a. über die Lebensweisen der Bienen erklärt.   
 
 <img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Faszination%20Wildbienen.jpg"> </br>
 
-* __Erstaunliche Fakten über Bienen__. Hier wurde verschiedene (insgesamt 10) Fakten über Bienen aufgelistet.
+* __Erstaunliche Fakten über Bienen.__ Hier wurde verschiedene (insgesamt 10) Fakten über Bienen aufgelistet.
 
 <img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
 
