@@ -37,7 +37,7 @@ Darunter ist ein Vorschlag für das Aussäen einer Pflanze (in diesem Fall der T
 
 Der Footer der Seite wurde auch in Farbe und Stil komplett in Übereinstimmung mit der Navigationsbar mit dem Logo am unteren Rand der Seite platziert.
 
-<img width="700" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Startseite.jpg"> </br>
+<img width="500" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Startseite.jpg"> </br>
 
 ## Bienenwissen
 
@@ -45,23 +45,23 @@ Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden al
 
 * __Schutz der Bienen.__ Wie ersichtlich ist, wurde hier die Bedeutung des Erhalts der Biodiversität und die Rolle der Wildbienen für die Artenvielfalt und Biodiversität betont. Für weitere Informationen wurde auch einen Link zur Website des Bundesministerium für Ernährung und Landwirschaft platziert, über die diesbezüglich weitere Informationen eingeholt werden kann.
 
-<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/bienenwissen.PNG"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/bienenwissen.PNG"> </br>
     
 * __Bedrohung.__ Hier ist eine kurze Beschreibung der Faktoren, die Bienen bedrohen.  Unter dieser Beschreibung befindet sich auch ein Link zu dieser Erklärung.
 
-<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Bedrohung.jpg"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Bedrohung.jpg"> </br>
 
 * __Hilf mit!__ Hier ist ersichtlich, dass die Darstellung der Informationen einem Grid ähneln. Grund hierfür ist es gewesen, die Hilfsmöglichkeiten möglichst kompakt darzustellen.
 
-<img width="700" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Hilf%20mit.png"> </br>
+<img width="500" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Hilf%20mit.png"> </br>
 
 * __Faszination Wildbienen.__ Hier sind fesselnde Informationen über Wildbienen, welches u. a. über die Lebensweisen der Bienen erklärt.   
 
-<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Faszination%20Wildbienen.jpg"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Faszination%20Wildbienen.jpg"> </br>
 
 * __Erstaunliche Fakten über Bienen.__ Hier wurde verschiedene (insgesamt 10) Fakten über Bienen aufgelistet.
 
-<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
 
 ## Pflanzenkatalog
 
@@ -69,7 +69,7 @@ Das nächste implementierte Element in der Navigationsbar ist das ” Pflanzenka
 
 Neben den Namen sind der jeweiligen Pflanze Bookmark-Icons zu sehen, um es in die Merkliste hinzufügen zu können. Dies kann jedoch nur passieren, wenn man angemeldet ist. Außerdem können Nutzer nun sehen, wie die Bewertung zu dieser Pflanze ist. Dabei kann gesehen werden wie viele Bewertungen gemacht worden sind und wie viele Sterne es im Durchschnitt hat. Ein Stern bedeutet, dass diese Pflanze eventuell nicht ästhenisch genug ist oder viel Pflege braucht und daher eher schwierig ist handzuhaben. Umso mehr Sterne eine Pflanze hat, desto besser. Die Bewertungsgrunde können später detaillierter eingesehen werden. Unter den Sternen ist ein Link eingebaut, um Pflanzen selber bewerten zu Können. Auch hierfür muss der Nutzer sich vorerst anmelden.
 
-<img width="700" alt="Pflanzenkatalog" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
+<img width="500" alt="Pflanzenkatalog" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
 
 ## Pflanze
 ### Beschreibung, Steckbrief und Kommentare
@@ -80,7 +80,7 @@ Hier werden die gemerkte(n) Pflanze(n) in ” Merkliste“ aufgelistet. Wie bere
 
 Hier wird hinzugefügt, Wenn sich der Nutzer anmeldet und die gewünschten Pflanzen auswählt, ändert sich die Menuleiste und ein Element namens Merkliste wird der Menüleiste hinzugefügt.
 
-<img width="700" alt="Merkliste" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Merkliste.jpg"> </br>
+<img width="500" alt="Merkliste" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Merkliste.jpg"> </br>
 
 
 ## Registieren
@@ -89,7 +89,7 @@ Um sich anzumelden, muss sich der Nutzer zunächst im System registrieren. Aus d
 
 Wenn der Nutzer  bereits im System registriert ist, kann er auf das Anmelden unterhalb des Registrierungsbuttons klicken und das System anzumelden.
 
-<img width="700" alt="Regiestieren" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/register.PNG"> </br>
+<img width="500" alt="Regiestieren" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/register.PNG"> </br>
 
 
 ## Anmelden und Abmelden
@@ -100,7 +100,7 @@ Wenn der Nutzer sein Passwort vergessen hat, kann er sein Passwort zurücksetzen
 
 Nach einem erfolgreichen Login wird der Nutzer auf die Profilseite weitergeleitet, auf welcher es dem Nutzer möglich ist, sich zu bearbeiten. 
 
-<img width="700" alt="Anmelden und Abmelden" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/login.PNG"> </br>
+<img width="500" alt="Anmelden und Abmelden" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/login.PNG"> </br>
 
 ## Profil
 
