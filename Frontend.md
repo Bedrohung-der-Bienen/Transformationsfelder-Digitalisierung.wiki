@@ -63,6 +63,14 @@ Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden al
 
 <img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
 
+## Pflanzenkatalog
+## Merkliste
+## Registieren
+## Anmelden und Abmelden
+## Profil
+
+
+
 
 
 
