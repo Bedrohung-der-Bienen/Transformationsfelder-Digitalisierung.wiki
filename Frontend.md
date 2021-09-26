@@ -64,6 +64,13 @@ Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden al
 <img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
 
 ## Pflanzenkatalog
+
+Das nächste implementierte Element in der Navigationsbar ist das ” Pflanzenkatalog“. Die Suchleiste für Pflanzen wurde direkt über dem Filter und breiter implementiert, damit es nicht übersehen wird. Der Filterbereich ist in 5 Schaltflächen unterteilt.  4 Schaltflächen beziehen sich auf die Jahreszeiten und 1 Schaltfläche bezieht sich auf die Filter zurücksetzen.  Mit Anklicken auf die gewünschte Jahreszeit ist die Pflanzen dieser Jahreszeit, in denen die Monate, die angebaut werden können, die Art und Methode der Bepflanzung, die benötigte Licht- und Sonnenmenge sowie die Menge der Bewässerung eingesehen werden können. Durch Klicken auf die Schaltfläche Filter zurücksetzen werden die gefilterten Elemente zurückgesetzt.
+
+Neben den Namen sind der jeweiligen Pflanze Bookmark-Icons zu sehen, um es in die Merkliste hinzufügen zu können. Dies kann jedoch nur passieren, wenn man angemeldet ist. Außerdem können Nutzer nun sehen, wie die Bewertung zu dieser Pflanze ist. Dabei kann gesehen werden wie viele Bewertungen gemacht worden sind und wie viele Sterne es im Durchschnitt hat. Ein Stern bedeutet, dass diese Pflanze eventuell nicht ästhenisch genug ist oder viel Pflege braucht und daher eher schwierig ist handzuhaben. Umso mehr Sterne eine Pflanze hat, desto besser. Die Bewertungsgrunde können später detaillierter eingesehen werden. Unter den Sternen ist ein Link eingebaut, um Pflanzen selber bewerten zu Können. Auch hierfür muss der Nutzer sich vorerst anmelden.
+
+<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
+
 ## Merkliste
 ## Registieren
 ## Anmelden und Abmelden
