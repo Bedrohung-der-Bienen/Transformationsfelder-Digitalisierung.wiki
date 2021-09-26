@@ -69,12 +69,38 @@ Das nächste implementierte Element in der Navigationsbar ist das ” Pflanzenka
 
 Neben den Namen sind der jeweiligen Pflanze Bookmark-Icons zu sehen, um es in die Merkliste hinzufügen zu können. Dies kann jedoch nur passieren, wenn man angemeldet ist. Außerdem können Nutzer nun sehen, wie die Bewertung zu dieser Pflanze ist. Dabei kann gesehen werden wie viele Bewertungen gemacht worden sind und wie viele Sterne es im Durchschnitt hat. Ein Stern bedeutet, dass diese Pflanze eventuell nicht ästhenisch genug ist oder viel Pflege braucht und daher eher schwierig ist handzuhaben. Umso mehr Sterne eine Pflanze hat, desto besser. Die Bewertungsgrunde können später detaillierter eingesehen werden. Unter den Sternen ist ein Link eingebaut, um Pflanzen selber bewerten zu Können. Auch hierfür muss der Nutzer sich vorerst anmelden.
 
-<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
+<img width="700" alt="Pflanzenkatalog" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
 
 ## Pflanze
+
 ## Merkliste
+
+Hier werden die gemerkte(n) Pflanze(n) in ” Merkliste“ aufgelistet. Wie bereits erwähnt, durch Anklicken auf das Bookmark-Icon der gemerkte Pflanze oder Pflanzen wird das Bookmark-Icon(s) kräftig(Farbe) gespeichert und in der Merkliste aufgelistet.
+
+Hier wird hinzugefügt, Wenn sich der Nutzer anmeldet und die gewünschten Pflanzen auswählt, ändert sich die Menuleiste und ein Element namens Merkliste wird der Menüleiste hinzugefügt.
+
+<img width="700" alt="Merkliste" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Merkliste.jpg"> </br>
+
+
 ## Registieren
+
+Um sich anzumelden, muss sich der Nutzer zunächst im System registrieren. Aus diesem Grund wurde das Registierungselement implementiert, in dem der Nutzer seine Daten wie: Vorname, Nachname, Benutzername, E-Mail-Adresse und ein Passwort in das System eingeben muss und schließlich auf die Schaltfläche Registrieren klicken.  Auf diese Weise erhält er nach Eingabe der korrekten persönlichen Daten eine Success-Meldung, dass er im System registriert ist.
+
+Wenn der Nutzer  bereits im System registriert ist, kann er auf das Anmelden unterhalb des Registrierungsbuttons klicken und das System anzumelden.
+
+<img width="700" alt="Regiestieren" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/register.PNG"> </br>
+
+
 ## Anmelden und Abmelden
+
+Hier wurde einen Login-Screen, in welchem der Nutzer sich mittels  E-Mail-Adresse und Passwort einloggen kann implementiert. Darüber hinaus wurde ein Checkbox unterhalb des Passwort platziert, das aktiviert werden kann, um im System angemeldet zu bleiben. 
+
+Wenn der Nutzer sein Passwort vergessen hat, kann er sein Passwort zurücksetzen, indem er auf die „Passwort  vergessen?“ klickt. Hier ist zu beachten, dass „Passwort  vergessen?“ aufgrund von MVP in der User Story-Map nicht implementiert wurde.
+
+Nach einem erfolgreichen Login wird der Nutzer auf die Profilseite weitergeleitet, auf welcher es dem Nutzer möglich ist, sich zu bearbeiten. 
+
+<img width="700" alt="Anmelden und Abmelden" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/login.PNG"> </br>
+
 ## Profil
 
 
