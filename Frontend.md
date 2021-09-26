@@ -71,6 +71,7 @@ Neben den Namen sind der jeweiligen Pflanze Bookmark-Icons zu sehen, um es in di
 
 <img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
 
+## Pflanze
 ## Merkliste
 ## Registieren
 ## Anmelden und Abmelden
