@@ -37,7 +37,7 @@ Darunter ist ein Vorschlag für das Aussäen einer Pflanze (in diesem Fall der T
 
 Der Footer der Seite wurde auch in Farbe und Stil komplett in Übereinstimmung mit der Navigationsbar mit dem Logo am unteren Rand der Seite platziert.
 
-<img width="1000" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Startseite.jpg"> </br>
+<img width="700" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Startseite.jpg"> </br>
 
 ## Bienenwissen
 
@@ -45,23 +45,23 @@ Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden al
 
 * Schutz der Bienen. Wie ersichtlich ist, wurde hier die Bedeutung des Erhalts der Biodiversität und die Rolle der Wildbienen für die Artenvielfalt und Biodiversität betont. Für weitere Informationen wurde auch einen Link zur Website des Bundesministerium für Ernährung und Landwirschaft platziert, über die diesbezüglich weitere Informationen eingeholt werden kann.
 
-<img width="1000" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/bienenwissen.PNG"> </br>
+<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/bienenwissen.PNG"> </br>
     
 * Bedrohung. Hier ist eine kurze Beschreibung der Faktoren, die Bienen bedrohen.  Unter dieser Beschreibung befindet sich auch ein Link zu dieser Erklärung.
 
-<img width="1000" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Bedrohung.jpg"> </br>
+<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Bedrohung.jpg"> </br>
 
 * Hilf mit! Hier ist ersichtlich, dass die Darstellung der Informationen einem Grid ähneln. Grund hierfür ist es gewesen, die Hilfsmöglichkeiten möglichst kompakt darzustellen.
 
-<img width="1000" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Hilf%20mit.png"> </br>
+<img width="700" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Hilf%20mit.png"> </br>
 
 * Faszination Wildbienen. Hier sind fesselnde Informationen über Wildbienen, welches u. a. über die Lebensweisen der Bienen erklärt.   
 
-<img width="1000" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Faszination%20Wildbienen.jpg"> </br>
+<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Faszination%20Wildbienen.jpg"> </br>
 
 * Erstaunliche Fakten über Bienen. Hier wurde verschiedene (insgesamt 10) Fakten über Bienen aufgelistet.
 
-<img width="1000" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
+<img width="700" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
 
 
 
