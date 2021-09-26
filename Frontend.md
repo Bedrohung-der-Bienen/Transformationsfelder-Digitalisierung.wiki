@@ -15,11 +15,13 @@ Aus diesem Grund werden den Nutzer innerhalb der unterschiedlichen Prozesse Erro
 
 **Beispiele:** </br>
 
-In der gesamten Anwendung wird darauf geachtet, dass Wörter, Phrasen und Begriffe aus dem Sprachgebrauch der Nutzer verwendet werden.</br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fehler-Medung.png"></br></br>
 
-**Beispiel:**</br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Success-%20registieren.png"></br></br>
 
-<img width="500" alt="" src="https://www2.pic-upload.de/img/36971682/1.png">&nbsp;&nbsp;&nbsp;&nbsp;<img width="500" alt="" src="https://www2.pic-upload.de/img/36971683/2.png"></br></br>
+Die Anwendung handelt es sich um eine Responsive Website, basierend auf der Bildschirmauflösung des genutzten Endgeräts, benutzerfreundlich angezeigt werden. Das Layout der Anwendung wurde dabei so flexibel gestaltet, dass es auf Computern, Tablets und Smartphones eine gleichbleibende Benutzerfreundlichkeit bietet und die Inhalte vom Nutzer schnell und barrierearm aufgenommen werden können.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Responsive.jpg"></br></br>
 
 
 ## Nachstellung einer Live-Demonstration der Anwendung in Form von Screenshots
