@@ -1,9 +1,7 @@
-Hier kommt:
-MVP (User story map) evtl bild einfügen
+Die User Story Map veranschaulicht die Einzelschritte des Systems. Somit sollen die Lücken entdeckt und gegebenenfalls geschlossen werden. Zudem wurde in dem User Story Map das Minimal Viable Product (MVP) dargestellt. Diese soll die Bereiche darstellen, welche zwingend existieren müssen. Des Weiteren wurde das User Story Map in der ersten Phase (Vision und Konzept) erweitert, da durch die User Tests neue Ideen entwickelt wurden. Dazu gehört, dass es eine Funktion geben sollte, indem eine Pflanze bewertet werden kann. Jedoch wurde diese Funktion nicht ausführlich durchdacht und ausgearbeitet. Darüber hinaus wurden wir als Team in der Endpräsentation darauf aufmerksam gemacht, dass die Kriterien für die Bewertung nicht festgelegt wurden. Sprich nach welchen Kriterien sollte eigentlich eine Pflanze bewertet werden oder was sollte bewertet werden.Aus diesem Grund wurde diese Funktion nicht implementiert, da dies noch nicht geplant wurde.<br>
 
-Worauf haben wir uns fokussiert? etc pp.
+Es wurden auch Funktionen implementiert, welche sich über dem MVP heraus befinden. Diese Funktionen sind beispielsweise die Filterung nach Jahreszeiten, Aufruf eines Steckbriefs zu einer Pflanze oder die Speicherung der Anmeldedaten. Die User Story Map kann über https://miro.com/app/board/o9J_kgtkRCU=/ aufgerufen werden.<br>
 
-Wo erkennt man das im Bild? Darauf eingehen
-zb Aussaatskalender kommt nicht
+Die Funktion wie der wetterbedingte Vorschlag auf der Startseite sowie das Aussaatkalendar sind nicht Teil des MVPs gewesen und wurden daher nicht implementiert.
 
-Was wir nicht gemacht haben: Bewertung rausgenommen, weil es aus EINEM User Testing resultierte. Außerdem waren keine Kriterien vorhanden woran wir bewerten würden. Beispiel erstellen: long term Goal mäßig welche Kriterien können aufgestellt werden.
+Beispiel erstellen: long term Goal mäßig welche Kriterien können aufgestellt werden.
