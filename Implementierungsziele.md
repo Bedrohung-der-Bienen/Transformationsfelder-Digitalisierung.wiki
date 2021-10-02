@@ -4,4 +4,4 @@ Es wurden auch Funktionen implementiert, welche sich über dem MVP heraus befind
 
 Die Funktion wie der wetterbedingte Vorschlag auf der Startseite sowie das Aussaatkalendar sind nicht Teil des MVPs gewesen und wurden daher nicht implementiert.
 
-Beispiel erstellen: long term Goal mäßig welche Kriterien können aufgestellt werden.
+<!--- Beispiel erstellen: long term Goal mäßig welche Kriterien können aufgestellt werden. --->
