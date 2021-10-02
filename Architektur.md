@@ -3,3 +3,6 @@ Infolgedessen wurde für das backend die serverseitige Scriptsprache PHP verwend
 Die Überprüfung auf Vollständigkeit von Webformularen wird anhand der Scriptsprache JavaScript durchgeführt. Des Weiteren wird für das frondend das Framework Bootstrap und somit auch HTML und CSS eingesetzt.
 Die Abbildung soll die Systemarchitektur noch einmal veranschaulichen.
 
+![systemarchitektur](https://user-images.githubusercontent.com/32902599/135730326-5012f95d-2bd3-47c2-92e6-f8614bf15372.PNG)
+
+
