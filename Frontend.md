@@ -84,7 +84,24 @@ Neben den Namen sind der jeweiligen Pflanze Bookmark-Icons zu sehen, um es in di
 <img width="500" alt="Pflanzenkatalog" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
 
 ## Pflanze
+Über den Pflanzenkatalog gelangt man nun zu einer bestimmten Pflanze. Dort können verschiedene Informationen über die jeweilige Pflanze eingesehen werden. Falls wieder zum Pflanzenkatalog gewechselt werden will, gibt es einen \enquote{Zurück}-Icon der benutzt werden kann. Auch hier ist neben dem Namen der Pflanze ein Bookmark-Icon zu sehen, um es bei Wunsch in die Merkliste einfügen zu können. Außerdem ist immer rechts vom Namen ein kleines dazugehöriges Bild enthalten.  Darunter ist eine kleine Navigationsbar mit jeweils drei Elementen zu finden, die dazu dient, die verschiedenen Inhalte voneinander zu trennen, um einen Überblick zu schaffen. Es handelt sich dabei, um die Beschreibung, den Steckbrief und die Kommentare.
+
+<img width="500" alt="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzeoben.png"> </br>
+
+Dabei ist die Beschreibung automatisch das aktive Element, wenn die Pflanze geöffnet wird.
+
 ### Beschreibung, Steckbrief und Kommentare
+Bei der Beschreibung ist zunächst ein Karousell zu sehen, in dem Maximal drei Bilder der jeweiligen Pflanze nacheinander angeschaut werden können. Das erfolgt entweder automatisch oder durch die Pfeile rechts und links kann dieses auch manuell bedient werden. Unter dessen ist eine Beschreibung zur Pflanze zu finden die u.a. auch eine Anleitung beinhaltet, wie die Pflanze zu säen ist. Außerdem eine Erklärung, was bei der Pflege zu beachten ist.
+
+<img width="500" alt="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzebeschreibung.png"> </br>
+
+Wenn zum Steckbrief gelangt wird, sind alle Informationen nochmals kurz und bündig aufgelistet. Dadurch können schnell und sicher die relevanten Informationen durchgelesen werden.
+
+<img width="500" alt="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzesteckbrief.png"> </br>
+
+Als nächstes kann zu den Kommentaren gelangt werden, um zu lesen, was andere Benutzer über die Pflanze denken. Dabei kann gesehen werden welcher Benutzer, wann und was kommentiert hat. Falls man selbst etwas zu kommentieren hat, gibt es einen Eingabefeld, welches auch durch zwei diagonale Linien unten rechts zu vergrößern ist. Durch den Button \enquote{Kommentieren} kann der Kommentar veröffentlicht werden. Falls kein eigenes Profilbild hochgeladen wurde, gibt es für diesen einen Platzhalter-Bild.
+
+<img width="500" alt="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzekommi.PNG"> </br>
 
 ## Merkliste
 
