@@ -77,9 +77,9 @@ Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden al
 
 ## Pflanzenkatalog
 
-Das nächste implementierte Element in der Navigationsbar ist das ” Pflanzenkatalog“. Die Suchleiste für Pflanzen wurde direkt über dem Filter und breiter implementiert, damit es nicht übersehen wird. Der Filterbereich ist in 5 Schaltflächen unterteilt.  4 Schaltflächen beziehen sich auf die Jahreszeiten und 1 Schaltfläche bezieht sich auf die Filter zurücksetzen.  Mit Anklicken auf die gewünschte Jahreszeit ist die Pflanzen dieser Jahreszeit, in denen die Monate, die angebaut werden können, die Art und Methode der Bepflanzung, die benötigte Licht- und Sonnenmenge sowie die Menge der Bewässerung eingesehen werden können. Durch Klicken auf die Schaltfläche Filter zurücksetzen werden die gefilterten Elemente zurückgesetzt.
+Das nächste implementierte Element in der Navigationsbar ist das Pflanzenkatalog. Die Suchleiste für Pflanzen wurde direkt über dem Filter und breiter implementiert, damit es nicht übersehen wird. Der Filterbereich ist in fünf Schaltflächen unterteilt.  Vier Schaltflächen beziehen sich auf die Jahreszeiten und eine Schaltfläche bezieht sich auf Filter zurücksetzen. Mit Anklicken auf die gewünschte Jahreszeit werden die Pflanzen dieser Jahreszeit angezeigt. Auf den jeweiligen Cards einer Pflanze sind Icons zu sehen, welche die Monate darstellt, wann die Pflanze angebaut werden kann, die Art und Methode der Bepflanzung, die benötigte Licht- und Sonnenmenge sowie die Menge der Bewässerung. Durch Klicken auf die Schaltfläche Filter zurücksetzen werden die gefilterten Elemente zurückgesetzt.
 
-Neben den Namen sind der jeweiligen Pflanze Bookmark-Icons zu sehen, um es in die Merkliste hinzufügen zu können. Dies kann jedoch nur passieren, wenn man angemeldet ist. Außerdem können Nutzer nun sehen, wie die Bewertung zu dieser Pflanze ist. Dabei kann gesehen werden wie viele Bewertungen gemacht worden sind und wie viele Sterne es im Durchschnitt hat. Ein Stern bedeutet, dass diese Pflanze eventuell nicht ästhenisch genug ist oder viel Pflege braucht und daher eher schwierig ist handzuhaben. Umso mehr Sterne eine Pflanze hat, desto besser. Die Bewertungsgrunde können später detaillierter eingesehen werden. Unter den Sternen ist ein Link eingebaut, um Pflanzen selber bewerten zu Können. Auch hierfür muss der Nutzer sich vorerst anmelden.
+Neben den Namen der jeweiligen Pflanze sind Bookmark-Icons zu sehen, um es in die Merkliste hinzufügen zu können. Dies kann jedoch nur passieren, wenn man angemeldet ist. Außerdem können Benutzer nun sehen, wie die Bewertung zu dieser Pflanze ist. Dabei kann gesehen werden wie viele Bewertungen gemacht worden sind und wie viele Sterne es im Durchschnitt hat. Dieses ist nur provisorisch vorhanden und hat (noch) keine Funktionalität.
 
 <img width="500" alt="Pflanzenkatalog" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
 
@@ -105,29 +105,29 @@ Als nächstes kann zu den Kommentaren gelangt werden, um zu lesen, was andere Be
 
 ## Merkliste
 
-Hier werden die gemerkte(n) Pflanze(n) in ” Merkliste“ aufgelistet. Wie bereits erwähnt, durch Anklicken auf das Bookmark-Icon der gemerkte Pflanze oder Pflanzen wird das Bookmark-Icon(s) kräftig(Farbe) gespeichert und in der Merkliste aufgelistet.
+Hier werden die gemerkte(n) Pflanze(n) in der Merkliste aufgelistet. Wie bereits erwähnt, durch das Anklicken auf den Bookmark-Icon, wird dieses schwarz gefärbt. Dies symbolisiert, dass es letztlich gespeichert wurde.
 
-Hier wird hinzugefügt, Wenn sich der Nutzer anmeldet und die gewünschten Pflanzen auswählt, ändert sich die Menuleiste und ein Element namens Merkliste wird der Menüleiste hinzugefügt.
+Das Hinzufügen geschieht nur, wenn sich der Benutzer angemeldet hat. Ist dies geschehen, ändert sich die Menüleiste und ein Element namens \enquote{Merkliste} erscheint darin.
 
 <img width="500" alt="Merkliste" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Merkliste.jpg"> </br>
 
 
 ## Registieren
 
-Um sich anzumelden, muss sich der Nutzer zunächst im System registrieren. Aus diesem Grund wurde das Registierungselement implementiert, in dem der Nutzer seine Daten wie: Vorname, Nachname, Benutzername, E-Mail-Adresse und ein Passwort in das System eingeben muss und schließlich auf die Schaltfläche Registrieren klicken.  Auf diese Weise erhält er nach Eingabe der korrekten persönlichen Daten eine Success-Meldung, dass er im System registriert ist.
+Um sich anmelden zu können, muss der Benutzer sich zunächst im System registrieren. Aus diesem Grund wurde das Registierungselement implementiert, in dem der Benutzer seine Daten, wie: Vorname, Nachname, Benutzername, E-Mail-Adresse und ein Passwort in das System eingeben muss. Schließlich muss dieser auf die Schaltfläche Registrieren klicken.  Auf diese Weise erhält er nach Eingabe der korrekten persönlichen Daten eine Success-Meldung, dass er im System registriert ist.
 
-Wenn der Nutzer  bereits im System registriert ist, kann er auf das Anmelden unterhalb des Registrierungsbuttons klicken und das System anzumelden.
+Wenn der Benutzer  bereits im System registriert ist, kann er auf das Anmelden unterhalb des Registrierungsbuttons klicken, um sich letztendlich anzumelden.
 
 <img width="500" alt="Regiestieren" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/register.PNG"> </br>
 
 
 ## Anmelden und Abmelden
 
-Hier wurde einen Login-Screen, in welchem der Nutzer sich mittels  E-Mail-Adresse und Passwort einloggen kann implementiert. Darüber hinaus wurde ein Checkbox unterhalb des Passwort platziert, das aktiviert werden kann, um im System angemeldet zu bleiben. 
+Hier wurde ein Login-Screen implementiert, in welchem der Benutzer sich mittels E-Mail-Adresse und Passwort einloggen kann. Darüber hinaus wurde eine Checkbox unterhalb des Passworts platziert, das aktiviert werden kann, um im System angemeldet zu bleiben.
 
-Wenn der Nutzer sein Passwort vergessen hat, kann er sein Passwort zurücksetzen, indem er auf die „Passwort  vergessen?“ klickt. Hier ist zu beachten, dass „Passwort  vergessen?“ aufgrund von MVP in der User Story-Map nicht implementiert wurde.
+Wenn der Benutzer sein Passwort vergessen hat, kann er sein Passwort zurücksetzen, indem er auf Passwort  vergessen? klickt.
 
-Nach einem erfolgreichen Login wird der Nutzer auf die Profilseite weitergeleitet, auf welcher es dem Nutzer möglich ist, sich zu bearbeiten. 
+Nach einem erfolgreichen Login wird der Benutzer auf die Profilseite weitergeleitet, wo es für den Benutzer möglich wird, dieses zu bearbeiten.
 
 <img width="500" alt="Anmelden und Abmelden" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/login.PNG"> </br>
 
