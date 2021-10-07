@@ -1,5 +1,5 @@
-* Evaluation
-* Zuvor erwähnte Probleme verbessern --> daher wird eine Weiterentwicklung durchgeführt
-  * Konzept zur Bewertung erarbeiten und entwickeln
-  * oder automatisierte wetterbedingte Vorschläge für Pflanzen auf der Startseite implementieren
-  * Aussaatkalendar
+Zu Beginn des Projekts wurde das Konzept und der Fokus auf Nahrung bereitstellen, welches aus dem User Journey Map resultierte, revidiert und erweitert. Die Ziele sind deutlich definierter und klarer geworden, sodass die Umsetzung letztlich durchgeführt werden konnte. Zudem kann gesagt werden, dass durch das Projekt 1 {Vision und Konzept} einige Vorbereitungen, wie z. B. die Issues, den Einstieg erleichtert und verschnellert haben. Hier [Hier](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/projects/2) können die aufgelisteten Known Issues eingesehen werden.
+
+Zusätzlich gab es auch Probleme und Herausforderungen im Hinblick auf die Datenbank und Implementierung. Trotz dessen konnten die Ziele für eine erfolgreiche Umsetzung des MVPs erreicht werden. Es wurde eine webbasierte Anwendung erstellt, mit der die zuvor priorisierten Anforderungen erfüllt werden konnten. Ausgeschlossen sind einige Anforderungen wie z. B. Pflanzen bewerten und automatisierte, wetter-bedingte Vorschläge für Pflanzen auf der Startseite gewesen, die aus den vorher angegebenen Gründen nicht umgesetzt werden konnten.
+
+In der Evaluationsphase wird die Entwicklung fortgesetzt, indem für die nicht gelösten Probleme eine Lösung erarbeitet wird. Zudem werden weitere Funktionalitäten, die in den User Story Map und den Anforderungen definiert wurden, implementiert. Zusätzlich kann es möglich sein, verschiedene Evaluationsmethodiken wie Eye-Tracking oder Think Aloud zum Einsatz zu bringen. Jedoch wird dieses in Projekt 3 {Forschung, Evaluation, Assessment, Verwertung} vertieft und erarbeitet.
