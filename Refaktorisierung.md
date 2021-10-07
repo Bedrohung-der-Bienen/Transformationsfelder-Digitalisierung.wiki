@@ -142,17 +142,55 @@ Durch die Veränderungen, welche in dieser Ausarbeitung durchgeführt wurden, wi
 
 ## Auslagerung durch MVC
 
-> "" 
+Das MVC-Konzept wurde als Entwurfsmuster ausgewählt und durchgeführt, um einen Clean Code zu schaffen. Der Grund hierfür ist es gewesen, dass zuvor keine Trennung der Logik, Datenquelle und Visualisierung gegeben hat. Durch das Muster konnten logische Klassen und eine agile Entwicklung geschaffen werden.
 
-> "" 
+### Problemstelle
 
+Bevor die eigentliche Trennung aufgezeigt wird, soll kurz erklärt werden, was genau am Code unerwünscht war.
+In der Navigationsbar gibt es den Reiter Bienenwissen. Dort sind lange Texte enthalten, welche im Quellcode hineinkopiert wurden. Diese haben dafür gesorgt, dass viele redundate Zeilen an Code entstehen. Letztlich hat dies die Lesbarkeit gestört und soll eleganter gelöst werden.
 
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/bspBienenwissen.png"></br></br>
 
-**Beispiele:** </br>
+ Wie vorhin erwähnt, führte dies dazu, dass mehrere Zeilen Code enstanden ist. Nun schaute dies Code-Technisch in der Datei Bienenwissen.php wie folgt aus:
 
-<img width="500" alt="" src=""></br></br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/codetexte.png"></br></br>
 
+Der erste Schritt zum besserem Code ist es gewesen, diese Texte in die Datenbank zu verlagern und von dort zu entnehmen. Dafür wurde in der Datenbank eine weitere Tabelle bienenwissen erzeugt, worin die Inhalte gespeichert wurden. Insgesamt sind es vier verschiedene Texte gewesen.
 
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/dbbienenwissen.png"></br></br>
 
+Danach mussten diese Inhalte aus der Datenbank entnommen und ausgegeben werden. Dafür wurde eine Methode getInhalte() ganz am Anfang der Datei Bienenwissen.php in ein php-Block geschrieben. Darin ist ein SELECT-Befehl vorhanden, welches die Inhalte aus der Datenbank entnimmt. Die inkludierte Datei connection.php stellt eine Verbindung zur DB dar.
 
-## Organisation
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/loesungSchritt1.png"></br></br>
+
+Anschließend wurde die Methode an der gewollten Stelle aufgerufen, mit der jeweiligen ID des gewünschten Textes. Somit wurden mehrere Zeile Code auf eine einzige minimiert.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/loesungSchritt1.1.png"></br></br>
+
+Wie ersichtlich ist der PHP-Code und der HTML-Code (also der Frontend) in einer Datei Bienenwissen.php gemeinsam. Dabei sollte eine andere Komponente (model) die Daten entnehmen und verarbeiten. Diese sollten dann von einer anderen Komponente (view) zugreifbar sein. Im nächsten Kapitel wird dieses Thema behandelt.
+
+### Model View Controller
+
+Im vorherigen Kapitel wurde erkenntlich gemacht, dass keine Trennung aufzufinden ist. Der PHP-Code ist vollkommen in einer Datei mit HTML zusammen zu finden. Um dieses Problem zu lösen, wird ein model und eine view erstellt, welche diese Trennung verwirklichen werden.
+Zunächst wird eine Datei für das model erstellt und nach BienenwissenModel.php benannt. Darin wird eine Klasse erzeugt, welches den Code aus vorletzte Abbildung beinhaltet.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/bwModel.png"></br></br>
+
+Anschließend wird eine Datei für das view erstellt und nach BienenwissenView.php benannt. Dort wird ebenfalls eine Klasse erzeugt, welches einen Konstruktor besitzt. Als Parameter wird ein $model mit dem Typ BienenwissenModel übergeben. Eine weitere Methode showInhalte() wird erstellt, welches einen Rückgabewert liefert, was aus getInhalte() entnommen wird.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/bwView.png"></br></br>
+
+Zusätzlich wurde ein Controller erstellt mit dem Dateinamen BienenwissenController.php. Darin ist derweil nur ein Konstruktor zu sehen, da es nicht für einen Einsatz gebraucht wurde.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/bwController.png"></br></br>
+
+Nun werden die Dateien bei Bienenwissen.php inkludiert. Anschließend werden Objekte erzeugt. Hätte man den Controller gebraucht, würde es ebenfalls so eingefügt werden (diese sind als Kommentar zu sehen).
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/bwInitialisierungen.png"></br></br>
+
+An der gewünschten Stelle wird nun die Methode showInhalte() mit einem bestimmten Parameter aufgerufen. 
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/bwShowInhalte().png"></br></br>
+
+Der alte Code hat keine Trennung zwischen Logik, Datenquelle und Visualisierung aufgewiesen. Daher wurde eine sinvolle Auslagerung gemacht. Der Controller hatte auf der Seite Bienenwissen keine Aufgabe zu erfüllen, dh. es gibt keine Benutzereingaben, und wurde daher nur rein provisorisch betrachtet. Jedoch kann es Eingaben entgegennehmen und bei Bedarf den model aktualisieren.
+
