@@ -81,6 +81,66 @@ Durch die Funktion data können die Datensätze des angemeldeten Benutzers aus d
 
 Es wurde ein Entwurfsmuster in dem Präskriptiven-Zustand eingebaut. Das Singleton hat drei Methoden, dabei sorgen die Privatisierung des Konstruktors und der Methode Clone lediglich dafür, dass keine Instanz der Klasse erstellt werden kann, ohne über die Methode $getInsance$ zu gehen. Grund für die Verwendung des Entwurfsmusters ist, dass nur eine Instanz der Klasse DB erzeugt werden soll, wie bereits im Abschnitt erläutert wurde. Zudem soll die DB-Klasse nicht geklont werden, denn das geklonte Objekt referenziert nicht im Speicher auf das gleiche Objekt wie die Instanz der DB-Klasse. Sollten beide Objekte verwendet werden und in der Zukunft eins der beiden verändert werden, so wird sich das andere Objekt nicht automatisch ändern, was in dem Quellcode zu Komplikationen führt. Aufgrund dessen, dass ein Entwurfsmuster nur bei objektorientierter Programmierung verwendet werden kann, konnten der Singleton implementiert werden, weil dieser ein Problem in der DB-Klasse gelöst hat.
 
+## Minimierung der Code Duplikate
+
+Bei der Implementierung der Webanwendung wurde an erster Stelle der frontend implementiert und darauffolgend der backend, dabei wurde keine Struktur für die Verzeichnisse festgelegt. 
+Aus diesem Grund wurden identische Codes per Copy & Paste mehrfach bei den erforderlichen Verzeichnissen ergänzt. Dies führte dazu, dass es zu Code Duplikate kam. Code Duplikate entstehen, wenn in einem Programm in diverse Stellen gleichbleibende Code eingesetzt wird.
+Allerdings können Code Duplikate zu längeren Programmen führen oder die Wartbarkeit von Programmcodes erschweren. Des Weiteren kann die Arbeit eines Programmierers bei zukünftigen Überarbeitungen zum Zeitverluste führen. Durch solche Programmierungen (Code Duplikate) wird das Prinzip „Don’t Repeat Yourself! (DRY)“ verletzt und dies wird als „Write Everthing Twice (WET)“ bezeichnet.
+Um derartige Probleme vermeiden zu können, sollten bei der Implementierung Code Duplikate vermieden werden. Dies bezüglich können gleichbleibende Codes ausgelagert werden. Die ausgelagerten Dateien können in erforderlichen Verzeichnissen eingebunden und nachgeladen werden.
+Eingebundene Verzeichnisse eignen sich gut für Elemente wie beispielsweise Navigationsleisten oder Fußzeilen.
+
+So eine Refaktorisierung des Codes ermöglicht, dass Änderungen von wiederholendem Code nicht mehrmals durchgeführt werden müssen. Demzufolge ist es völlig ausreichend, wenn ein ausgelagerter Code einmal modifiziert wird. So finden die Änderungen gleichermaßen bei den eingebundenen Dateien statt. Hierdurch können die Qualitätskriterien der ISO 25010 eingehalten werden. Durch Vermeidung von Duplikaten ist der Code analysierbar, modifizierbar, stabil und prüfbar.
+
+### Header
+
+In diesem Projekt wurde der Header und Footer in den Verzeichnissen wiederkehrend implementiert. Dies führte dazu, dass bei der Entwicklung der Webanwendung Code Duplikate existieren. Aus diesem Grund sollte der Code vom Header und Footer ausgelagert werden, um die Duplikate vermeiden zu können. In dem Header sind die Elemente wie Navigationsleiste, Links und Skripte zu finden. In dem Footer ist der Datenschutz, Impressum und rechtliche Hinweise zu finden. Bei einer nicht Auslagerung von Header und Footer wird der Programmcode unübersichtlich. Das Wichtigste hierbei ist, dass bei Änderungen im Header oder Footer der Code in allen Quelldateien einzeln durchgeführt werden muss. Somit verlängert sich der Erweiterungs- oder Änderungszeit im späteren Zeitpunkte. Aus diesem Grund ist die Auslagerung von Header und Footer von höchster Bedeutung.
+
+Anfänglich wurde eine Datei header.php erstellt, um den duplizierten Code auslagern zu können. Der mehrfach vorkommende Code wurde mit den Links, Skripten und Navigationsleiste in der erstellten Datei eingefügt. Und sieht wie folgt aus:
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/headerOhneVariable.PNG"></br></br>
+
+Allerdings verfügt der Navigationsleiste einen Titel-Tag, damit beschrieben werden kann, worum es in dem URL handelt. Da der duplizierte Code von den Dateien entfernt werden muss, in dem es per Copy \& Paste eingefügt wurde, muss hier für eine Lösung gefunden werden. Dieses Problem wurde gelöst, indem eine Variable definiert und mit der Bezeichnung der Seiteninhalt deklariert wird. Die Variable $seiteninhalt muss bei den Verzeichnissen, indem der Header inkludiert wird, eingefügt werden. Des Weiteren ist in der Abbildung unten der inkludierte Footer zu erkennen. Die untere Abbildung soll die Lösung veranschaulichen.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/aussatkalenderNeu.PNG"></br></br>
+
+Jedoch, da sich der Title-Tag in dem Header befindet, muss dieses per PHP-Code ausgegeben werden. Hierzu wurde in den Title-Tag ein PHP-Code geschrieben. Durch die untere Abbildung soll dies besser verständlich gemacht werden.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/phpCode.PNG"></br></br>
+
+Bei der Wahl der Variable wurden einige Regeln berücksichtigt, da diese überall in Programmierung vorkommen. Die Variablen sollten selbsterklärend, kurz, aussprechbar und unterscheidbar definiert werden. Dadurch kann die Lesbarkeit und Wartbarkeit eines Programms verbessert werden. Die Variable für die Beschreibung des Inhalts wurde aus diesem Grund $seiteninhalt genannt, wie auch von der Benennung entnehmen werden kann, soll der Title-Tag den Inhalt des URLs beschreiben. Durch die Beschreibung des URLs können die Nutzer der Anwendung herleiten, auf welcher Seite die sich befinden und um was sich handelt.
+
+Die Änderungen wurden in den folgenden Verzeichnissen durchgeführt:
+
+* Aussaatkalender.php
+* Bienenwissen.php
+* index.php
+* login.php
+* merkliste.php
+* pflanze.php
+* pflanzenkatalog.php
+* profil.php
+* register.php
+* updateProfil.php
+
+### Verschiedene Sprachen in einer Quelldatei
+
+In Programmierumgebungen können in einer Quelldatei mehrere Sprachen wie zum Beispiel JavaScript, PHP, HTML oder CSS zum Einsatz kommen. Dabei wäre eine ideale Lösung, wenn eine Datei nur aus einer Sprache bestehen könnte. Allerdings muss im größtenteils mehrere Programmiersprachen eingesetzt werden. Dennoch sollte ein Programmierer sich bemühen, in einer Datei so wenig wie möglich verschiedene Sprachen zu verwenden.
+
+In diesem Projekt verfügt der Quelldatei pflanze.php die meisten Codezeilen, da es in der Datei die Sprachen wie HTML, PHP und JavaScript enthalten sind. Dies führt dazu, dass der Code unübersichtlich wird. Infolgedessen soll der JavaScript ausgelagert werden und in eine eigene Datei geschrieben werden. So wird der Programmcode in der Datei pflanze.php übersichtlicher und kann der ausgelagerte Code wiederverwendet werden.
+
+Um den JavaScript auslagern zu können, muss der Code in eine externe JS-Datei eingefügt werden. Um das realisieren zu können, wird in eine Quelldatei namens favoriesiert.js geöffnet. Nun muss das Javascript aus dem pflanze.php kopiert und entfernet werden. Das kopierte JavaScript wird in das JS-Datei eingefügt. Hierbei ist zu beachten, dass die Befehle wie in der Abbildung unten aus der JS-Datei zu entfernen ist.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/javascript.PNG"></br></br>
+
+Wurde der JavaScript ausgelagert, muss dieses in der Datei pflanze.php eingebunden werden. Das kann wie in der Abbildung unten durgeführt werden. Das Skript-Element kann im Body oder Head der Quelldatei geschrieben werden. Der Befehl src=“ “ referenziert auf das JS-Datei, somit muss die ganze Funktion nicht geschrieben werden.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/javascriptEinbinden.PNG"></br></br>
+
+### Vorteile der Veränderungen
+
+Durch die Veränderungen, welche in dieser Ausarbeitung durchgeführt wurden, wird im Allgemeinen die Wartbarkeit eines Programmcodes erhöht. Demzufolge wird der gesamte Programmcode verkürzt. Das führt dazu, dass die Lesbarkeit des Codes steigt. Bei den zukünftigen Revisionen ist der Programmcode übersichtlicher und strukturiert. Eine Strukturierte Programm sorgt dafür, dass weniger Programmierfehler existieren. Somit wird die Arbeit der Programmierer bei den kommenden Veränderungen oder Ergänzungen verkürzt und erleichtert.
+
+## Auslagerung durch MVC
 
 > "" 
 
