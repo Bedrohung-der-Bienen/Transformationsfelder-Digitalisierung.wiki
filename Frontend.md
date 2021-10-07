@@ -132,6 +132,22 @@ Nach einem erfolgreichen Login wird der Benutzer auf die Profilseite weitergelei
 <img width="500" alt="Anmelden und Abmelden" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/login.PNG"> </br>
 
 ## Profil
+Ist die Anmeldung erfolgt, so erscheint in der Navigationsleitse zusätzlich das Element Profil. Dort ist ein Dropdown-Menü integriert, welches zwei Elemente besitzt: Profil und Abmelden.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profildrop.png"> </br>
+
+Wird auf das Profil gedrückt, gelangt man zu seinem eigenen Profil. Dort ist das eigene hochgeladene Profilbild mit seinem Namen als erstes zu erkennen. Darunter kann der Benutzername, die E-Mail und das Passwort gesehen werden. Dabei wird das Passwort aber nur verschlüsselt angezeigt. Will der Benutzer seine Angaben modifizieren, so kann es auf den Bearbeiten-Button drücken.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profilll.png"> </br>
+
+Danach können die Daten geändert und gespeichert werden. Daten wie, der Vor- und Nachname, der Benutzername, sowie das Passwort. Das Ändern der E-Mail ist ausgeschlossen, da dies sowas wie die ID des Benutzers ist. 
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profilbearbeiten.png"> </br>
+
+Entscheidet der Benutzer sich dafür, dass angelegte Konto zu löschen, so kann er dies durch den Konto löschen-Button machen, der anstatt des anderen Buttons Bearbeiten erscheint. Jedoch erscheint erst eine Warnmeldung mithilfe von JavaScript, ob dieses tatsächlich durchgeführt werden soll.
+
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profilloschen.png"> </br>
+
 
 
 
