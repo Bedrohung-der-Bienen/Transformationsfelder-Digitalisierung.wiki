@@ -1,2 +1,2 @@
-Die Dokumentation für Projekt 2 (Entwicklung) ist unter folgendem Link zu finden:
+Die finale Dokumentation für Projekt 2 (Entwicklung) ist unter folgendem Link zu finden:
 [Dokumentation-Projekt 2.pdf](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/5_Dokumentation/Projekt_2___Entwicklung.pdf)
