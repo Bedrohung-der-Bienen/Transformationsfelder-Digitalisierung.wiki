@@ -15,13 +15,13 @@ Aus diesem Grund werden den Nutzer innerhalb der unterschiedlichen Prozesse Erro
 
 **Beispiele:** </br>
 
-<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fehler-Medung.png"></br></br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Fehler-Medung.png"></br></br>
 
-<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Success-%20registieren.png"></br></br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Success-%20registieren.png"></br></br>
 
 Die Anwendung handelt es sich um eine Responsive Website, basierend auf der Bildschirmauflösung des genutzten Endgeräts, benutzerfreundlich angezeigt werden. Das Layout der Anwendung wurde dabei so flexibel gestaltet, dass es auf Computern, Tablets und Smartphones eine gleichbleibende Benutzerfreundlichkeit bietet und die Inhalte vom Nutzer schnell und barrierearm aufgenommen werden können.
 
-<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Responsive.jpg"></br></br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Responsive.jpg"></br></br>
 
 
 ## Organisation
@@ -31,13 +31,13 @@ Bei der Sortierung der Issues wurde darauf geachtet, ob es ein Backburner oder F
 ## Projektplan
 Das Projektplan wurde so erstellt, dass als Erstes eine Revision stattfindet. Darauffolgend wurden die Artefakte einkalkuliert, die bei der Implementierung behilflich sein werden oder notwendig sind. Dazu gehört ein ER-Diagramm oder ein Klassendiagramm für die Anwendung. Des Weiteren wurden die Details berücksichtigt, die für die Implementierung notwendig sind, wie zum Beispiel Datenbank anlegen oder Datenbank mit Inhalten befüllen. Als Nächstes wurde die Implementierung nach Startseite, Bienenwissen, Pflanzenkatalog, Merkliste, Anmeldung und Registrierung und Profil eingegliedert.Somit wurde zur erst die Startseite implementiert, folgend das Bienenwissen und dies wurde nach der Reihenfolge der Punkte durchgeführt. Letztendlich sollte die Dokumentation für das Projekt angefertigt werden und die Präsentationsfolien erstellt werden. In den Meilensteinen wurde ein Treffen mit den Gruppenmitglieder organisiert und das Projekt besprochen und die Teammitglieder wurden untereinander über den aktuellen Stand informiert.
 
-<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Projektplan.PNG"></br></br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Projektplan.PNG"></br></br>
 
 ## Sitemap
 Es wurde eine Sitemap erstellt, indem die hierarchische Struktur der Webanwendung dargestellt wird. Dadurch soll eine Übersicht über die Beziehungen der Dateien wiedergegeben werden. 
 In der Sitemap wurde die Navigationsbar in einem Kästchen dargestellt. Diese enthält die Dateien wie „index.php“, „Bienenwissen.php“, „Pflanzenkatalog.php“, „pflanze.php“, „Aussaatkalender.php“ und „login.php“. Des Weiteren wird die Navigationsbar bei einer Anmeldung um „Merkliste.php“ erweitert. Das bedeutet, die Merkliste erscheint nur dann in der Navigationsbar, wenn eine Anmeldung oder Registrierung erfolgt. Somit können nur angemeldete Benutzer eine Pflanze in die Merkliste einfügen. Eine Pflanze kann von der Pflanzenkatalog oder nach der Ansicht einer Pflanze gemerkt werden. Jedoch um eine Pflanze von der Merkliste entfernen zu können, muss der Benutzer die Merkliste öffnen und die Pflanze entfernen. Hat sich ein Benutzer angemeldet, kann das Profil aufrufen werden. Folglich kann ein Profil bearbeitet oder gelöscht werden. Die Abmeldung kann jederzeit von der Navigationsbar durchgeführt werden.
 
-<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/sidemap.PNG"></br></br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/sidemap.PNG"></br></br>
 
 ## Startseite
 
@@ -49,7 +49,7 @@ Darunter ist ein Vorschlag für das Aussäen einer Pflanze (in diesem Fall der T
 
 Der Footer der Seite wurde auch in Farbe und Stil komplett in Übereinstimmung mit der Navigationsbar mit dem Logo am unteren Rand der Seite platziert.
 
-<img width="500" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Startseite.jpg"> </br>
+<img width="500" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Startseite.jpg"> </br>
 
 ## Bienenwissen
 
@@ -57,23 +57,23 @@ Hier wurde eine weiteres Element ” Bienenwissen“ implementiert und wurden al
 
 * __Schutz der Bienen.__ Wie ersichtlich ist, wurde hier die Bedeutung des Erhalts der Biodiversität und die Rolle der Wildbienen für die Artenvielfalt und Biodiversität betont. Für weitere Informationen wurde auch einen Link zur Website des Bundesministerium für Ernährung und Landwirschaft platziert, über die diesbezüglich weitere Informationen eingeholt werden kann.
 
-<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/bienenwissen.PNG"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/bienenwissen.PNG"> </br>
     
 * __Bedrohung.__ Hier ist eine kurze Beschreibung der Faktoren, die Bienen bedrohen.  Unter dieser Beschreibung befindet sich auch ein Link zu dieser Erklärung.
 
-<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Bedrohung.jpg"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Bedrohung.jpg"> </br>
 
 * __Hilf mit!__ Hier ist ersichtlich, dass die Darstellung der Informationen einem Grid ähneln. Grund hierfür ist es gewesen, die Hilfsmöglichkeiten möglichst kompakt darzustellen.
 
-<img width="500" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Hilf%20mit.png"> </br>
+<img width="500" alt="Startseite" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Hilf%20mit.png"> </br>
 
 * __Faszination Wildbienen.__ Hier sind fesselnde Informationen über Wildbienen, welches u. a. über die Lebensweisen der Bienen erklärt.   
 
-<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Faszination%20Wildbienen.jpg"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Faszination%20Wildbienen.jpg"> </br>
 
 * __Erstaunliche Fakten über Bienen.__ Hier wurde verschiedene (insgesamt 10) Fakten über Bienen aufgelistet.
 
-<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Fakten.jpg"> </br>
+<img width="500" alt="Bienenwissen" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Fakten.jpg"> </br>
 
 ## Pflanzenkatalog
 
