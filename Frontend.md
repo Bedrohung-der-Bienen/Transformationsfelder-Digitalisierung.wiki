@@ -81,27 +81,27 @@ Das nächste implementierte Element in der Navigationsbar ist das Pflanzenkatalo
 
 Neben den Namen der jeweiligen Pflanze sind Bookmark-Icons zu sehen, um es in die Merkliste hinzufügen zu können. Dies kann jedoch nur passieren, wenn man angemeldet ist. Außerdem können Benutzer nun sehen, wie die Bewertung zu dieser Pflanze ist. Dabei kann gesehen werden wie viele Bewertungen gemacht worden sind und wie viele Sterne es im Durchschnitt hat. Dieses ist nur provisorisch vorhanden und hat (noch) keine Funktionalität.
 
-<img width="500" alt="Pflanzenkatalog" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
+<img width="500" alt="Pflanzenkatalog" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/pflanzenkatalog.PNG"> </br>
 
 ## Pflanze
 Über den Pflanzenkatalog gelangt man nun zu einer bestimmten Pflanze. Dort können verschiedene Informationen über die jeweilige Pflanze eingesehen werden. Falls wieder zum Pflanzenkatalog gewechselt werden will, gibt es einen \enquote{Zurück}-Icon der benutzt werden kann. Auch hier ist neben dem Namen der Pflanze ein Bookmark-Icon zu sehen, um es bei Wunsch in die Merkliste einfügen zu können. Außerdem ist immer rechts vom Namen ein kleines dazugehöriges Bild enthalten.  Darunter ist eine kleine Navigationsbar mit jeweils drei Elementen zu finden, die dazu dient, die verschiedenen Inhalte voneinander zu trennen, um einen Überblick zu schaffen. Es handelt sich dabei, um die Beschreibung, den Steckbrief und die Kommentare.
 
-<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzeoben.png"> </br>
+<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/pflanzeoben.png"> </br>
 
 Dabei ist die Beschreibung automatisch das aktive Element, wenn die Pflanze geöffnet wird.
 
 ### Beschreibung, Steckbrief und Kommentare
 Bei der Beschreibung ist zunächst ein Karousell zu sehen, in dem Maximal drei Bilder der jeweiligen Pflanze nacheinander angeschaut werden können. Das erfolgt entweder automatisch oder durch die Pfeile rechts und links kann dieses auch manuell bedient werden. Unter dessen ist eine Beschreibung zur Pflanze zu finden die u.a. auch eine Anleitung beinhaltet, wie die Pflanze zu säen ist. Außerdem eine Erklärung, was bei der Pflege zu beachten ist.
 
-<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzebeschreibung.png"> </br>
+<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/pflanzebeschreibung.png"> </br>
 
 Wenn zum Steckbrief gelangt wird, sind alle Informationen nochmals kurz und bündig aufgelistet. Dadurch können schnell und sicher die relevanten Informationen durchgelesen werden.
 
-<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzesteckbrief.png"> </br>
+<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/pflanzesteckbrief.png"> </br>
 
 Als nächstes kann zu den Kommentaren gelangt werden, um zu lesen, was andere Benutzer über die Pflanze denken. Dabei kann gesehen werden welcher Benutzer, wann und was kommentiert hat. Falls man selbst etwas zu kommentieren hat, gibt es einen Eingabefeld, welches auch durch zwei diagonale Linien unten rechts zu vergrößern ist. Durch den Button \enquote{Kommentieren} kann der Kommentar veröffentlicht werden. Falls kein eigenes Profilbild hochgeladen wurde, gibt es für diesen einen Platzhalter-Bild.
 
-<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/pflanzekommi.PNG"> </br>
+<img width="500" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/pflanzekommi.PNG"> </br>
 
 ## Merkliste
 
@@ -109,7 +109,7 @@ Hier werden die gemerkte(n) Pflanze(n) in der Merkliste aufgelistet. Wie bereits
 
 Das Hinzufügen geschieht nur, wenn sich der Benutzer angemeldet hat. Ist dies geschehen, ändert sich die Menüleiste und ein Element namens \enquote{Merkliste} erscheint darin.
 
-<img width="500" alt="Merkliste" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/Merkliste.jpg"> </br>
+<img width="500" alt="Merkliste" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/Merkliste.jpg"> </br>
 
 
 ## Registieren
@@ -118,7 +118,7 @@ Um sich anmelden zu können, muss der Benutzer sich zunächst im System registri
 
 Wenn der Benutzer  bereits im System registriert ist, kann er auf das Anmelden unterhalb des Registrierungsbuttons klicken, um sich letztendlich anzumelden.
 
-<img width="500" alt="Regiestieren" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/register.PNG"> </br>
+<img width="500" alt="Regiestieren" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/register.PNG"> </br>
 
 
 ## Anmelden und Abmelden
@@ -129,24 +129,24 @@ Wenn der Benutzer sein Passwort vergessen hat, kann er sein Passwort zurücksetz
 
 Nach einem erfolgreichen Login wird der Benutzer auf die Profilseite weitergeleitet, wo es für den Benutzer möglich wird, dieses zu bearbeiten.
 
-<img width="500" alt="Anmelden und Abmelden" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/Ansichten/login.PNG"> </br>
+<img width="500" alt="Anmelden und Abmelden" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/Ansichten/login.PNG"> </br>
 
 ## Profil
 Ist die Anmeldung erfolgt, so erscheint in der Navigationsleitse zusätzlich das Element Profil. Dort ist ein Dropdown-Menü integriert, welches zwei Elemente besitzt: Profil und Abmelden.
 
-<img width="250" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profildrop.png"> </br>
+<img width="250" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/profildrop.png"> </br>
 
 Wird auf das Profil gedrückt, gelangt man zu seinem eigenen Profil. Dort ist das eigene hochgeladene Profilbild mit seinem Namen als erstes zu erkennen. Darunter kann der Benutzername, die E-Mail und das Passwort gesehen werden. Dabei wird das Passwort aber nur verschlüsselt angezeigt. Will der Benutzer seine Angaben modifizieren, so kann es auf den Bearbeiten-Button drücken.
 
-<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profilll.png"> </br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/profilll.png"> </br>
 
 Danach können die Daten geändert und gespeichert werden. Daten wie, der Vor- und Nachname, der Benutzername, sowie das Passwort. Das Ändern der E-Mail ist ausgeschlossen, da dies sowas wie die ID des Benutzers ist. 
 
-<img width="250" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profilbearbeiten.png"> </br>
+<img width="250" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/profilbearbeiten.png"> </br>
 
 Entscheidet der Benutzer sich dafür, dass angelegte Konto zu löschen, so kann er dies durch den Konto löschen-Button machen, der anstatt des anderen Buttons Bearbeiten erscheint. Jedoch erscheint erst eine Warnmeldung mithilfe von JavaScript, ob dieses tatsächlich durchgeführt werden soll.
 
-<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/img/profilloschen.png"> </br>
+<img width="500" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Refaktorisierte%20FeedBee/img/profilloschen.png"> </br>
 
 
 
