@@ -6,3 +6,6 @@ Für die Interviews wurde für ein semistrukturiertes Vorgehen entschieden. Eine
 ### Experten
 ### Nutzer
 ### Ergebnisse
+
+
+<img width="1000" alt="" src=""></br></br>
