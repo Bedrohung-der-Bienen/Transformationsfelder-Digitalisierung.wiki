@@ -1,4 +1,4 @@
-## Ideen für die Evaluation & Projektplan
+## Ideen für die Evaluation
 
 ## Projektplan
 
