@@ -59,6 +59,18 @@ Das Interview ist durch ein Online Zoom-Call erfolgt, mit beiden Projektleiterin
 2. Die Zielgruppe sind die naturfreundlichen Menschen wie Kinder, Jugendliche usw. Aber nicht die professionellen Imker oder Gärtner.
 3. Empfohlen wird, mit Fachleuten zu arbeiten, z. B. mit dem Umweltministerium
 
+Der Unterschied zu den Nutzerinterviews ist eindeutig. Während Nutzer viel mehr auf die Funktionalitäten und Ästhetik der Anwendung achten, haben die Experten einen anderen Blickwinkel. Diese haben viel mehr auf die generelle Idee, Marketing und fachspezifischen Aspekte geachtet. Auch haben sie genau den Inhalt und dessen Validität betrachtet und beurteilt. Da sie Ahnung von diesem Themengebiet haben, wissen sie genau, ob die richtigen Informationen vermittelt werden oder nicht. 
+
+Felix Mrowka, Blogger von der Webseite beehappy-imkerei.de, hilft verantwortungsvollen Bienenbegeisterten und angehenden Freizeitimker*innen dabei, selbstständig eigene Bienenvölker zu halten. 
+Er lehrt also die Menschen mit wichtigen Grundlagen zur Imkerei und hat sogar ein Buch Glücklich Imkern, welches man sich kaufen kann.
+Die wichtigsten Erkenntnisse aus dem Interview mit Felix Mrowka sind folgende:
+
+1. Motto muss unbedingt verbessert werden. Es wird niemals möglich sein, alle Menschen dazu zu bringen, dass sie Wildbienen Nahrung zur Verfügung stellen.
+2. System ist gut strukturiert. Design ist benutzerfreundlich.
+3. Bei der Wissensübermittlung muss noch viel mehr getan werden. Die Website (z. B. für Pflanzenkatalog) muss mit glaubwürdigen Ressourcen ergänzt werden.
+4. Es gibt einen Login-Bereich und da können Menschen sich über die Pflanzen austauschen. Das ist ein sehr positiver Punkt in Richtung soziales Netzwerk.
+
+
 ### Nutzer
 
 
