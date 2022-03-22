@@ -41,6 +41,16 @@ Dem Interviewpartner wird genau erläutert, dass die von ihm erlangten Informati
 
 Um Interviews mit Experten führen zu können, wurden zunächst welche im Internet recherchiert. Diesbezüglich wurden einige identifiziert und notiert. Informationen wie Namen, E-Mail, Webseiten oder auch Telefonnummern. Folgende Vereine oder Einzelpersonen wurden gefunden und angeschrieben:
 
+* Honigconnection
+* Bienenzuchtverein (Porz Leidenhausen)
+* Stadt Köln (Freilandartenschutz)
+* Bienendom
+* Johann-Christoph Kornmilch (NABU)
+* BEE HAPPY (Blog)
+
+Dabei haben sich zwei dieser Kontaktpersonen gemeldet und waren mit einem Interview einverstanden. Zum einen sind es die Projektleiter Iris Pinkepank und Stepahnie Breil von Honigconnection gewesen und zum anderen der Blogführer von BEE HAPPY Felix Mrowka.
+Die Projektleiterinnen Frau Breil \ Frau Pinkepank kümmern sich um ein Projekt, welche Maßnahmen ergreifen gegen das Aussterben der Bienen. Spezifischer gesagt, kümmern sie sich um den Insektenschutz im Bundesland Nordrhein-Westfalen. Darunter gehören Aufgabenbereiche wie Stadtgespräche, Einführung von Bienenthemen in allen Schulfächern, Kommunikation mit Imkern in Nachbarschaften und das Lernen von und mit den Bienen. Menschen und Organisationen werden miteinander verbunden, die sich für Wild- und Honigbienen einsetzten wollen. Laut Webseite machen sie dies mit einem Flügelschlag, durch gute Vernetzung und in Kooperation mit vielen Partnern.
+
 ### Nutzer
 
 
