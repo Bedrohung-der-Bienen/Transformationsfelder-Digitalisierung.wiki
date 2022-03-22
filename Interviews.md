@@ -31,7 +31,13 @@ Am Ende des Interviews wird eventuell eine kurze Zusammenfassung der Antworten w
 
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/5.png"></br></br>
 
+Dem Interviewpartner wird genau erläutert, dass die von ihm erlangten Informationen nur für das Projekt verwendet wird und dabei an dem Prototyp eventuell Änderungen vorgenommen werden (siehe Abbildung)
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/6.png"></br></br>
+
 ### Nutzer
+
+Um Interviews mit Experten führen zu können, wurden zunächst welche im Internet recherchiert. Diesbezüglich wurden einige identifiziert und notiert. Informationen wie Namen, E-Mail, Webseiten oder auch Telefonnummern. Folgende Vereine oder Einzelpersonen wurden gefunden und angeschrieben:
 ### Ergebnisse
 
 
