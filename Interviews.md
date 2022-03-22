@@ -4,6 +4,10 @@ Für die Interviews wurde für ein semistrukturiertes Vorgehen entschieden. Eine
 
 ### Fragebogen
 
+Ziel des Interviews ist es herauszufinden, ob das Produkt so genutzt wird oder ob das Produkt überhaupt verwendet wird?
+Als Erstes muss eine Interviewform gewählt werden, dabei stehen fünf Formen zur Verfügung. Diese sind  unstrukturiertes-, strukturiertes-, narratives-, problemzentriertes und semistrukturiertes Interview.
+Bei dem unstrukturierten Interview können die Befragten frei erzählen, im Gegensatz folgt ein strukturiertes Interview streng einem Fragebogen und weicht von dem nicht ab. Narratives Interview können die Befragten ihre Erfahrung völlig frei erzählen und eine bestimmte Struktur ist nicht einzuhalten. Wie auch bei narratives Interview, wird auch bei problemzentriertes Interview die befragten frei erzählen. Unterschied ist hier nur, dass die interviewende Person das Gespräch immer wieder zur Fragestellung hin zurückführen kann. Semistrukturiertes Interview wird auch als Leitfadeninterview bezeichnet. In diesem Verfahren wird ein Leitfaden eingeplant und nach diesem Plan fortgeführt. Schlussendlich wurde in diesem Projekt für Semistrukturiertes vorgehen entschieden, da vor dem Interview ein Leitfaden eingeplant wird und nach diesem Plan fortgeführt. In dem Abbildung sind die vorbereitete offene und geschlossene Fragen zusehen.
+
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/1.Fragebogen.png"></br></br>
 
 Die offenen Fragen wurde in vier Schritte aufgeteilt. Um mit dem Interview zu beginnen wurden Einstiegsfragen vorbereitet, diese sind in der unteren Abbildung zu erkennen.
