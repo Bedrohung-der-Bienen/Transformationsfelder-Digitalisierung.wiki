@@ -73,8 +73,20 @@ Die wichtigsten Erkenntnisse aus dem Interview mit Felix Mrowka sind folgende:
 
 ### Nutzer
 
+Durch Nutzerinterview können tiefere Einblicke in Erfahrung, Motivation, Kontextsituationen und Bedürfnisse der Benutzer ermöglicht werden. Dabei ist Nutzerrecherche die Grundlage für die Gestaltung und Entwicklung der Webanwendung. In dieser Phase wird nicht das $wie$ betrachtet, sondern das was. So können wesentliche tiefere Erkenntnisse und besseren Verständnis der Nutzerintentionen und Motive gewonnen werden.
+
+Es wurden zwei Nutzerinterviews durchgeführt, dabei handelt es sich bei den ersten Probanden um ein Ehepaar, welche minimale Erfahrungen mit Webanwendung hatten bezüglich Pflanzen und Bienen. Bei der zweiten Probandin handelt es sich um eine Studentin, die bereits in Projektphase 1 einen Usertest durchgeführt hat. Der Hintergrund, weshalb eine Probandin aus dem Usertest gewählt wurde ist, um zu vergleichen, ob die Feedbacks, welche in Projektphase 1 gesammelt bzw. verbessert wurden, den Erwartungen der Probandin entspricht und weitere Lücken entdeckt werden. Zudem wollte das Team die Gespräche mit einer Probandin, die bereits die Webanwendung kennt, mit den Probanden, die nicht soviel Erfahrungen mit Webanwendungen haben, vergleichen.
+
+Das Ehepaar entdeckte wichtige Lücken, dass von dem Team in der Entwicklung nicht berücksichtigt wurde. Dabei ging es expliziert um den Pflanzenkatalog. Der Benutzer kann eine Pflanze favorisieren, jedoch wurden keine Möglichkeiten dargestellt, wo diese Samen bzw. Pflanzen gekauft werden können. Die Probanden würden einen Shop gut finden, dass wenn die Pflanze ausgewählt wurde, diese auch als Samen oder Pflanze in der Webanwendung gekauft werden kann. Zudem wurde bemängelt, dass es nicht mehr Informationen über das einsäen bzw. einpflanzen gibt. Der Ehemann hat noch nie eine Pflanze eingesät oder eingepflanzt, so würde er es gut finden, wenn eine Anleitung bzw. Video bereitgestellt werden kann. Zudem kam der Vorschlag, dass in den Kommentaren es die Möglichkeit geben soll, dass die Benutzer ihre Bilder hochladen können, so kann die Motivation gesteigert werden, Pflanzen einzusäen.
+
+Die Webanwendung entspricht den Erwartungen der Studentin. Es gab viele positive Feedbacks. Zudem wurde vorgeschlagen, eine Auflistung der Pflanzen aufzuzeigen, die für die Wildbienen nicht gut sind. Eine ausführliche Dokumentation der Nutzerinterviews ist im Miro-Board hinterlegt.
+
 
 ### Ergebnisse
+
+Um einen Überblick über die Ergebnisse der Interviews schaffen zu können und den Ausmaß der Verbesserungen sowie Aufwand einschätzen zu können, wurde eine Analyse durchgeführt. Um die Analyse durchführen zu können, wurden die aus den Interviews gewonnene Verbesserungsvorschläge zusammengefasst. Bei der Analyse wurde die Höhe der Verbesserung und Aufwand der Verbesserungsvorschläge bewertet. Die einzelnen Verbesserungen wurden wie in der Abbildung zu geordnet. 
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/ergInterview.PNG"></br></br>
 
 
 <img width="1000" alt="" src=""></br></br>
