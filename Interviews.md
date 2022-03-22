@@ -35,9 +35,11 @@ Dem Interviewpartner wird genau erläutert, dass die von ihm erlangten Informati
 
 ### Experten
 
+Um Interviews mit Experten führen zu können, wurden zunächst welche im Internet recherchiert. Diesbezüglich wurden einige identifiziert und notiert. Informationen wie Namen, E-Mail, Webseiten oder auch Telefonnummern. Folgende Vereine oder Einzelpersonen wurden gefunden und angeschrieben:
+
 ### Nutzer
 
-Um Interviews mit Experten führen zu können, wurden zunächst welche im Internet recherchiert. Diesbezüglich wurden einige identifiziert und notiert. Informationen wie Namen, E-Mail, Webseiten oder auch Telefonnummern. Folgende Vereine oder Einzelpersonen wurden gefunden und angeschrieben:
+
 ### Ergebnisse
 
 
