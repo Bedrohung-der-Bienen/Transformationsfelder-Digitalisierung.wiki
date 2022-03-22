@@ -49,7 +49,15 @@ Um Interviews mit Experten führen zu können, wurden zunächst welche im Intern
 * BEE HAPPY (Blog)
 
 Dabei haben sich zwei dieser Kontaktpersonen gemeldet und waren mit einem Interview einverstanden. Zum einen sind es die Projektleiter Iris Pinkepank und Stepahnie Breil von Honigconnection gewesen und zum anderen der Blogführer von BEE HAPPY Felix Mrowka.
-Die Projektleiterinnen Frau Breil \ Frau Pinkepank kümmern sich um ein Projekt, welche Maßnahmen ergreifen gegen das Aussterben der Bienen. Spezifischer gesagt, kümmern sie sich um den Insektenschutz im Bundesland Nordrhein-Westfalen. Darunter gehören Aufgabenbereiche wie Stadtgespräche, Einführung von Bienenthemen in allen Schulfächern, Kommunikation mit Imkern in Nachbarschaften und das Lernen von und mit den Bienen. Menschen und Organisationen werden miteinander verbunden, die sich für Wild- und Honigbienen einsetzten wollen. Laut Webseite machen sie dies mit einem Flügelschlag, durch gute Vernetzung und in Kooperation mit vielen Partnern.
+Die Projektleiterinnen Frau Breil und Frau Pinkepank kümmern sich um ein Projekt, welche Maßnahmen ergreifen gegen das Aussterben der Bienen. Spezifischer gesagt, kümmern sie sich um den Insektenschutz im Bundesland Nordrhein-Westfalen. Darunter gehören Aufgabenbereiche wie Stadtgespräche, Einführung von Bienenthemen in allen Schulfächern, Kommunikation mit Imkern in Nachbarschaften und das Lernen von und mit den Bienen. Menschen und Organisationen werden miteinander verbunden, die sich für Wild- und Honigbienen einsetzten wollen. Laut Webseite machen sie dies mit einem Flügelschlag, durch gute Vernetzung und in Kooperation mit vielen Partnern.
+
+Zu den Partnern/Förderern gehören u.a. die Stadt Köln, GAG und noch einige weitere.
+Das Interview ist durch ein Online Zoom-Call erfolgt, mit beiden Projektleiterinnen. Einige Tage davor wurde der Fragebogen per Mail abgeschickt, damit beide Personen sich darauf vorbereiten konnten. Gestartet wurde dann mit einer kleinen Vorstellungsrunde. Danach wurden nach und nach alle Fragen gestellt und beantwortet. Manche sind aus dem Gespräch heraus schon beantwortet worden, ohne konkret die Frage gestellt zu haben. Die wichtigsten Erkenntnisse, die aus diesem Interview entstanden sind, sind folgende:
+
+1. Empfohlen wird, die Webanwendung in eine App umzuwandeln, die eine Scanfunktion anbietet.
+* Scanfunktion: Erkennung der Wildbienen(-arten)
+2. Die Zielgruppe sind die naturfreundlichen Menschen wie Kinder, Jugendliche usw. Aber nicht die professionellen Imker oder Gärtner.
+3. Empfohlen wird, mit Fachleuten zu arbeiten, z. B. mit dem Umweltministerium
 
 ### Nutzer
 
