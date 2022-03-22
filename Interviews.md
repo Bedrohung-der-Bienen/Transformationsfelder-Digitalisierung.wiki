@@ -13,6 +13,24 @@ Anzumerken ist, dass für Experten und Nutzer unterschiedliche Einstiegsfragen g
 
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/2.png"></br></br>
 
+Als Nächstes werden einige Schlüsselfragen erläutert, die in Form von offenen und geschlossenen Form gestellt worden. Eine Schlüsselfrage wird nach Antwort des Interviewten erweitert. Als Beispiel dient diese Schlüsselfrage:
+
+Würde die Webseite tatsächlich einen Mehrwert bringen? bzw. würde Sie aktiv genutzt werden, sehen Sie da Potenzial?
+Auf diese Frage wird entweder mit Ja geantwortet, somit klärt sich die Fragestellung. Ein Teil der Schlüsselfragen befinden sich in der Abbildung.
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/3.png"></br></br> 
+
+Wird mit Nein geantwortet, so würde eine geschlossene Frage gestellt:
+
+Würden Sie die Webseite nutzen? (Siehe die Abbildung). 
+Die offene Schlüsselfrage: Was finden Sie besonders gelungen? Kann als geschlossene Frage betrachtet werden, um detaillierte Antworten zum Aufbau, Struktur, Design und Bedienbarkeit zu erlangen (siehe Abbildung)
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/4.png"></br></br>
+
+Am Ende des Interviews wird eventuell eine kurze Zusammenfassung der Antworten wiedergeben und eine Danksagung geäußert für die Teilnahme an dem Interview (siehe Abbildung)
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/5.png"></br></br>
+
 ### Nutzer
 ### Ergebnisse
 
