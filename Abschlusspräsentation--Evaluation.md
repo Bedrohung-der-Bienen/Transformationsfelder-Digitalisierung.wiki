@@ -1,1 +1,2 @@
-....
+Die Abschlusspräsentation zum Projekt 3 kann hier angesehen werden:  
+[Abschlusspräsentation](https://thkoelnde-my.sharepoint.com/:p:/g/personal/merve_tanriverdi_smail_th-koeln_de/ERbRoNwSPVZPgl1-VXjUV_gBNiWmAlkHNkWVi2wqfbMd2A?rtime=3UVikMsM2kg)
