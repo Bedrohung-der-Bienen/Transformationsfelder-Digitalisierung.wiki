@@ -7,3 +7,5 @@ Die Abbildung dient als eine gesamte Übersicht, um die Inhalte der Tabelle einz
 Alle Ergebnisse, welche aus Sicht des Teams mit sehr wichtig priorisiert sind, wurden rot markiert und sollen ein weiteres Mal analysiert werden. Dies wird in dem kommenden Kapitel (_Lösungsansätze und Weiterentwicklung_) behandelt.
 
 Zusammenfassend kann nach der ausführlichen Auflistung der Probleme gesagt werden, dass 70 Probleme bei der heuristischen Evaluation, 12 in den Interviews und 31 Probleme in den User Tests gefunden wurden, die aus Sicht des Teams als Usability Probleme definiert wurden.
+
+Nächste Kapital: [Lösungsansätze und Weiterentwicklung](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/L%C3%B6sungsans%C3%A4tze-und-Weiterentwicklung).
