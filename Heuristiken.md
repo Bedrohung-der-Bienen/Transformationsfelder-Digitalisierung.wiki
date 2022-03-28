@@ -43,4 +43,4 @@ Die Ergebnisse aus der heuristischen Evaluation wurde in einer Tabelle zusammeng
 
 Um eine eindeutige Identifizierung über die Probleme schaffen zu können, wurden ID´s für diese vergeben. Bei der Beschreibung wurden die Probleme, welche in den Sticky Notes definiert wurden, positioniert. Die Klassifikation des Schweregrades wird durch Vergabe von Nummern von 0 bis 4 bewertet. Die Bedeutung der nummerischen Gewichtung kann aus der unteren Abbildung entnommen werden.
 
-<img width="1000" alt="" src=""></br></br>
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/klassifikation.PNG"></br></br>
