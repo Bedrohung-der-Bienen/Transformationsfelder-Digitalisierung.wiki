@@ -1,4 +1,4 @@
-Die umfassende Auswertung beinhaltet alle Ergebnissen aus den Evaluationsmethoden. Diese wurden in der Tabelle eingefügt und durch das Team bewertet. In Abschnitt _Heuristiken_ wurde die Tabelle ausführlich beschrieben. Die untere Abbildung zeigt die gesamte Tabelle aus dem Miro-Board. 
+Die umfassende Auswertung beinhaltet alle Ergebnissen aus den Evaluationsmethoden. Diese wurden in der Tabelle eingefügt und durch das Team bewertet. In Abschnitt _Heuristiken_ wurde die Tabelle ausführlich beschrieben. Die untere Abbildung zeigt die gesamte Tabelle aus dem [Miro-Board](https://miro.com/app/board/o9J_kgtkRCU=/).
 
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/Auswertung.png"></br></br>
 
