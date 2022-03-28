@@ -1,1 +1,9 @@
-<img width="1000" alt="" src=""></br></br>
+Die umfassende Auswertung beinhaltet alle Ergebnissen aus den Evaluationsmethoden. Diese wurden in der Tabelle eingefügt und durch das Team bewertet. In Abschnitt _Heuristiken_ wurde die Tabelle ausführlich beschrieben. Die untere Abbildung zeigt die gesamte Tabelle aus dem Miro-Board. 
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/Auswertung.png"></br></br>
+
+Die Abbildung dient als eine gesamte Übersicht, um die Inhalte der Tabelle einzusehen, kann das Miro-Board aufgerufen werden. Die Tabelle wurde nach der heuristischen Evaluation erstellt und alle Ergebnissen aus der Methode dort eingetragen, um die Usability Probleme auswerten zu können. Dabei wurde die Tabelle um die Ergebnisse aus den anderen Methoden erweitert, diese wurden am Anfang der Zeilen kenntlich gemacht. Falls ein Problem aus mehreren Methoden resultierte, wurde eine lilafarbige Wolke am Anfang der Zeile eingefügt, um nachzuvollziehen, aus welchen Methoden das Problem resultierte. In der Beschreibung wurden die Sticky Notes in unterschiedlichen Farben dargestellt, um zu entscheiden, aus welchen Aufgabenszenarien die Probleme in der heuristischen Evaluation stammen. Dabei wurden die Probleme aus der ersten Aufgabe gelb gekennzeichnet und die nächsten Aufgaben in den anderen folgenden Farben.
+
+Alle Ergebnisse, welche aus Sicht des Teams mit sehr wichtig priorisiert sind, wurden rot markiert und sollen ein weiteres Mal analysiert werden. Dies wird in dem kommenden Kapitel (_Lösungsansätze und Weiterentwicklung_) behandelt.
+
+Zusammenfassend kann nach der ausführlichen Auflistung der Probleme gesagt werden, dass 70 Probleme bei der heuristischen Evaluation, 12 in den Interviews und 31 Probleme in den User Tests gefunden wurden, die aus Sicht des Teams als Usability Probleme definiert wurden.
