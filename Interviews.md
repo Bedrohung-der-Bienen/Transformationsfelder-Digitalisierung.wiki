@@ -89,4 +89,4 @@ Um einen Überblick über die Ergebnisse der Interviews schaffen zu können und 
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/ergInterview.PNG"></br></br>
 
 
-<img width="1000" alt="" src=""></br></br>
+Nächste Kapital: [Heuristiken](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Heuristiken).
