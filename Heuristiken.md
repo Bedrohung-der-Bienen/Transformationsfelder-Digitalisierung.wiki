@@ -51,3 +51,6 @@ Bei der Problemhäufigkeit wurde bewertet, wie oft das Problem während der Inte
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/ergHeuristisch.PNG"></br></br>
 
 Die Tabelle wurde um alle Ergebnissen aus den anderen Evaluationsmethoden erweitert, in Kapitel _Think Aloud_ wird näher darauf eingegangen.
+
+
+Nächste Kapital: [Think Aloud](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Think-Aloud).
