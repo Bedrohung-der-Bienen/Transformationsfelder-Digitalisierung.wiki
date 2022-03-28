@@ -23,4 +23,6 @@ Die Auswertung der Ergebnisse wurde wie im letzter Abschnitt(Heuristiken) durchg
 
 Durch die Analyse des Teams wurden die Probleme 1, 4 und 6 als sehr wichtig eingestuft. Aus diesem Grund wurden die IDs der Probleme wie in der Abbildung   zuerkennen rot markiert. Diese werden zu einem späteren Zeitpunkt in Kapitel _Lösungsansätze und Weiterentwicklung_ nochmal priorisiert.
 
-<img width="1000" alt="" src=""></br></br>
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/thinkAloudMarkierung.png"></br></br>
+
+Die Ergebnisse, Dokumentation der User Tests sowie die Auswertung der Probleme sind im _Miro-Board_ zu finden.
