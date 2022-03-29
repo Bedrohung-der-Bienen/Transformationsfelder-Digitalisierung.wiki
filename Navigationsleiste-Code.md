@@ -13,7 +13,7 @@ Durch diesen Code wurde die Navigationsleiste überarbeitet und die Dropdown-Men
 * Merkliste
 * Pflanze
 
-<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/droppdaown-menu.png"></br></br>
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/droppdaown-menu%20-%20Kopie.png"></br></br>
 
 
 ### links
