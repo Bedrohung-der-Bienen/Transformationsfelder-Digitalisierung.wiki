@@ -13,26 +13,31 @@ Durch diesen Code wurde die Navigationsleiste überarbeitet und die Dropdown-Men
 * Merkliste
 * Pflanze
 
-
+<img width="1000" alt="" src=""></br></br>
 
 ### links
 
 Hier wurden die fehlenden Links eingefügt.
 
+<img width="1000" alt="" src=""></br></br>
 
 ### Pflanzenkatalog
 
 Hier wurden die Icons verbessert und Tooltips eingefügt. Zudem wurde der Katalog beschrieben.
 
+<img width="1000" alt="" src=""></br></br>
 
 ### Bienenwissen
 
 Hier wurde das gesamte Verzeichnis Bienenwissen umstrukturiert.
 
+<img width="1000" alt="" src=""></br></br>
+
 ### Merkliste
 
 Das Markieren wurde so geändert, dass nach der favorisieren einer Pflanze nicht zur Merkliste weitergeleitet wird, sondern in der Pflanze bzw. Pflanzenkatalog geblieben wird.
 
+<img width="1000" alt="" src=""></br></br>
 
 
 Zurück zur Kapital: [Lösungsansätze und Weiterentwicklung](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/L%C3%B6sungsans%C3%A4tze-und-Weiterentwicklung).
