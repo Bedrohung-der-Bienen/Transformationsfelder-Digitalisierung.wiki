@@ -89,10 +89,15 @@ Bei diesem Problem wurde kritisiert, warum es keine Auskunft über die einzelnen
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/l3.png"></br></br>
 
 ### Wissen über Wildbienenarten aufzeigen
+
+Bei diesem Problem wurde bemängelt, dass der Fokus nicht eindeutig sei. Demnach wurde das Problem bereits durch andere Probleme wie in den Abschnitten _Keine Informationen über die Wildbienen_ und _Design sehr schlicht gehalten, Bilder nicht einheitlich gelöst_. Diesbezüglich wurde das Design geändert und zusätzlich mehr Bilder über die Wildbienen hinzugefügt. Außerdem wurden mehr Informationen über Wildbienen integriert. Jedoch wurde noch ein Lösungsansatz entwickelt, in dem auf der Startseite ein weiteres Bilderkarussell eingebaut wurde. Wird die Webanwendung _FeedBee_ aufgerufen, erscheint die Startseite und so stehen die Bilder der Wildbienen und dessen Bezeichnung im Fokus. So kann verdeutlicht werden, dass der Fokus dieser Webanwendung auf Wildbienen liegt.
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/l4.png"></br></br>
+
 ### Mehr Informationen über einsäen oder einpflanzen
-### 
 
+Im Pflanzenkatalog sind mehrere Pflanzen aufgeführt. Zu jeder dieser Pflanzen gibt es eine **Beschreibung**, **Steckbrief** und **Kommentare**. Bei diesem Problem wurde kritisiert, dass es wenige Informationen über das Einsäen der Pflanzen gibt. Um dieses Problem bewältigen zu können, wurde in der $Beschreibung$ eine detaillierte Anleitung eingefügt. Somit gibt es keine kurze Beschreibung mehr, sondern eine umfangreiche Übermittlung der Informationen. Zusätzlich wurden Videos eingefügt, welche Informationen über die jeweilige Pflanze enthält bzw. Auskünfte über das Einsäen und Pflegen einer Pflanze übermittelt.
 
-<img width="1000" alt="" src=""></br></br>
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/l5.png"></br></br>
 
 Nächste Kapital: [Final Dokumentation Evaluation](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Final-Dokumentation-Evaluation).
