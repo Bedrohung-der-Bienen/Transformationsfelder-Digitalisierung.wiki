@@ -62,7 +62,7 @@ Für den Code diesbezüglich siehe _Merkliste-Code_.
 
 In diesem Abschnitt werden die Lösungsansätze für die Prio 2 beschrieben. Wie bereits erwähnt, wurden diese Probleme als große Verbesserung und großer Aufwand eingestuft. Aufgrund des Zeitmangels wurde von dem Team beschlossen, für diese Probleme nur Lösungsansätze zu entwerfen, statt diese zu implementieren. Im Folgenden werden die Lösungsansätze in jedem Abschnitt ausführlich beschrieben.
 
-### Kommentare bearbeiten und löschen
+### Kommentare kann nicht wieder gelöscht oder überarbeitet werden
 
 Ein Benutzer hat die Möglichkeit, seine Erfahrung über eine Pflanze anhand von Kommentare mitzuteilen. Jedoch können diese nicht bearbeitet oder gelöscht werden. Für das Problem, dass die Kommentare nicht bearbeitet bzw. gelöscht werden können, wurden zwei Lösungsvorschläge entwickelt. 
 
@@ -76,9 +76,21 @@ Ein Benutzer hat die Möglichkeit, seine Erfahrung über eine Pflanze anhand von
 
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/l1.png"></br></br>
 
-### Die Wildbienen
-### Startseite
-### Pflanzenkatalog
+### Design sehr schlicht gehalten, Bilder nicht einheitlich
+
+Bei der Evaluation wurde das Problem identifiziert, dass das Design sehr schlicht ist und die Bilder nicht einheitlich dargestellt wurden. Dieses Problem ist für die Nutzung der Webanwendung sehr wichtig, da ein Benutzer die Anwendung uninteressant finden kann und diese nicht nutzen würde. Bei diesem Lösungsansatz soll das Design für die Startseite umgeändert werden. Dafür soll ein anderes Hintergrundbild verwendet werden, wie zum Beispiel ein Bild, welches eine Wildbiene und Blume enthält. Des Weiteren wurden weitere Bilder von Wildbienen eingefügt, welche einheitlich abgebildet sind. Außerdem entschied sich das Team, den Navigationsstab _Bienenwissen_ mit _Die Wildbienen_ zu ersetzen, da es in der Anwendung speziell um Wildbienen handelt. Somit soll das Design farbiger und attraktiver erscheinen und die Interesse der Benutzer steigern.
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/l1-1.png"></br></br>
+
+### Keine Informationen über die Wildbienen
+
+Bei diesem Problem wurde kritisiert, warum es keine Auskunft über die einzelnen Wildbienen und Bilder gibt. Demnach wurde das Problem wie in dem vorherigen Abschnitt _Design sehr schlicht gehalten, Bilder nicht einheitlich_ mit Design und Bilder, welches unterschiedliche Bilder von Wildbienen enthält und das Design geändert wurde, gelöst. Des Weiteren können mehr Informationen über die Wildbienen erlangt werden, wenn _Die Wildbienen_ aufgerufen wird. Denn zuvor wurden allgemein Informationen über Bienen bereitgestellt, nun werden dort nur Informationen über die Wildbienen übermittelt. Zusätzlich wurde ein Bilderkarussell eingefügt, in dem einzelne Wildbienenarten mit dessen Namen dargestellt werden.
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/l3.png"></br></br>
+
+### Wissen über Wildbienenarten aufzeigen
+### Mehr Informationen über einsäen oder einpflanzen
+### 
 
 
 <img width="1000" alt="" src=""></br></br>
