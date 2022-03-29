@@ -32,24 +32,6 @@ Das in der Navigationsbar vorhandene Dropdown-Menü, wurde als ein großes Usabi
 
 Für den Code diesbezüglich siehe unten _die Navigationsleiste-Code_:
 
-<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
-	    	<div class="container">
-	    		<a class="navbar-brand" href="index.html"><img src="img/logo2.png" alt="logo"/></a>
-	    		<form action="#" class="searchform order-sm-start order-lg-last"></form>
-	      		<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        		<span class="fa fa-bars"></span> Menu
-	      		</button>
-	      		<div class="collapse navbar-collapse" id="ftco-nav">
-	        		<ul class="navbar-nav m-auto">
-                		<li class="nav-item"><a href="index.php" class="nav-link"><img src="img/home.png" alt="" style="height: 26px;width: 26px;"> Startseite</a></li>
-						<li class="nav-item"><a href="Bienenwissen.php" class="nav-link"><img src="img/bee.png" alt="" style="height: 26px;width: 26px;"> Bienenwissen</a></li>
-	        			<li class="nav-item"><a href="Pflanzenkatalog.php" class="nav-link"><img src="img/plant.png" alt="" style="height: 26px;width: 26px;"> Pflanzenkatalog</a></li>
-	        			<li class="nav-item"><a href="Aussatkalender.php" class="nav-link"><img src="img/planner.png" alt="" style="height: 26px;width: 26px;"> Aussaatkalender</a></li>
-	            		<li class="nav-item active"><a href="login.php" class="nav-link"><img src="img/profil.png" alt="" style="height: 26px;width: 26px;"> Anmelden</a></li>
-	        		</ul>
-	      		</div>
-			</div>
-		</nav>
 
 <img width="1000" alt="" src=""></br></br>
 
