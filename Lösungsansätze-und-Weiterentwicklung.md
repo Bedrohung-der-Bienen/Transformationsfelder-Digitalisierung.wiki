@@ -36,14 +36,46 @@ Für den Code diesbezüglich siehe die [Navigationsleiste-Code](https://github.c
 <img width="1000" alt="" src=""></br></br>
 
 ### Verlinkungen
+
+_Hilf mit!_ befindet sich auf der Seite _Bienenwissen_ und fordert Nutzer aktiv auf, mitzuhelfen. Aus der heuristischen Evaluation und den Usertests 2 \& 3 ist dieses Problem identifiziert worden. Es wird als großes Usability Problem eingestuft und ist aus Sicht des Teams als hohe Priorität angesehen worden. Dort sollten Links zu externen Webservices sein, die auf verschiedene Hilfsmöglichkeiten verweisen. Nun wurde nach Recherchen geeignete Seiten gesucht und im Code (_siehe Hilf mit Überarbeitung_) eingefügt.
+
 ### Pflanzenkatalog bearbeiten
+
+Hier ist das Problem gewesen, dass der Besen und Kalender Icon nicht eindeutig identifizierbar war. Aus der heuristischen Evaluation und den Usertests 2 \& 3 ist dieses Problem identifiziert worden. Nun wurden diese geändert und zusätzlich wurden Tooltips hinzugefügt. Wenn also mit der Maus auf das Icon navigiert und dort verweilt, sieht man die Bedeutung dessen.
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/iconvorhernachher.png"></br></br>
+
+Zudem war es nicht eindeutig, was der Pflanzenkatalog ist und wofür es eingesetzt werden kann. Daher wurde am Anfang zunächst ein Text verfasst, welches dieses Problem eliminiert. Zum Beispiel war nicht klar, was genau das für Pflanzen sind in dem Katalog. Sind das allgemeingültige Pflanzen, speziell für Wildbienen oder Honigbienen? Solche Fragen wurden beantwortet, damit für mehr Verständnis gesorgt wird.
+Für den Code diesbezüglich siehe _Pflanzenkatalog-Code_.
+
 ### Bienenwissen bearbeiten
+
+Auf der Seite _Bienenwissen_ wird erstmals direkt Informationen über den Schutz der Bienen übermittelt. Jedoch sollte für eine bessere Verständnis erklärt werden, dass die Bienen bedroht sind und dementsprechend auch geschützt werden müssen. Daher wurde die Reihenfolge der Inhalte geändert. Das Problem resultierte aus der heuristischen Evaluation.
+Für den Code diesbezüglich siehe _Bienenwissen-Code_.
+
 ### Merkliste
 
+Bezüglich des Speicherns von verschiedenen bienenfreundlichen Pflanzen gab es das Problem, dass nach jeder Speicherung das System zu Merkliste gesprungen ist. Das heißt, der User muss immer wieder zum Katalog zurückkehren, wenn er bzw. sie noch weitere Pflanzen merken möchte. Das Problem resultierte aus der heuristischen Evaluation sowie beim Usertest 3 und wurde als großes Usability Problem eingestuft. Es wurde dadurch gelöst, dass nach jedem Speichern, keine Weiterleitung zur Merkliste mehr stattfindet.
+Für den Code diesbezüglich siehe _Merkliste-Code_.
 
 ## Lösungsansätze für die Priorität 2
 
+In diesem Abschnitt werden die Lösungsansätze für die Prio 2 beschrieben. Wie bereits erwähnt, wurden diese Probleme als große Verbesserung und großer Aufwand eingestuft. Aufgrund des Zeitmangels wurde von dem Team beschlossen, für diese Probleme nur Lösungsansätze zu entwerfen, statt diese zu implementieren. Im Folgenden werden die Lösungsansätze in jedem Abschnitt ausführlich beschrieben.
+
 ### Kommentare bearbeiten und löschen
+
+Ein Benutzer hat die Möglichkeit, seine Erfahrung über eine Pflanze anhand von Kommentare mitzuteilen. Jedoch können diese nicht bearbeitet oder gelöscht werden. Für das Problem, dass die Kommentare nicht bearbeitet bzw. gelöscht werden können, wurden zwei Lösungsvorschläge entwickelt. 
+
+* Die erste Variante:
+
+  - Bei dieser Lösungsansatz wurden bei den Kommentaren Icons für das Bearbeiten und Löschen eingefügt. Somit hat ein Benutzer die Möglichkeit, in der Pflanze auf sein Kommentar zugehen und dies durch die beiden Icons zu bearbeiten oder zu löschen. Des Weiteren kann der Benutzer nach eigene Kommentare suchen, um diese schneller zu finden.
+
+* Die zweite Variante:
+
+  - Hier soll das Problem durch eine Funktion, welches die eigenen Kommentare in dem Profil anzeigt, gelöst werden. So wird einem Benutzer all seine Kommentare nach der Anmeldung im Profil angezeigt und diese können dort bearbeiten oder gelöscht werden, ohne nach diese in den Pflanzen suchen zu müssen.
+
+<img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/l1.png"></br></br>
+
 ### Die Wildbienen
 ### Startseite
 ### Pflanzenkatalog
