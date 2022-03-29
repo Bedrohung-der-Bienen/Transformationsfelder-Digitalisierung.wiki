@@ -37,7 +37,7 @@ Für den Code diesbezüglich siehe die [Navigationsleiste-Code](https://github.c
 
 ### Verlinkungen
 
-_Hilf mit!_ befindet sich auf der Seite _Bienenwissen_ und fordert Nutzer aktiv auf, mitzuhelfen. Aus der heuristischen Evaluation und den Usertests 2 \& 3 ist dieses Problem identifiziert worden. Es wird als großes Usability Problem eingestuft und ist aus Sicht des Teams als hohe Priorität angesehen worden. Dort sollten Links zu externen Webservices sein, die auf verschiedene Hilfsmöglichkeiten verweisen. Nun wurde nach Recherchen geeignete Seiten gesucht und im Code (_siehe Hilf mit Überarbeitung_) eingefügt.
+_Hilf mit!_ befindet sich auf der Seite _Bienenwissen_ und fordert Nutzer aktiv auf, mitzuhelfen. Aus der heuristischen Evaluation und den Usertests 2 \& 3 ist dieses Problem identifiziert worden. Es wird als großes Usability Problem eingestuft und ist aus Sicht des Teams als hohe Priorität angesehen worden. Dort sollten Links zu externen Webservices sein, die auf verschiedene Hilfsmöglichkeiten verweisen. Nun wurde nach Recherchen geeignete Seiten gesucht und im Code ([_siehe Hilf mit Überarbeitung_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Navigationsleiste-Code).) eingefügt. 
 
 ### Pflanzenkatalog bearbeiten
 
