@@ -33,11 +33,9 @@ Das in der Navigationsbar vorhandene Dropdown-Menü, wurde als ein großes Usabi
 Für den Code diesbezüglich siehe die [Navigationsleiste-Code](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Navigationsleiste-Code).
 
 
-<img width="1000" alt="" src=""></br></br>
-
 ### Verlinkungen
 
-_Hilf mit!_ befindet sich auf der Seite _Bienenwissen_ und fordert Nutzer aktiv auf, mitzuhelfen. Aus der heuristischen Evaluation und den Usertests 2 \& 3 ist dieses Problem identifiziert worden. Es wird als großes Usability Problem eingestuft und ist aus Sicht des Teams als hohe Priorität angesehen worden. Dort sollten Links zu externen Webservices sein, die auf verschiedene Hilfsmöglichkeiten verweisen. Nun wurde nach Recherchen geeignete Seiten gesucht und im Code ([_siehe Hilf mit Überarbeitung_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Navigationsleiste-Code).) eingefügt. 
+_Hilf mit!_ befindet sich auf der Seite _Bienenwissen_ und fordert Nutzer aktiv auf, mitzuhelfen. Aus der heuristischen Evaluation und den Usertests 2 \& 3 ist dieses Problem identifiziert worden. Es wird als großes Usability Problem eingestuft und ist aus Sicht des Teams als hohe Priorität angesehen worden. Dort sollten Links zu externen Webservices sein, die auf verschiedene Hilfsmöglichkeiten verweisen. Nun wurde nach Recherchen geeignete Seiten gesucht und im Code ([_siehe Hilf mit Überarbeitung_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Navigationsleiste-Code)) eingefügt. 
 
 ### Pflanzenkatalog bearbeiten
 
@@ -46,17 +44,17 @@ Hier ist das Problem gewesen, dass der Besen und Kalender Icon nicht eindeutig i
 <img width="1000" alt="" src="https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/blob/main/FeedBee/Bilder%20f%C3%BCr%20Evaluation/iconvorhernachher.png"></br></br>
 
 Zudem war es nicht eindeutig, was der Pflanzenkatalog ist und wofür es eingesetzt werden kann. Daher wurde am Anfang zunächst ein Text verfasst, welches dieses Problem eliminiert. Zum Beispiel war nicht klar, was genau das für Pflanzen sind in dem Katalog. Sind das allgemeingültige Pflanzen, speziell für Wildbienen oder Honigbienen? Solche Fragen wurden beantwortet, damit für mehr Verständnis gesorgt wird.
-Für den Code diesbezüglich siehe _Pflanzenkatalog-Code_.
+Für den Code diesbezüglich siehe ([_Pflanzenkatalog-Code_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Navigationsleiste-Code)). 
 
 ### Bienenwissen bearbeiten
 
 Auf der Seite _Bienenwissen_ wird erstmals direkt Informationen über den Schutz der Bienen übermittelt. Jedoch sollte für eine bessere Verständnis erklärt werden, dass die Bienen bedroht sind und dementsprechend auch geschützt werden müssen. Daher wurde die Reihenfolge der Inhalte geändert. Das Problem resultierte aus der heuristischen Evaluation.
-Für den Code diesbezüglich siehe _Bienenwissen-Code_.
+Für den Code diesbezüglich siehe ([_Bienenwissen-Code_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Navigationsleiste-Code)).
 
 ### Merkliste
 
 Bezüglich des Speicherns von verschiedenen bienenfreundlichen Pflanzen gab es das Problem, dass nach jeder Speicherung das System zu Merkliste gesprungen ist. Das heißt, der User muss immer wieder zum Katalog zurückkehren, wenn er bzw. sie noch weitere Pflanzen merken möchte. Das Problem resultierte aus der heuristischen Evaluation sowie beim Usertest 3 und wurde als großes Usability Problem eingestuft. Es wurde dadurch gelöst, dass nach jedem Speichern, keine Weiterleitung zur Merkliste mehr stattfindet.
-Für den Code diesbezüglich siehe _Merkliste-Code_.
+Für den Code diesbezüglich siehe ([_Merkliste-Code_](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/Navigationsleiste-Code)). 
 
 ## Lösungsansätze für die Priorität 2
 
