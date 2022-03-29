@@ -1,10 +1,38 @@
 ## Verbesserter Quellcode
 
 ### Dropdown-Menü
+
+Durch diesen Code wurde die Navigationsleiste überarbeitet und die Dropdown-Menü fixiert. Der Code musste in allen anderen Verzeichnisse übernommen werden, damit die Navigation richtig angezeigt wird, dazu zählen:
+
+* Startseite
+* Login
+* Profil
+* Bienenwissen
+* Pflanzenkatalog
+* Aussaatkalender
+* Merkliste
+* Pflanze
+
+
+
 ### links
+
+Hier wurden die fehlenden Links eingefügt.
+
+
 ### Pflanzenkatalog
+
+Hier wurden die Icons verbessert und Tooltips eingefügt. Zudem wurde der Katalog beschrieben.
+
+
 ### Bienenwissen
+
+Hier wurde das gesamte Verzeichnis Bienenwissen umstrukturiert.
+
 ### Merkliste
+
+Das Markieren wurde so geändert, dass nach der favorisieren einer Pflanze nicht zur Merkliste weitergeleitet wird, sondern in der Pflanze bzw. Pflanzenkatalog geblieben wird.
+
 
 
 Zurück zur Kapital: [Lösungsansätze und Weiterentwicklung](https://github.com/Bedrohung-der-Bienen/Transformationsfelder-Digitalisierung/wiki/L%C3%B6sungsans%C3%A4tze-und-Weiterentwicklung).
